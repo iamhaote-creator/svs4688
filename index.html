@@ -103,6 +103,16 @@ tr.us td{background:#ff7a2f1c;font-weight:700}
 .tl .d{font:800 19px/1.15 "Saira Condensed",sans-serif;white-space:nowrap}
 .tl li.key .d{color:var(--fireT)}
 .sec{margin-bottom:clamp(18px,3vw,30px)}
+.guide{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:4px}
+.step{padding:16px 18px;border-top:3px solid var(--fire)}
+.step h3{color:var(--fireT)}
+.step p{margin:0}
+.gloss{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 28px;margin:0}
+.gloss div{padding:8px 0;border-bottom:1px solid var(--line)}
+.gloss dt{font-weight:700}
+.gloss dd{margin:2px 0 0;color:var(--mut);font-size:15px}
+@media(max-width:900px){.guide{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.gloss{grid-template-columns:minmax(0,1fr)}}
 .src{font-size:14px;color:var(--mut)}
 .src a{color:var(--ice)}
 @media(max-width:900px){.hero,.calc{grid-template-columns:minmax(0,1fr)}.grid3{grid-template-columns:minmax(0,1fr)}.res{position:static}}
@@ -163,13 +173,23 @@ tr.us td{background:#ff7a2f1c;font-weight:700}
 <div class="kpi plate"><b data-i="k4v"></b><span data-i="k4"></span></div>
 </div>
 </div>
-<div class="sb plate"><h3 data-i="sbh"></h3><div id="sbars"></div></div>
+<div class="sb plate"><h3 data-i="sbh"></h3><p class="note" style="margin:-4px 0 8px" data-i="sbn"></p><div id="sbars"></div></div>
 </div>
 </div>
 </header>
 
 <main class="band" style="padding-top:0">
 <div class="wrap">
+<section class="sec">
+<h2 data-i="g0"></h2>
+<div class="guide">
+<div class="plate step"><h3 data-i="g1t"></h3><p data-i="g1"></p></div>
+<div class="plate step"><h3 data-i="g2t"></h3><p data-i="g2"></p></div>
+<div class="plate step"><h3 data-i="g3t"></h3><p data-i="g3"></p></div>
+</div>
+<p class="note" style="margin-top:10px" data-i="gx"></p>
+<details class="plate card" style="margin-top:4px"><summary style="cursor:pointer;font-weight:700;min-height:28px" data-i="glh"></summary><dl class="gloss" id="gloss"></dl></details>
+</section>
 
 <section class="sec">
 <h2><span data-i="s1"></span><span class="tag t-i" data-i="inf"></span></h2>
@@ -197,18 +217,21 @@ tr.us td{background:#ff7a2f1c;font-weight:700}
 <section class="sec card plate">
 <h2 style="font-size:26px" data-i="s2"></h2>
 <p class="note" data-i="s2n"></p>
+<p class="note" data-i="s2h"></p>
 <div class="scroll"><table id="atbl"></table></div>
 </section>
 
 <section class="sec">
 <h2><span data-i="s3"></span><span class="tag t-i" data-i="inf"></span></h2>
 <p class="note" data-i="s3n"></p>
+<p class="note" data-i="s3h"></p>
 <div class="grid2" id="tiers"></div>
 </section>
 
 <section class="sec">
 <h2 data-i="s4"></h2>
 <p class="note" data-i="s4n"></p>
+<p class="note" data-i="s4h"></p>
 <div class="calc plate">
 <form class="inputs" id="inp" onsubmit="return false"></form>
 <div class="res"><div data-i="totl" class="note" style="margin:0"></div><div class="tot" id="tot"></div><div id="days"></div><div class="btns"><button type="button" id="ex" data-i="ex"></button><button type="button" id="clr" data-i="clr"></button></div></div>
@@ -519,6 +542,29 @@ s7n:["官方：配對看前 100 名領主戰力＋歷史勝率，週六週日配
 src:["資料：wostime.com（數據，每日更新）；積分表 outof.games、altema（攻略）；目標與時間推算（推測）。遊戲內公告為準。","资料：wostime.com（数据，每日更新）；积分表 outof.games、altema（攻略）；目标与时间推算（推测）。游戏内公告为准。","Sources: wostime.com (data, refreshed daily); point tables from outof.games and altema (guide); targets and dates are our estimates. In-game announcements win.","출처: wostime.com(데이터, 매일 갱신), 점수표 outof.games·altema(공략), 목표와 일정은 추정. 게임 내 공지 우선.","出典：wostime.com（データ、毎日更新）、得点表 outof.games・altema（攻略）、目標と日程は推定。ゲーム内告知が優先。","Fuentes: wostime.com (dato, diario); tablas de outof.games y altema (guía); objetivos y fechas son estimaciones. Manda el anuncio del juego."],
 fan:["非官方玩家自製頁面，插圖為原創，與遊戲公司無關。","非官方玩家自制页面，插图为原创，与游戏公司无关。","Unofficial fan-made page with original artwork; not affiliated with the game's publisher.","비공식 팬 제작 페이지이며 일러스트는 창작물입니다. 게임사와 무관합니다.","非公式のファン制作ページ。イラストはオリジナルで、ゲーム会社とは無関係です。","Página no oficial hecha por jugadores, con ilustraciones originales; sin relación con la editora del juego."]
 };
+Object.assign(T,{
+g0:["第一次看？三步驟看懂這頁","第一次看？三步骤看懂这页","New here? Read this page in 3 steps","처음이세요? 3단계로 이해하기","初めての方へ：3ステップで読み方","¿Primera vez? Entiende la página en 3 pasos"],
+g1t:["1. 算出你每天的目標","1. 算出你每天的目标","1. Work out your daily target","1. 내 일일 목표 계산","1. 自分の1日目標を出す","1. Calcula tu objetivo diario"],
+g1:["把自己的戰力乘以 2.6%。例如戰力 50M，每天要拿 1.3M 備戰積分。至少也要拿到每天的「州勳章」那一檔。","把自己的战力乘以 2.6%。例如战力 50M，每天要拿 1.3M 备战积分。至少也要拿到每天的「州勋章」那一档。","Multiply your power by 2.6%. With 50M power you aim for 1.3M prep points a day. At the very least, reach the State Medal tier each day.","내 전력 × 2.6%. 전력 50M이면 하루 준비 점수 1.3M이 목표. 최소한 매일 '주 훈장' 단계는 달성하세요.","自分の戦力 × 2.6%。戦力50Mなら1日1.3Mの準備ポイントが目標。最低でも毎日「州勲章」の段階は達成。","Multiplica tu poder por 2,6%. Con 50M de poder, apunta a 1,3M de puntos al día. Como mínimo, llega cada día al nivel de Medalla."],
+g2t:["2. 現在到 12/27：先存，不要花","2. 现在到 12/27：先存，不要花","2. Now to Dec 27: save, don't spend","2. 지금~12/27: 모으고 쓰지 마세요","2. 今〜12/27：貯めて、使わない","2. Hasta el 27/12: guarda, no gastes"],
+g2:["加速、火晶、轉盤次數、英雄碎片、體力都先留著。現在用掉不會算進 SvS 積分，等備戰週再用才有分。","加速、火晶、转盘次数、英雄碎片、体力都先留着。现在用掉不会算进 SvS 积分，等备战周再用才有分。","Keep speedups, Fire Crystals, wheel spins, hero shards and stamina. Using them now scores nothing for SvS; using them in prep week does.","가속, 화정, 룰렛, 영웅 조각, 체력을 아껴두세요. 지금 쓰면 SvS 점수가 안 되고, 준비 주간에 써야 점수가 됩니다.","加速・火晶・ルーレット・英雄の欠片・体力は温存。今使ってもSvSの得点にならず、準備週に使えば得点になります。","Guarda aceleradores, Cristales, tiradas, fragmentos y resistencia. Si los usas ahora no suman para la SvS; en la semana de preparación sí."],
+g3t:["3. 12/28 起：照每天主題用掉","3. 12/28 起：照每天主题用掉","3. From Dec 28: spend by the day's theme","3. 12/28부터: 그날 테마대로 사용","3. 12/28から：その日のテーマ通りに使う","3. Desde el 28/12: gasta según el tema del día"],
+g3:["每天只有特定道具算分（看下方「每項道具值多少分」）。在下方試算器填入你的庫存，就知道每天夠不夠、還差多少。","每天只有特定道具算分（看下方「每项道具值多少分」）。在下方试算器填入你的库存，就知道每天够不够、还差多少。","Each day only certain items score (see \"Points per item\" below). Enter your stock in the calculator to see whether each day is covered and what is missing.","매일 특정 아이템만 점수가 됩니다(아래 '아이템별 점수'). 계산기에 보유량을 넣으면 매일 충분한지, 얼마나 부족한지 보입니다.","日ごとに得点になるアイテムは決まっています（下の「アイテムごとの得点」）。計算機に在庫を入れれば、毎日足りるか・何が足りないか分かります。","Cada día solo puntúan ciertos objetos (ver \"Puntos por objeto\"). Mete tu inventario en la calculadora para ver si llegas y cuánto falta."],
+gx:["其餘區塊主要給盟主和指揮看：全州目標、各聯盟目標、對手比較。","其余区块主要给盟主和指挥看：全州目标、各联盟目标、对手比较。","The rest is mainly for leaders and commanders: state target, alliance targets, opponent comparison.","나머지는 주로 맹주·지휘관용입니다: 주 목표, 연맹 목표, 상대 비교.","その他は主に盟主・指揮官向け：州目標、同盟目標、相手比較。","El resto es sobre todo para líderes: objetivo del estado, por alianza y rivales."],
+glh:["名詞解釋","名词解释","Glossary","용어 설명","用語集","Glosario"],
+gl:[
+[["SvS（最強王國）","兩個州的對抗賽，約每 4 週一次。先有 5 天備戰比積分，再打太陽城。"],["備戰期","12/28 到 1/2 的 5 天。每天主題不同，全州積分加總比高低；贏的一方戰鬥日有加成。"],["積分 vs 戰力","戰力是你的實力；積分是備戰期間用掉道具換來的分數。備戰比的是積分，不是戰力。"],["州勳章那一檔","每天個人獎勵的最高一檔（200k～300k），拿到就有州勳章。"],["2.6%","我們訂的每日目標比例：個人戰力 × 2.6%。全州都做到，5 天約 6.0B，可以贏過上季最強的對手。"],["配對","系統依前 100 名戰力和勝率找對手，12/26–27 進行。配對前戰力衝太高，可能配到更強的州。"],["太陽城","戰鬥日（1/2）爭奪的城，在備戰輸的那一州開打。"],["數據／攻略／推測","數據＝wostime 網站；攻略＝攻略網站的分數表；推測＝我們的推算與建議。"]],
+[["SvS（最强王国）","两个州的对抗赛，约每 4 周一次。先有 5 天备战比积分，再打太阳城。"],["备战期","12/28 到 1/2 的 5 天。每天主题不同，全州积分加总比高低；赢的一方战斗日有加成。"],["积分 vs 战力","战力是你的实力；积分是备战期间用掉道具换来的分数。备战比的是积分，不是战力。"],["州勋章那一档","每天个人奖励的最高一档（200k～300k），拿到就有州勋章。"],["2.6%","我们订的每日目标比例：个人战力 × 2.6%。全州都做到，5 天约 6.0B，可以赢过上季最强的对手。"],["配对","系统依前 100 名战力和胜率找对手，12/26–27 进行。配对前战力冲太高，可能配到更强的州。"],["太阳城","战斗日（1/2）争夺的城，在备战输的那一州开打。"],["数据／攻略／推测","数据＝wostime 网站；攻略＝攻略网站的分数表；推测＝我们的推算与建议。"]],
+[["SvS (State of Power)","A contest between two states, about every 4 weeks: 5 prep days of points, then the Sunfire Castle battle."],["Prep week","Dec 28 – Jan 2. Each day has a theme; the state with more total points wins that day and gets bonuses on battle day."],["Points vs power","Power is your strength; points come from what you spend during prep. Prep is decided by points, not power."],["State Medal tier","The top personal reward tier each day (200k–300k); reaching it earns a State Medal."],["2.6%","Our daily target ratio: your power × 2.6%. If everyone hits it, the state makes about 6.0B in 5 days, enough to beat last season's best rival."],["Matchmaking","The game picks opponents by top-100 power and win rate on Dec 26–27. Pushing power right before can pull a stronger state."],["Sunfire Castle","The castle fought over on battle day (Jan 2), in the state that lost prep."],["Data / Guide / Estimate","Data = wostime site; Guide = point tables from guide sites; Estimate = our projection and advice."]],
+[["SvS(최강 왕국)","두 주의 대결, 약 4주마다. 5일 준비전 점수 경쟁 후 태양성 전투."],["준비 기간","12/28~1/2의 5일. 매일 테마가 다르며 주 전체 점수 합계로 승부, 이긴 쪽은 전투일에 버프."],["점수 vs 전력","전력은 실력, 점수는 준비 기간에 아이템을 써서 얻는 값. 준비전은 점수로 겨룹니다."],["주 훈장 단계","매일 개인 보상의 최고 단계(200k~300k). 달성하면 주 훈장 획득."],["2.6%","우리가 정한 일일 목표 비율: 개인 전력 × 2.6%. 모두 달성하면 5일 약 6.0B로 지난 시즌 최강 상대도 이깁니다."],["매칭","12/26–27에 상위 100명 전력과 승률로 상대를 정합니다. 직전에 전력을 올리면 더 강한 상대가 걸릴 수 있습니다."],["태양성","전투일(1/2)에 다투는 성, 준비전에서 진 주에서 열립니다."],["데이터/공략/추정","데이터=wostime, 공략=공략 사이트 점수표, 추정=우리의 계산과 제안."]],
+[["SvS（最強王国）","2つの州の対抗戦、約4週ごと。5日間の準備でポイントを競い、その後太陽城戦。"],["準備期間","12/28〜1/2の5日間。日ごとにテーマがあり、州の合計ポイントで勝敗。勝った側は戦闘日にボーナス。"],["ポイントと戦力","戦力は実力、ポイントは準備期間にアイテムを使って得る点数。準備はポイントで競います。"],["州勲章の段階","毎日の個人報酬の最高段階（200k〜300k）。達成で州勲章。"],["2.6%","当州の1日目標の比率：自分の戦力 × 2.6%。全員が達成すれば5日で約6.0B、前回最強の相手にも勝てます。"],["マッチング","12/26–27に上位100名の戦力と勝率で相手が決まります。直前に戦力を上げると強い州に当たることも。"],["太陽城","戦闘日（1/2）に争う城。準備で負けた州で開戦。"],["データ／攻略／推定","データ＝wostime、攻略＝攻略サイトの得点表、推定＝当方の試算と提案。"]],
+[["SvS (Estado de Poder)","Enfrentamiento entre dos estados cada ~4 semanas: 5 días de preparación por puntos y luego la batalla del Castillo del Sol."],["Semana de preparación","Del 28/12 al 2/1. Cada día tiene un tema; gana el estado con más puntos y obtiene ventajas el día de batalla."],["Puntos vs poder","El poder es tu fuerza; los puntos salen de lo que gastas en la preparación. Se gana por puntos, no por poder."],["Nivel de Medalla","El nivel más alto de recompensa personal diaria (200k–300k); al alcanzarlo ganas una Medalla del Estado."],["2,6%","Nuestro objetivo diario: tu poder × 2,6%. Si todos llegan, el estado suma ~6,0B en 5 días y supera al mejor rival de la temporada pasada."],["Emparejamiento","El juego elige rival por el poder del top 100 y el historial el 26–27/12. Subir poder justo antes puede traer un rival más fuerte."],["Castillo del Sol","El castillo que se disputa el día de batalla (2/1), en el estado que perdió la preparación."],["Dato / Guía / Estimación","Dato = web wostime; Guía = tablas de puntos de guías; Estimación = nuestro cálculo y consejo."]]],
+sbn:["橘色是我們，白線是我們這次的目標；越長代表上一季備戰拿的分越多。","橘色是我们，白线是我们这次的目标；越长代表上一季备战拿的分越多。","Orange is us; the white line is our target. Longer bars scored more last season.","주황색이 우리, 흰 선이 이번 목표. 막대가 길수록 지난 시즌 점수가 높았습니다.","オレンジが自州、白線が今回の目標。長いほど前回の得点が多い。","Naranja somos nosotros; la línea blanca es el objetivo. Barra más larga = más puntos la temporada pasada."],
+s2h:["怎麼看：「每人每天平均」＝聯盟每天目標 ÷ 人數，也就是每位盟友每天大約要拿的分數。戰力高的人要多拿，新手可以少一點。","怎么看：「每人每天平均」＝联盟每天目标 ÷ 人数，也就是每位盟友每天大约要拿的分数。战力高的人要多拿，新手可以少一点。","How to read: \"Per member / day\" = the alliance's daily target ÷ members, roughly what each member should score a day. Strong players carry more, newer ones less.","읽는 법: '1인 1일 평균' = 연맹 일일 목표 ÷ 인원, 즉 멤버 1명이 하루에 얻을 대략의 점수. 강한 사람이 더, 신규는 덜.","読み方：「1人1日平均」＝同盟の1日目標 ÷ 人数、各メンバーが1日に取るおおよその得点。強い人は多めに、新人は少なめでOK。","Cómo leerlo: \"Por miembro / día\" = objetivo diario ÷ miembros, lo que cada uno debería sumar. Los fuertes aportan más, los nuevos menos."],
+s3h:["不知道選哪一份？小號或新手看「入門」，主力看「州勳章」。最下面一行是 12/27 前要存到的總量。","不知道选哪一份？小号或新手看「入门」，主力看「州勋章」。最下面一行是 12/27 前要存到的总量。","Not sure which list? Smaller or newer accounts use \"Starter\"; main players use \"State Medal\". The last line is what to have saved by Dec 27.","어느 목록? 소형·신규 계정은 '입문', 주력은 '주 훈장'. 마지막 줄이 12/27까지 모아야 할 총량입니다.","どちら？小さい・新しいアカウントは「入門」、主力は「州勲章」。最後の行が12/27までに貯める総量。","¿Cuál? Cuentas pequeñas o nuevas: \"Básico\"; jugadores principales: \"Medalla\". La última línea es lo que debes tener guardado el 27/12."],
+s4h:["用法：最上面填戰力（單位百萬，例如 52.3），下面填你背包裡的數量，沒有的填 0。右邊每一條是一天：橘色＝達標，藍色＝還差，下面會寫還差多少。","用法：最上面填战力（单位百万，例如 52.3），下面填你背包里的数量，没有的填 0。右边每一条是一天：橘色＝达标，蓝色＝还差，下面会写还差多少。","How to use: enter your power at the top (in millions, e.g. 52.3), then the counts in your backpack (0 if none). Each bar on the right is one day: orange = target met, blue = short, with what's missing written below.","사용법: 맨 위에 전력(백만 단위, 예 52.3), 아래에 가방 속 수량(없으면 0). 오른쪽 막대가 하루씩: 주황=달성, 파랑=부족, 아래에 부족분 표시.","使い方：一番上に戦力（百万単位、例 52.3）、下にバッグ内の数量（なければ0）。右の各バーが1日分：オレンジ＝達成、青＝不足、下に不足分を表示。","Uso: arriba tu poder (en millones, p. ej. 52,3) y debajo lo que tienes en la mochila (0 si nada). Cada barra es un día: naranja = cumplido, azul = falta, y debajo cuánto."]
+});
+
 const IT={sp:["加速（小時）","加速（小时）","Speedups (hours)","가속(시간)","加速（時間）","Aceleradores (horas)"],fc:["火晶","火晶","Fire Crystals","화정","火晶","Cristales de Fuego"],fs:["火晶碎片","火晶碎片","Fire Crystal Shards","화정 조각","火晶の欠片","Fragmentos de Cristal"],rf:["精煉火晶","精炼火晶","Refined Fire Crystals","정련 화정","精錬火晶","Cristales refinados"],wh:["幸運轉盤次數","幸运转盘次数","Lucky Wheel spins","행운 룰렛 횟수","ルーレット回数","Tiradas de Ruleta"],ep:["史詩英雄碎片","史诗英雄碎片","Epic hero shards","에픽 영웅 조각","エピック英雄の欠片","Fragmentos épicos"],my:["神話英雄碎片","神话英雄碎片","Mythic hero shards","신화 영웅 조각","神話英雄の欠片","Fragmentos míticos"],pt:["極地巨獸集結（你發起）","极地巨兽集结（你发起）","Polar Terror rallies you lead","극지 거수 집결(주도)","極地巨獣の集結（発起）","Rallies de Terror Polar que lideras"],bs:["野獸 Lv26–30 擊殺","野兽 Lv26–30 击杀","Beast kills Lv26–30","야수 Lv26–30 처치","野獣 Lv26–30 討伐","Bestias Lv26–30"],t10:["T10 士兵訓練數","T10 士兵训练数","T10 troops trained","T10 병사 훈련 수","T10 兵士の訓練数","Tropas T10 entrenadas"],t9:["T9 士兵訓練數","T9 士兵训练数","T9 troops trained","T9 병사 훈련 수","T9 兵士の訓練数","Tropas T9 entrenadas"],es:["英雄裝備精華石","英雄装备精华石","Hero Gear Essence Stones","영웅 장비 정수석","英雄装備エッセンス石","Piedras de esencia"],wg:["專屬裝備零件","专属装备零件","Exclusive Gear widgets","전용 장비 부품","専用装備パーツ","Piezas de equipo exclusivo"],
 pw:["我的戰力（M，百萬）","我的战力（M，百万）","My power (M, millions)","내 전력(M, 백만)","自分の戦力（M、百万）","Mi poder (M, millones)"],
 ra:["稀有英雄碎片","稀有英雄碎片","Rare hero shard","희귀 영웅 조각","レア英雄の欠片","Fragmento raro"],xs:["專家印記（非普通）","专家印记（非普通）","Expert Sigil (not common)","전문가 인장(일반 제외)","専門家の印（通常以外）","Sello de experto (no común)"],pa:["寵物進階 +1 分","宠物进阶 +1 分","Pet advancement +1","펫 진급 +1","ペット進化 +1","Evolución de mascota +1"],wm:["高級野性印記（寵物精煉）","高级野性印记（宠物精炼）","Advanced Wild Mark (pet refining)","고급 야성 인장(펫 정련)","上級野生の印（ペット精錬）","Marca salvaje avanzada"],cc:["領主飾品上限 +1","领主饰品上限 +1","Chief Charm score +1","영주 장신구 +1","領主チャーム +1","Amuleto del jefe +1"],cg:["領主裝備分數 +1","领主装备分数 +1","Chief Gear score +1","영주 장비 +1","領主装備 +1","Equipo del jefe +1"],mi:["秘銀","秘银","Mithril","미스릴","ミスリル","Mithril"],pr:["晉升士兵","晋升士兵","Troop promotion","병사 승급","兵士の昇格","Ascenso de tropas"],prv:["兩級差額","两级差额","tier difference","등급 차이","段階差","diferencia"],sp1:["1 分鐘加速","1 分钟加速","1-minute speedup","1분 가속","1分加速","Acelerador de 1 min"],ga:["採集 1,000 肉／木","采集 1,000 肉／木","Gather 1,000 meat / wood","채집 고기/나무 1,000","採集 肉/木 1,000","Recolectar 1.000 carne/madera"]};
@@ -606,6 +652,7 @@ function render(){
   $("ptbl").innerHTML=`<thead><tr>${T.pth[li].map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${PT.map(p=>`<tr><td class="w">${esc(IT[p[0]][li])}</td><td>${typeof p[1]==="number"?n0(p[1]):esc(IT[p[1]][li])}</td><td>${p[2]}</td></tr>`).join("")}</tbody>`;
   $("tl").innerHTML=TL.map(x=>`<li class="${x[1]?"key":""}"><div class="d">${x[0]}</div><div>${esc(x[2][li])} <span class="tag t-i">${t("inf")}</span></div></li>`).join("");
   $("otbl").innerHTML=`<thead><tr>${T.oth[li].map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${D.states.filter(s=>s.id!=="4653").map(o=>`<tr class="${o.id===D.us?"us":""}"><td>#${esc(o.id)}</td><td>${(+o.p).toFixed(2)}B</td><td>+${(+o.g).toFixed(2)}B</td><td>${(+o.prep).toFixed(2)}B</td><td>${T.lk[li][o.lk]??""}</td></tr>`).join("")}</tbody>`;
+  $("gloss").innerHTML=T.gl[li].map(g=>`<div><dt>${esc(g[0])}</dt><dd>${esc(g[1])}</dd></div>`).join("");
   calc();draw();
 }
 function pick(){const h=location.hash.slice(1).toLowerCase();let i=LANGS.findIndex(l=>l[0]===h);
