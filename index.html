@@ -51,7 +51,7 @@ h1{font:800 clamp(30px,4.6vw,52px)/1.05 "Saira Condensed",system-ui,sans-serif;m
 .sr .t i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,#4f8fbf,var(--ice));border-radius:3px}
 .sr.us .t i{background:linear-gradient(90deg,#d9531c,var(--fire))}
 .sr.tg .t i{background:repeating-linear-gradient(135deg,var(--fire) 0 6px,#ffb184 6px 12px)}
-.sr .v{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.sr .v{text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums}
 .sr .t .ln{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--snow)}
 h2{font:800 clamp(24px,3vw,34px)/1.1 "Saira Condensed",system-ui,sans-serif;margin:0 0 6px;text-wrap:balance}
 h3{font-size:18px;margin:0 0 8px}
@@ -62,10 +62,10 @@ h3{font-size:18px;margin:0 0 8px}
 .t-i{background:#ff7a2f22;color:var(--fireT);border:1px solid #ff7a2f66}
 .scroll{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:15px}
-th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums}
 th{font-size:14px;color:var(--mut);font-weight:600}
-th:first-child,td:first-child{text-align:left}
-td.w{white-space:normal;text-align:left}
+th:first-child,td:first-child{text-align:start}
+td.w{white-space:normal;text-align:start}
 tr.us td{background:#ff7a2f1c;font-weight:700}
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,36px)}
@@ -897,7 +897,7 @@ tr.us td{background:#ff7a2f1c;font-weight:700}
 {
 {const ph=document.querySelector(".photo");if(ph)document.getElementById("bgp").style.backgroundImage="url(\""+ph.src+"\")";}
 let D;try{D=JSON.parse(document.getElementById("data").textContent);}catch(e){D={asof:"",us:"4688",states:[],alliances:[],hist:[]};}
-const LANGS=[["zh-tw","繁中","zh-Hant"],["zh-cn","简中","zh-Hans"],["en","EN","en"],["ko","한국어","ko"],["ja","日本語","ja"],["es","ES","es"]];
+const LANGS=[["zh-tw","繁中","zh-Hant"],["zh-cn","简中","zh-Hans"],["en","EN","en"],["ko","한국어","ko"],["ja","日本語","ja"],["es","ES","es"],["fr","FR","fr"],["ar","العربية","ar"]];
 const T={
 h1:["全州目標 {T5}：每人每天拿出自己戰力的 2.6%","全州目标 {T5}：每人每天拿出自己战力的 2.6%","State target {T5}: every chief scores 2.6% of their own power each prep day","주 목표 {T5}: 준비 기간 매일 각자 전력의 2.6%를 점수로","州目標 {T5}：準備期間の毎日、各自の戦力の 2.6% を得点に","Objetivo del estado {T5}: cada jefe suma el 2,6% de su poder cada día"],
 lede:["上一季我們拿 {LAST} 贏了 #4653，但候選對手中最強的 #{BRS} 拿了 {BR}。下面把目標拆成聯盟、個人和道具數量。所有時間為 UTC。","上一季我们拿 {LAST} 赢了 #4653，但候选对手中最强的 #{BRS} 拿了 {BR}。下面把目标拆成联盟、个人和道具数量。所有时间为 UTC。","Last season we won with {LAST} against #4653, but the strongest candidate, #{BRS}, scored {BR}. Below, the target is split into alliance, personal and item counts. All times UTC.","지난 시즌 {LAST}로 #4653에 이겼지만, 후보 중 가장 강한 #{BRS}는 {BR}를 기록했습니다. 아래에서 목표를 연맹·개인·아이템 수량으로 나눴습니다. 모든 시간은 UTC.","前シーズンは {LAST} で #4653 に勝利。しかし最強候補の #{BRS} は {BR}。以下で目標を同盟・個人・アイテム数に分解します。時間はすべて UTC。","La temporada pasada ganamos con {LAST} a #4653, pero el rival más fuerte, #{BRS}, hizo {BR}. Abajo, el objetivo por alianza, jugador y objetos. Horas en UTC."],
@@ -1023,6 +1023,91 @@ const EX={pw:"60",sp:"150",fc:"90",fs:"120",rf:"0",wh:"25",ep:"40",my:"0",pt:"5"
 const KEYS=Object.keys(DEF);
 let li=0,st={...DEF};
 try{const s=JSON.parse(localStorage.getItem("svs4688-calc")||"null");if(s)for(const k of KEYS)if(typeof s[k]==="string")st[k]=s[k];}catch(e){}
+const FRAR={
+h1:["Objectif de la région {T5} : chaque chef marque 2,6 % de sa puissance par jour de préparation","هدف المقاطعة {T5}: كل حاكم يحقق 2.6% من قوته يوميًا خلال التحضير"],
+lede:["La saison dernière, nous avons battu #4653 avec {LAST}, mais le rival le plus fort, #{BRS}, a fait {BR}. Ci-dessous, l'objectif est découpé par alliance, par joueur et en objets. Heures en UTC.","في الموسم الماضي فزنا على #4653 بـ {LAST}، لكن أقوى منافس محتمل #{BRS} حقق {BR}. أدناه نقسم الهدف حسب التحالف واللاعب وعدد العناصر. كل الأوقات بتوقيت UTC."],
+asof:["Données du {ASOF} (mise à jour quotidienne)","البيانات حتى {ASOF} (تحديث يومي)"],
+dat:["Donnée","بيانات"],gd:["Guide","دليل"],inf:["Estimation","تقدير"],
+k1:["Objectif de la région sur 5 jours (précédent : {LAST})","هدف المقاطعة لـ 5 أيام (السابق: {LAST})"],
+k2v:["28/12 00:00","28/12 00:00"],
+k2:["Début du jour 1 de préparation (estimation, UTC)","بداية اليوم 1 من التحضير (تقدير، UTC)"],
+k3:["Objectif quotidien = ta puissance × 2,6 %","الهدف اليومي = قوتك × 2.6%"],
+k4v:["2/1 12:00","2/1 12:00"],
+k4:["Bataille du Sunfire Castle (estimation, UTC)","معركة قلعة الشمس (تقدير، UTC)"],
+sbh:["Totaux de préparation de la saison passée vs notre objectif (milliards)","مجموع نقاط التحضير في الموسم الماضي مقابل هدفنا (مليار)"],
+tgt:["Objectif","الهدف"],
+s1:["Objectifs à trois niveaux","أهداف على ثلاثة مستويات"],
+s1n:["La saison passée, la région a marqué environ 1,9 % de sa puissance par jour. Pour battre avec marge un rival à {BR}, on monte à 2,6 % : {PW} × 2,6 % ≈ {TD} par jour, {T5} sur 5 jours. L'objectif suit la puissance mise à jour chaque jour.","في الموسم الماضي حققت المقاطعة نحو 1.9% من قوتها يوميًا. للفوز بفارق على منافس بمستوى {BR} نرفعها إلى 2.6%: {PW} × 2.6% ≈ {TD} يوميًا، و{T5} خلال 5 أيام. الهدف يتحدث مع القوة يوميًا."],
+c1h:["Région","المقاطعة"],
+c1:[["{T5} sur 5 jours (précédent : {LAST}, {UP})","Aucun jour sous 1,0B (minimum passé : 0,61B)","Vérifiez le score avant chaque réinitialisation ; si on est derrière, concentrez-vous sur le thème du jour"],["{T5} خلال 5 أيام (السابق: {LAST}، {UP})","لا يقل أي يوم عن 1.0B (أدنى يوم سابق: 0.61B)","راجعوا نقاط المقاطعة قبل كل إعادة ضبط؛ إن كنا متأخرين فركزوا على موضوع ذلك اليوم"]],
+c2h:["Alliance","التحالف"],
+c2v:["Puissance × 2,6 % / jour","قوة التحالف × 2.6% / يوم"],
+c2:[["Exemple : {A0} {A0P} → {A0D} par jour","Les 8 premières alliances ≈ {A8} par jour, {A8P} de la région","Les chefs d'alliance publient les scores chaque jour et relancent ceux sous l'objectif"],["مثال: {A0} {A0P} ← {A0D} يوميًا","أقوى 8 تحالفات معًا ≈ {A8} يوميًا، أي {A8P} من المقاطعة","يعلن قادة التحالفات نقاط الأعضاء يوميًا ويذكّرون من لم يبلغ الهدف"]],
+c3h:["Minimum personnel","الحد الأدنى الشخصي"],
+c3:[["Atteindre chaque jour le palier le plus haut (3e) : 200k / 270k / 300k / 300k / 250k","Avec 50M de puissance, à 2,6 % il faut 1,3M par jour","Entre ton stock dans le calculateur ci-dessous pour voir si chaque jour est couvert"],["بلوغ أعلى مستوى (الثالث) يوميًا: 200k / 270k / 300k / 300k / 250k","بقوة 50M وبنسبة 2.6% تحتاج 1.3M يوميًا","أدخل مخزونك في الحاسبة أدناه لترى إن كان كل يوم مغطى"]],
+s8:["Évolution de la puissance (milliards)","تطور القوة (مليار)"],
+s8n:["Un point est ajouté chaque jour. L'orange, c'est nous ; surveillez qui nous rattrape avant l'appariement.","تضاف نقطة كل يوم. البرتقالي هو نحن؛ راقبوا من يلحق بنا قبل المطابقة."],
+s2:["Objectif quotidien par alliance","الهدف اليومي لكل تحالف"],
+s2n:["Puissance et membres d'après le classement wostime (donnée) ; objectif = puissance × 2,6 % (estimation).","القوة وعدد الأعضاء من ترتيب wostime (بيانات)؛ الهدف = قوة التحالف × 2.6% (تقدير)."],
+ath:[["Alliance","Puissance","Membres","Par jour","5 jours","Par membre / jour"],["التحالف","القوة","الأعضاء","يوميًا","5 أيام","لكل عضو / يوم"]],
+s3:["Combien économiser : deux listes","كم تدّخر: قائمتان"],
+s3n:["Calculé avec le barème des guides (T9 au lieu de T10 : 45 points, quantité × 1,33). Chaque jour atteint juste le palier.","محسوبة وفق جدول نقاط الأدلة (T9 بدل T10: 45 نقطة، الكمية × 1.33). كل يوم يتجاوز المستوى بالكاد."],
+tA:["Débutant : 1er palier chaque jour (270k au total)","مبتدئ: المستوى الأول يوميًا (المجموع 270k)"],
+tB:["Palier max : 3e palier chaque jour (1,32M au total)","أعلى مستوى: المستوى الثالث يوميًا (المجموع 1.32M)"],
+tth:[["Jour","Thème","Palier","Comment"],["اليوم","الموضوع","المستوى","الطريقة"]],
+save:["À garder :","احتفظ بـ:"],
+th:["Accélérateurs","التسريعات"],
+fcN:["Cristaux Ardents","الكريستال الناري"],
+spN:["tours de Roue de la Chance","لفات عجلة الحظ"],
+epN:["Fragments de Héros Épiques","شظايا أبطال ملحمية"],
+ptN:["rallyes Terreur Polaire","تجمعات الوحش القطبي"],
+bsN:["bêtes Nv26+","وحوش مستوى 26+"],
+trN:["troupes T10","قوات T10"],
+themes:[["Construction de Ville","Amélioration des Compétences Basiques","Élimination de Bête","Développement de Héros","Boost de Puissance"],["بناء المدينة","ترقية المهارات الأساسية","ذبح الوحش","نموّ البطل","تعزيز القوة"]],
+s4:["Calculateur : mon stock suffit-il ?","الحاسبة: هل يكفي مخزوني؟"],
+s4n:["Entre ta puissance et ton stock. Accélérateurs et Cristaux Ardents sont répartis entre les jours 1 et 5, tours de roue et fragments au jour 2, bêtes au jour 3, troupes et équipement au jour 4. La ligne blanche est le palier max (3e). Enregistré seulement dans ton navigateur.","أدخل قوتك ومخزونك. تُقسم التسريعات والكريستال الناري بين اليومين 1 و5، ولفات العجلة والشظايا لليوم 2، والوحوش لليوم 3، والقوات والعتاد لليوم 4. الخط الأبيض هو أعلى مستوى (الثالث). يُحفظ في متصفحك فقط."],
+totl:["Points estimés sur 5 jours / ton objectif (puissance × 2,6 % × 5)","النقاط المتوقعة خلال 5 أيام / هدفك (القوة × 2.6% × 5)"],
+short:["Manque","ينقص"],okT:["Objectif atteint","تم بلوغ الهدف"],or:["ou","أو"],
+ex:["Remplir l'exemple","ملء المثال"],clr:["Effacer","مسح"],
+exN:["Nombres d'exemple, remplace-les par les tiens","أرقام للمثال فقط، استبدلها بأرقامك"],
+s5:["Points par objet","النقاط لكل عنصر"],
+s5n:["Barèmes de outof.games et altema ; ils peuvent changer avec les mises à jour. Le jour 5 dure 34 heures.","جداول outof.games وaltema؛ قد تتغير مع التحديثات. اليوم 5 يستمر 34 ساعة."],
+pth:[["Objet / action","Points","Jours"],["العنصر / الإجراء","النقاط","الأيام"]],
+s6:["Calendrier (UTC)","الجدول الزمني (UTC)"],
+s6n:["Le SvS a lieu toutes les 4 semaines ; la dernière saison allait du 28/11 au 7/12, la suivante est donc 4 semaines après (estimation). Réinitialisation à 00:00 UTC.","يقام SvS كل 4 أسابيع؛ الموسم الماضي كان من 28/11 إلى 7/12، فالتالي بعد 4 أسابيع (تقدير). إعادة الضبط اليومية 00:00 UTC."],
+s7:["Rivaux probables","المنافسون المحتملون"],
+oth:[["Région","Puissance","7 jours","Prép. passée","Probabilité"],["المقاطعة","القوة","7 أيام","التحضير السابق","الاحتمال"]],
+lk:[["Nous","Haute","Moyenne","Moyenne","Moy.-faible","Faible"],["نحن","مرتفع","متوسط","متوسط","متوسط-منخفض","منخفض"]],
+s7n:["Officiel : l'appariement utilise la puissance des 100 meilleurs chefs et l'historique de victoires, le samedi–dimanche. La probabilité est une estimation. Ne forcez pas la puissance avant l'appariement ; gardez les objets pour la préparation.","رسميًا: تعتمد المطابقة على قوة أفضل 100 حاكم ونسبة الفوز السابقة، يومي السبت والأحد. الاحتمال تقدير. لا ترفعوا القوة قبل المطابقة؛ احتفظوا بالعناصر لأسبوع التحضير."],
+src:["Sources : wostime.com (donnée, quotidienne) ; barèmes outof.games et altema (guide) ; objectifs et dates sont nos estimations. Les annonces en jeu priment.","المصادر: wostime.com (بيانات، يومية)؛ جداول النقاط من outof.games وaltema (دليل)؛ الأهداف والمواعيد تقديراتنا. إعلانات اللعبة هي المرجع."],
+fan:["Page non officielle faite par des joueurs, illustrations originales ; sans lien avec l'éditeur du jeu.","صفحة غير رسمية من صنع اللاعبين، والرسوم أصلية؛ لا علاقة لها بناشر اللعبة."],
+g0:["Première fois ? Comprendre la page en 3 étapes","أول مرة؟ افهم الصفحة في 3 خطوات"],
+g1t:["1. Calcule ton objectif quotidien","1. احسب هدفك اليومي"],
+g1:["Multiplie ta puissance par 2,6 %. Avec 50M de puissance, vise 1,3M de points par jour. Au minimum, atteins chaque jour le palier le plus haut (3e).","اضرب قوتك في 2.6%. بقوة 50M استهدف 1.3M نقطة يوميًا. وعلى الأقل ابلغ أعلى مستوى (الثالث) كل يوم."],
+g2t:["2. Jusqu'au 27/12 : garde, ne dépense pas","2. حتى 27/12: ادّخر ولا تنفق"],
+g2:["Garde accélérateurs, Cristaux Ardents, tours de Roue de la Chance, fragments de héros et endurance. Les utiliser maintenant ne rapporte rien au SvS ; en semaine de préparation, si.","احتفظ بالتسريعات والكريستال الناري ولفات عجلة الحظ وشظايا الأبطال والطاقة. استخدامها الآن لا يمنح نقاط SvS؛ أما في أسبوع التحضير فنعم."],
+g3t:["3. Dès le 28/12 : dépense selon le thème du jour","3. من 28/12: أنفق حسب موضوع اليوم"],
+g3:["Chaque jour, seuls certains objets rapportent des points (voir « Points par objet »). Entre ton stock dans le calculateur pour savoir si chaque jour est couvert et ce qui manque.","كل يوم تُحتسب عناصر معينة فقط (انظر «النقاط لكل عنصر»). أدخل مخزونك في الحاسبة لتعرف إن كان كل يوم مغطى وما الذي ينقص."],
+gx:["Le reste sert surtout aux chefs d'alliance : objectif de la région, objectifs par alliance, comparaison des rivaux.","بقية الأقسام موجهة أساسًا للقادة: هدف المقاطعة وأهداف التحالفات ومقارنة المنافسين."],
+glh:["Glossaire","المصطلحات"],
+gl:[[["SvS (Région vs Région)","Affrontement entre deux régions toutes les ~4 semaines : 5 jours de préparation aux points, puis la bataille du Sunfire Castle."],["Semaine de préparation","Du 28/12 au 2/1. Un thème par jour ; la région avec le plus de points gagne et obtient des bonus le jour de bataille."],["Points vs puissance","La puissance est ta force ; les points viennent de ce que tu dépenses pendant la préparation. On gagne aux points, pas à la puissance."],["Palier le plus haut (3e)","Le palier de récompense personnelle le plus élevé chaque jour (200k–300k) ; c'est notre ligne minimale."],["2,6 %","Notre ratio quotidien : ta puissance × 2,6 %. Si tout le monde l'atteint, la région fait ~6,0B en 5 jours, assez pour battre le meilleur rival de la saison passée."],["Appariement","Le jeu choisit le rival selon la puissance du top 100 et le taux de victoire les 26–27/12. Monter la puissance juste avant peut attirer une région plus forte."],["Sunfire Castle","Le château disputé le jour de bataille (2/1), dans la région qui a perdu la préparation."],["Donnée / Guide / Estimation","Donnée = site wostime ; Guide = barèmes des sites de guides ; Estimation = nos calculs et conseils."]],[["SvS (المقاطعة ضد المقاطعة)","مواجهة بين مقاطعتين كل 4 أسابيع تقريبًا: 5 أيام تحضير بالنقاط ثم معركة قلعة الشمس."],["أسبوع التحضير","من 28/12 إلى 2/1. لكل يوم موضوع؛ المقاطعة صاحبة النقاط الأعلى تفوز وتحصل على مكافآت يوم المعركة."],["النقاط مقابل القوة","القوة هي قدرتك؛ والنقاط تأتي مما تنفقه أثناء التحضير. الفوز بالنقاط لا بالقوة."],["أعلى مستوى (الثالث)","أعلى مستوى للمكافأة الشخصية يوميًا (200k–300k)؛ وهو حدنا الأدنى."],["2.6%","نسبتنا اليومية: قوتك × 2.6%. إن حققها الجميع تصل المقاطعة إلى نحو 6.0B في 5 أيام، وهذا يكفي للفوز على أقوى منافس في الموسم الماضي."],["المطابقة","تختار اللعبة المنافس حسب قوة أفضل 100 ونسبة الفوز يومي 26–27/12. رفع القوة قبلها مباشرة قد يجلب مقاطعة أقوى."],["قلعة الشمس","القلعة التي يتم التنافس عليها يوم المعركة (2/1)، في المقاطعة الخاسرة في التحضير."],["بيانات / دليل / تقدير","بيانات = موقع wostime؛ دليل = جداول مواقع الأدلة؛ تقدير = حساباتنا ونصائحنا."]]],
+sbn:["L'orange, c'est nous ; la ligne blanche est notre objectif. Barre plus longue = plus de points la saison passée.","البرتقالي هو نحن؛ والخط الأبيض هدفنا. الشريط الأطول = نقاط أكثر في الموسم الماضي."],
+s2h:["Lecture : « Par membre / jour » = objectif quotidien de l'alliance ÷ membres, soit à peu près ce que chacun doit marquer. Les plus forts en font plus, les nouveaux moins.","طريقة القراءة: «لكل عضو / يوم» = هدف التحالف اليومي ÷ عدد الأعضاء، أي ما يجب أن يحققه كل عضو تقريبًا. الأقوياء أكثر والجدد أقل."],
+s3h:["Laquelle choisir ? Petits comptes ou nouveaux : « Débutant » ; joueurs principaux : « Palier max ». La dernière ligne est ce qu'il faut avoir gardé au 27/12.","أي قائمة؟ الحسابات الصغيرة أو الجديدة: «مبتدئ»؛ اللاعبون الأساسيون: «أعلى مستوى». السطر الأخير هو ما يجب ادخاره بحلول 27/12."],
+s4h:["Mode d'emploi : en haut ta puissance (en millions, ex. 52,3), puis les quantités dans ton sac (0 si rien). Chaque barre à droite = un jour : orange = atteint, bleu = manque, avec le détail en dessous.","طريقة الاستخدام: في الأعلى قوتك (بالملايين، مثل 52.3)، ثم الكميات في حقيبتك (0 إن لم توجد). كل شريط يمثل يومًا: برتقالي = تحقق، أزرق = ينقص، مع التفاصيل أسفله."],
+cap:["* Une alliance compte 100 membres max. wostime en affiche plus pour les académies (ex. [win] 148, [frl] 117), sans doute en comptant d'anciens membres ; le tableau utilise donc 100.","* الحد الأقصى للتحالف 100 عضو. يعرض wostime أكثر لتحالفات الأكاديمية (مثل [win] 148 و[frl] 117)، غالبًا بحساب أعضاء سابقين؛ لذا يستخدم الجدول 100."],
+t50:["Top 50 des joueurs de la région","أفضل 50 لاعبًا في المقاطعة"],
+t50n:["Construit à partir des listes des 6 premières alliances sur wostime (les membres des académies sont sous le seuil du n°50). wostime n'a pas de « jours connectés » ni de « dernière connexion » ; l'activité est donc jugée sur la puissance relevée chaque jour : aucun changement pendant 3 jours ou plus = « Stagnant » (peut-être inactif). Relevés depuis le 9/12 ; verdicts vers le 12/12.","مبني من قوائم أعضاء أقوى 6 تحالفات على wostime (أعضاء الأكاديميات تحت حد المركز 50). لا يوفر wostime «أيام الاتصال» أو «آخر ظهور»، لذا نقيس النشاط بالقوة المسجلة يوميًا: عدم التغير 3 أيام أو أكثر = «راكد» (ربما غير نشط). بدأ التسجيل في 9/12؛ والأحكام من نحو 12/12."],
+t50k1:["Puissance totale du Top 50","القوة الإجمالية لأفضل 50"],t50k2:["Part de la région","النسبة من قوة المقاطعة"],t50k3:["Seuil du n°50","حد المركز 50"],t50k4:["Au niveau FC","وصلوا إلى مستوى FC"],
+t50a:["Joueurs par alliance","اللاعبون حسب التحالف"],t50f:["Niveaux de Chaudière","مستويات حجرة الاحتراق"],
+t50h:[["#","Chef","Alliance","Chaudière","Puissance","Variation depuis le suivi","Activité"],["#","الحاكم","التحالف","حجرة الاحتراق","القوة","التغير منذ بدء التتبع","النشاط"]],
+stA:["En collecte","قيد الجمع"],stO:["Actif","نشط"],stI:["Stagnant {n} j","راكد {n} يوم"],unk:["n/d","غير متوفر"]
+};
+const FRAR_IT={sp:["Accélérateurs (heures)","التسريعات (ساعات)"],fc:["Cristaux Ardents","الكريستال الناري"],fs:["Fragments de Cristal Ardent","شظايا الكريستال الناري"],rf:["Cristaux Ardents Raffinés","الكريستال الناري المكرر"],wh:["Tours de Roue de la Chance","لفات عجلة الحظ"],ep:["Fragments de Héros Épiques","شظايا الأبطال الملحمية"],my:["Fragments de Héros Mythiques","شظايا الأبطال الخيالية"],pt:["Rallyes Terreur Polaire que tu lances","تجمعات الوحش القطبي التي تقودها"],bs:["Bêtes éliminées Nv26–30","وحوش مستوى 26–30"],t10:["Troupes T10 entraînées","قوات T10 المدربة"],t9:["Troupes T9 entraînées","قوات T9 المدربة"],es:["Pierres d'Essence d'Équipement de Héros","أحجار جوهر عتاد البطل"],wg:["Composants d'Équipement Exclusif de Héros","أجزاء عتاد البطل الحصري"],pw:["Ma puissance (M, millions)","قوتي (M، بالملايين)"],ra:["Fragment de Héros Rare","شظية بطل نادرة"],xs:["Emblème d'Expert (non commun)","ختم الخبير (غير عادي)"],pa:["Avancement d'animal +1","تقدم الحيوان الأليف +1"],wm:["Marque Sauvage avancée (raffinage)","علامة برية متقدمة (تكرير)"],cc:["Talisman du Chef +1","تميمة الحاكم +1"],cg:["Équipement du Chef +1","عتاد الحاكم +1"],mi:["Mithril","ميثريل"],pr:["Promotion de troupes","ترقية القوات"],prv:["différence de niveau","فرق المستوى"],sp1:["Accélérateur 1 min","تسريع دقيقة واحدة"],ga:["Récolter 1 000 viande / bois","جمع 1,000 لحم / خشب"]};
+const FRAR_TL=[["Accumuler : suivez les listes ; des événements hebdomadaires, prenez seulement l'essentiel","الادخار: اتبعوا القوائم؛ ومن الفعاليات الأسبوعية خذوا الأساسي فقط"],["Appariement SvS (début samedi, résultat dimanche)","مطابقة SvS (تبدأ السبت، النتيجة الأحد)"],["Jour 1 Construction de Ville","اليوم 1 بناء المدينة"],["Jour 2 Amélioration des Compétences Basiques","اليوم 2 ترقية المهارات الأساسية"],["Jour 3 Élimination de Bête","اليوم 3 ذبح الوحش"],["Jour 4 Développement de Héros","اليوم 4 نموّ البطل"],["Jour 5 Boost de Puissance (34 h, jusqu'au 2/1 10:00)","اليوم 5 تعزيز القوة (34 ساعة، حتى 2/1 10:00)"],["Phase de bataille ; le Sunfire Castle ouvre à 12:00 dans la région qui a perdu la préparation","مرحلة المعركة؛ تفتح قلعة الشمس 12:00 في المقاطعة الخاسرة في التحضير"]];
+for(const [k,v] of Object.entries(T)){const x=FRAR[k];v[6]=x?x[0]:v[2];v[7]=x?x[1]:v[2];}
+for(const [k,v] of Object.entries(IT)){const x=FRAR_IT[k];v[6]=x?x[0]:v[2];v[7]=x?x[1]:v[2];}
+TL.forEach((t,i)=>{const x=FRAR_TL[i];t[2][6]=x?x[0]:t[2][2];t[2][7]=x?x[1]:t[2][2];});
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const loc=()=>LANGS[li][2];
 const n0=n=>Math.round(n).toLocaleString(loc());
@@ -1081,10 +1166,10 @@ function draw(){
 }
 const ro=new ResizeObserver(draw);ro.observe($("fig"));
 function render(){
-  document.documentElement.lang=loc();
+  document.documentElement.lang=loc();document.documentElement.dir=li===7?"rtl":"ltr";
   for(const el of document.querySelectorAll("[data-i]")){if(T[el.dataset.i])el.textContent=t(el.dataset.i);}
-  document.title=["4688 SvS 戰情簡報","4688 SvS 战情简报","4688 SvS Briefing","4688 SvS 브리핑","4688 SvS ブリーフィング","Informe SvS 4688"][li];
-  $("asof").textContent=t("asof");$("kT5").textContent=V.T5;$("c1v").textContent=V.TD+" / "+["天","天","day","일","日","día"][li];
+  document.title=["4688 SvS 戰情簡報","4688 SvS 战情简报","4688 SvS Briefing","4688 SvS 브리핑","4688 SvS ブリーフィング","Informe SvS 4688","Briefing SvS 4688","موجز SvS 4688"][li];
+  $("asof").textContent=t("asof");$("kT5").textContent=V.T5;$("c1v").textContent=V.TD+" / "+["天","天","day","일","日","día","jour","يوم"][li];
   $("langs").innerHTML=LANGS.map((l,i)=>`<button type="button" data-l="${i}" aria-pressed="${i===li}">${l[1]}</button>`).join("");
   const tv=T5/1e9,bars=D.states.filter(s=>s.prep).map(s=>[s.id,s.prep]).sort((a,b)=>b[1]-a[1]),mx=Math.max(tv,...bars.map(b=>b[1]))*1.1;
   $("sbars").innerHTML=bars.map(s=>`<div class="sr ${s[0]===D.us?"us":""}"><span>#${esc(s[0])}</span><div class="t"><i style="width:${s[1]/mx*100}%"></i><span class="ln" style="left:${tv/mx*100}%"></span></div><span class="v">${s[1].toFixed(2)}</span></div>`).join("")+`<div class="sr tg"><span>${esc(t("tgt"))}</span><div class="t"><i style="width:${tv/mx*100}%"></i></div><span class="v">${tv.toFixed(2)}</span></div>`;
@@ -1112,7 +1197,7 @@ function render(){
 }
 function pick(){const h=location.hash.slice(1).toLowerCase();let i=LANGS.findIndex(l=>l[0]===h);
   if(i<0){try{const s=localStorage.getItem("svs4688-lang");i=LANGS.findIndex(l=>l[0]===s);}catch(e){}}
-  if(i<0){const n=(navigator.language||"").toLowerCase();i=/^zh-(cn|sg|hans)/.test(n)?1:n.startsWith("zh")?0:n.startsWith("ko")?3:n.startsWith("ja")?4:n.startsWith("es")?5:n.startsWith("en")?2:0;}
+  if(i<0){const n=(navigator.language||"").toLowerCase();i=/^zh-(cn|sg|hans)/.test(n)?1:n.startsWith("zh")?0:n.startsWith("ko")?3:n.startsWith("ja")?4:n.startsWith("es")?5:n.startsWith("fr")?6:n.startsWith("ar")?7:n.startsWith("en")?2:0;}
   li=i;render();}
 $("langs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;li=+b.dataset.l;try{localStorage.setItem("svs4688-lang",LANGS[li][0]);}catch(x){}try{history.replaceState(null,"","#"+LANGS[li][0]);}catch(x){}render();});
 $("inp").addEventListener("input",e=>{const k=e.target.dataset.k;if(!k)return;st[k]=e.target.value;calc();});
