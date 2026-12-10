@@ -616,6 +616,9 @@ function drawCmp(){
    let py=-99;lab.forEach(a=>{const y=Math.max(a[0],py+14);py=y;g+=`<text x="${W-m.r+8}" y="${y+4}" font-size="12" font-weight="700" fill="${a[2]}" direction="ltr">${esc(a[1])}</text>`;});
    f.setAttribute("viewBox",`0 0 ${W} ${H}`);f.innerHTML=g;}
 }
+[" 部隊小技巧：現在練兵不要用加速（加速留到第 1、2、5 天每分鐘 30 分）。兵營空著就不開加速慢慢練 T9，第 4 天再晉升成 T10，每個 +15 分；第 4 天直接練 T10 每個 60 分。"," 部队小技巧：现在练兵不要用加速（加速留到第 1、2、5 天每分钟 30 分）。兵营空着就不开加速慢慢练 T9，第 4 天再晋升成 T10，每个 +15 分；第 4 天直接练 T10 每个 60 分。"," Troop tip: don't use speedups on training now (they're worth 30 pts/min on days 1, 2 and 5). Keep barracks busy with T9 without speedups, then promote them to T10 on day 4 for +15 each; training T10 directly on day 4 gives 60 each.",
+" 병력 팁: 지금은 가속을 쓰지 마세요(1·2·5일차에 분당 30점). 병영은 가속 없이 T9를 계속 훈련하고 4일차에 T10으로 승급하면 1명당 +15점, 4일차에 T10을 바로 훈련하면 60점입니다."," 部隊のコツ：今は訓練に加速を使わない（加速は1・2・5日目に1分30点）。兵舎は加速なしでT9を訓練し続け、4日目にT10へ昇格で1体+15点。4日目にT10を直接訓練なら60点。"," Truco de tropas: no uses aceleradores para entrenar ahora (valen 30 pts/min los días 1, 2 y 5). Mantén los cuarteles entrenando T9 sin acelerar y promuévelas a T10 el día 4 (+15 c/u); entrenar T10 directamente el día 4 da 60 c/u.",
+" Astuce troupes : n'utilise pas d'accélérateurs pour entraîner maintenant (30 pts/min les jours 1, 2 et 5). Garde les casernes occupées avec des T9 sans accélérer, puis promeus-les en T10 au jour 4 (+15 chacune) ; entraîner des T10 directement au jour 4 donne 60 chacune."," نصيحة القوات: لا تستخدم التسريعات في التدريب الآن (قيمتها 30 نقطة/دقيقة في الأيام 1 و2 و5). أبقِ الثكنات تعمل على تدريب T9 دون تسريع، ثم رقّها إلى T10 في اليوم 4 (+15 لكل جندي)؛ تدريب T10 مباشرة في اليوم 4 يمنح 60 لكل جندي."].forEach((x,i)=>{T.s3h[i]+=x;});
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const loc=()=>LANGS[li][2];
 const n0=n=>Math.round(n).toLocaleString(loc());
