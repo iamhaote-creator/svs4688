@@ -90,6 +90,7 @@ td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
 .chain li div{position:relative;padding-left:20px}
 .chain li div::before{content:"";position:absolute;left:-12px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--ice);border:3px solid var(--bg)}
 @media(max-width:600px){.chain li{grid-template-columns:5.8em minmax(0,1fr)}.chain li::before{left:calc(5.8em + 10px)}}
+.chain li.go div::before{background:var(--red)}.chain li.go b{color:var(--red)}.chain li.rest div::before{background:#5d7a82}.chain li.rest b{color:var(--mut)}
 footer{padding:30px 0 50px;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
 svg text{font-family:"Noto Sans TC","Noto Sans KR",sans-serif}
 @media(max-width:600px){table{font-size:13px}.tl .row{grid-template-columns:5.5em minmax(0,1fr)}.tl .axis{padding-left:calc(5.5em + 10px)}}
@@ -110,7 +111,7 @@ svg text{font-family:"Noto Sans TC","Noto Sans KR",sans-serif}
 <a href="#faq"><span class="zh">問答</span><span class="en">Q&amp;A</span><span class="ko">Q&amp;A</span></a>
 <a href="#drills"><span class="zh">週六練習</span><span class="en">Saturday drills</span><span class="ko">토요일 훈련</span></a>
 <a href="#chat"><span class="zh">聊天室文字</span><span class="en">Chat text</span><span class="ko">채팅용 문구</span></a>
-<a href="#duo"><span class="zh">兩聯盟反集結</span><span class="en">Two-alliance counter</span><span class="ko">두 연맹 역집결</span></a>
+<a href="#duo"><span class="zh">反集結</span><span class="en">Counter-rally</span><span class="ko">역집결</span></a>
 </nav>
 </header>
 
@@ -215,7 +216,7 @@ svg text{font-family:"Noto Sans TC","Noto Sans KR",sans-serif}
 
 <section class="band" id="pos"><div class="w">
 <h2><span class="zh">位置圖：誰坐在哪裡</span><span class="en">Position map: who sits where</span><span class="ko">배치도: 누가 어디에</span></h2>
-<p class="sub"><span class="zh">座標是建議值。那一格如果是廢墟或已經有人，就沿同一方向往外找最近的空格。攻守兩邊分在王城南北兩側，砲台選在兩邊一樣遠的東城。</span><span class="en">Coordinates are suggestions. If a tile is ruins or taken, move outward along the same line to the nearest free tile. The camps sit on opposite sides (south and north); the turret is the East one, equally far from both.</span><span class="ko">좌표는 권장값입니다. 해당 칸이 폐허거나 이미 사람이 있으면 같은 방향으로 바깥쪽 가장 가까운 빈칸으로 이동하세요. 두 진영은 성의 남·북에 나뉘고, 포탑은 양쪽에서 같은 거리인 동쪽 포탑입니다.</span></p>
+<p class="sub"><span class="zh">三位 TGR 車頭離王城一樣遠（約 12.5 格），所以 12:00:00、:02、:04 依序按集結，落地也會相隔 2 秒。Hacu 離王城最近（約 11.3 格），補兵和搶回都最快。那一格如果不能放主城，就沿同一方向往外找最近的空格，並告訴指揮新的行軍時間。</span><span class="en">The three TGR leaders sit the same distance from the castle (about 12.5 tiles), so pressing at 12:00:00, :02, :04 makes them land 2 s apart. Hacu sits closest (about 11.3 tiles) for the fastest refill and retake. If a tile is not available, move outward along the same line to the nearest free tile and tell the caller your new march time.</span><span class="ko">TGR 집결장 3명은 성에서 같은 거리(약 12.5칸)라 12:00:00, :02, :04에 차례로 누르면 착탄도 2초 간격이 됩니다. Hacu는 성에서 가장 가까워(약 11.3칸) 보충과 탈환이 가장 빠릅니다. 해당 칸에 도시를 둘 수 없으면 같은 방향 바깥쪽 가장 가까운 빈칸으로 옮기고 지휘관에게 새 행군 시간을 알려 주세요.</span></p>
 <div class="card map" style="padding:10px">
 <svg viewBox="0 0 1000 660" role="img" aria-label="Position map with coordinates">
 <polygon points="500,682 1204,330 500,-22 -204,330" fill="#0f2a32" stroke="#2f6774"/>
@@ -260,29 +261,29 @@ svg text{font-family:"Noto Sans TC","Noto Sans KR",sans-serif}
 <polygon points="326,298 340,290 354,298 340,306" fill="#3d6470" stroke="#c9f0f7"/>
 <text x="340" y="284" text-anchor="middle" fill="#7c9ca4" font-size="12" font-weight="400"><tspan class="zh">西境</tspan><tspan class="en">W</tspan><tspan class="ko">서</tspan></text>
 <line x1="500" y1="474" x2="500" y2="330.0" stroke="#ff5b3a" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
-<line x1="404" y1="474" x2="500" y2="330.0" stroke="#ff5b3a" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
-<line x1="596" y1="474" x2="500" y2="330.0" stroke="#ff5b3a" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
-<line x1="500" y1="186" x2="500" y2="330.0" stroke="#3fb3ff" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
-<line x1="404" y1="186" x2="500" y2="330.0" stroke="#3fb3ff" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
-<line x1="596" y1="186" x2="500" y2="330.0" stroke="#3fb3ff" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
+<line x1="420" y1="466" x2="500" y2="330.0" stroke="#ff5b3a" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
+<line x1="580" y1="466" x2="500" y2="330.0" stroke="#ff5b3a" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
+<line x1="500" y1="202" x2="500" y2="330.0" stroke="#3fb3ff" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
+<line x1="420" y1="194" x2="500" y2="330.0" stroke="#3fb3ff" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
+<line x1="580" y1="194" x2="500" y2="330.0" stroke="#ffd25e" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
 <circle cx="500" cy="474" r="9" fill="#ff5b3a" stroke="#fff" stroke-width="2"/>
 <text x="500" y="500" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">A Balvenie</text>
 <text x="500" y="515" text-anchor="middle" fill="#9fbcc4" font-size="12">588,588</text>
-<circle cx="404" cy="474" r="9" fill="#ff5b3a" stroke="#fff" stroke-width="2"/>
-<text x="390" y="475" text-anchor="end" fill="#fff" font-size="14" font-weight="700">B Root</text>
-<text x="390" y="491" text-anchor="end" fill="#9fbcc4" font-size="12">585,591</text>
-<circle cx="596" cy="474" r="9" fill="#ff5b3a" stroke="#fff" stroke-width="2"/>
-<text x="610" y="475" text-anchor="start" fill="#fff" font-size="14" font-weight="700">C myseo</text>
-<text x="610" y="491" text-anchor="start" fill="#9fbcc4" font-size="12">591,585</text>
-<circle cx="500" cy="186" r="9" fill="#3fb3ff" stroke="#fff" stroke-width="2"/>
-<text x="500" y="156" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">HACUNAMATATA</text>
-<text x="500" y="171" text-anchor="middle" fill="#9fbcc4" font-size="12">606,606</text>
-<circle cx="404" cy="186" r="9" fill="#3fb3ff" stroke="#fff" stroke-width="2"/>
-<text x="390" y="187" text-anchor="end" fill="#fff" font-size="14" font-weight="700">Peach</text>
-<text x="390" y="203" text-anchor="end" fill="#9fbcc4" font-size="12">603,609</text>
-<circle cx="596" cy="186" r="9" fill="#3fb3ff" stroke="#fff" stroke-width="2"/>
-<text x="610" y="187" text-anchor="start" fill="#fff" font-size="14" font-weight="700">Zelda</text>
-<text x="610" y="203" text-anchor="start" fill="#9fbcc4" font-size="12">609,603</text>
+<circle cx="420" cy="466" r="9" fill="#ff5b3a" stroke="#fff" stroke-width="2"/>
+<text x="406" y="467" text-anchor="end" fill="#fff" font-size="14" font-weight="700">B Root</text>
+<text x="406" y="483" text-anchor="end" fill="#9fbcc4" font-size="12">586,591</text>
+<circle cx="580" cy="466" r="9" fill="#ff5b3a" stroke="#fff" stroke-width="2"/>
+<text x="594" y="467" text-anchor="start" fill="#fff" font-size="14" font-weight="700">C myseo</text>
+<text x="594" y="483" text-anchor="start" fill="#9fbcc4" font-size="12">591,586</text>
+<circle cx="500" cy="202" r="9" fill="#3fb3ff" stroke="#fff" stroke-width="2"/>
+<text x="500" y="172" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">HACUNAMATATA</text>
+<text x="500" y="187" text-anchor="middle" fill="#9fbcc4" font-size="12">605,605</text>
+<circle cx="420" cy="194" r="9" fill="#3fb3ff" stroke="#fff" stroke-width="2"/>
+<text x="406" y="195" text-anchor="end" fill="#fff" font-size="14" font-weight="700">Peach</text>
+<text x="406" y="211" text-anchor="end" fill="#9fbcc4" font-size="12">603,608</text>
+<circle cx="580" cy="194" r="9" fill="#ffd25e" stroke="#fff" stroke-width="2"/>
+<text x="594" y="195" text-anchor="start" fill="#fff" font-size="14" font-weight="700">PoHsuan</text>
+<text x="594" y="211" text-anchor="start" fill="#9fbcc4" font-size="12">608,603</text>
 <line x1="852" y1="330" x2="660" y2="298" stroke="#ff5b3a" stroke-width="2" stroke-dasharray="3 4"/>
 <rect x="845" y="323" width="14" height="14" fill="#ff5b3a" stroke="#fff" stroke-width="2" transform="rotate(45 852 330)"/>
 <text x="866" y="335" fill="#fff" font-size="13"><tspan class="zh">TGR 砲台小隊</tspan><tspan class="en">TGR turret squad</tspan><tspan class="ko">TGR 포탑 분대</tspan> 608,586</text>
@@ -293,30 +294,32 @@ svg text{font-family:"Noto Sans TC","Noto Sans KR",sans-serif}
 </svg>
 </div>
 <div class="scroll" style="margin-top:18px"><table>
-<thead><tr><th><span class="zh">位置</span><span class="en">Spot</span><span class="ko">위치</span></th><th><span class="zh">誰</span><span class="en">Who</span><span class="ko">누구</span></th><th><span class="zh">座標</span><span class="en">Coords</span><span class="ko">좌표</span></th><th><span class="zh">為什麼</span><span class="en">Why</span><span class="ko">이유</span></th></tr></thead>
+<thead><tr><th><span class="zh">誰</span><span class="en">Who</span><span class="ko">누구</span></th><th><span class="zh">座標</span><span class="en">Coords</span><span class="ko">좌표</span></th><th><span class="zh">距離</span><span class="en">Distance</span><span class="ko">거리</span></th><th><span class="zh">任務</span><span class="en">Job</span><span class="ko">임무</span></th></tr></thead>
 <tbody>
-<tr><td><span class="zh">1 號車頭</span><span class="en">Leader 1</span><span class="ko">집결장 1</span></td><td>Balvenie (A)</td><td class="n">588,588</td><td><span class="zh">正南方最近的位置，第一波要最準。</span><span class="en">Closest spot, straight south: the first hit must be the most precise.</span><span class="ko">정남쪽 최근접 위치, 첫 타격이 가장 정확해야 함.</span></td></tr>
-<tr><td><span class="zh">2 號車頭</span><span class="en">Leader 2</span><span class="ko">집결장 2</span></td><td>Root (B)</td><td class="n">585,591</td><td><span class="zh">在 A 的西側，和 A 距離相近，秒數好算。</span><span class="en">West of A at a similar distance, so timings are easy.</span><span class="ko">A의 서쪽, 비슷한 거리라 시간 계산이 쉬움.</span></td></tr>
-<tr><td><span class="zh">3 號車頭</span><span class="en">Leader 3</span><span class="ko">집결장 3</span></td><td>myseo (C)</td><td class="n">591,585</td><td><span class="zh">在 A 的東側，也靠近東城砲台那一側。</span><span class="en">East of A, also on the East-turret side.</span><span class="ko">A의 동쪽, 동쪽 포탑 쪽.</span></td></tr>
-<tr><td><span class="zh">4 號車頭</span><span class="en">Leader 4</span><span class="ko">집결장 4</span></td><td>HACUNAMATATA</td><td class="n">606,606</td><td><span class="zh">正北方最近的位置：守城時補兵最快，被搶時搶回最快。</span><span class="en">Closest spot, straight north: fastest refill while holding and fastest retake.</span><span class="ko">정북쪽 최근접: 수성 시 보충과 탈환이 가장 빠름.</span></td></tr>
-<tr><td><span class="zh">WIN 第二台車</span><span class="en">WIN 2nd rally</span><span class="ko">WIN 두 번째 집결</span></td><td>Peach / Zelda</td><td class="n">603,609 / 609,603</td><td><span class="zh">在 Hacu 兩側，搶回時和 Hacu 相隔 2 秒落地。</span><span class="en">On either side of Hacu, landing 2 s after Hacu on a retake.</span><span class="ko">Hacu 양옆, 탈환 시 Hacu 2초 뒤 착탄.</span></td></tr>
-<tr><td><span class="zh">砲台</span><span class="en">Turret</span><span class="ko">포탑</span></td><td><span class="zh">東城</span><span class="en">East</span><span class="ko">동쪽</span></td><td class="n">604,594</td><td><span class="zh">TGR 小隊 (608,586) 和 WIN 駐守 (612,598) 到砲台都是約 9 格，公平。</span><span class="en">TGR squad (608,586) and WIN holder (612,598) are both about 9 tiles away: fair.</span><span class="ko">TGR 분대(608,586)와 WIN 주둔(612,598) 모두 약 9칸 거리로 공평.</span></td></tr>
+<tr><td>Balvenie</td><td class="n">588,588</td><td class="n">12.7</td><td><span class="zh">TGR A 車</span><span class="en">TGR rally A</span><span class="ko">TGR 집결 A</span></td></tr>
+<tr><td>Root</td><td class="n">586,591</td><td class="n">12.5</td><td><span class="zh">TGR B 車</span><span class="en">TGR rally B</span><span class="ko">TGR 집결 B</span></td></tr>
+<tr><td>myseo</td><td class="n">591,586</td><td class="n">12.5</td><td><span class="zh">TGR C 車，佔領後守城</span><span class="en">TGR rally C, holds after capture</span><span class="ko">TGR 집결 C, 점령 후 수성</span></td></tr>
+<tr><td>HACUNAMATATA</td><td class="n">605,605</td><td class="n">11.3</td><td><span class="zh">WIN 車頭兼守城隊長</span><span class="en">WIN leader and garrison captain</span><span class="ko">WIN 집결장 겸 수성 대장</span></td></tr>
+<tr><td>PoHsuan</td><td class="n">608,603</td><td class="n">12.5</td><td><span class="zh">反集結</span><span class="en">Counter-rally</span><span class="ko">역집결</span></td></tr>
+<tr><td>Peach</td><td class="n">603,608</td><td class="n">12.5</td><td><span class="zh">WIN 搶回第二台車</span><span class="en">WIN 2nd retake rally</span><span class="ko">WIN 탈환 두 번째 집결</span></td></tr>
+<tr><td><span class="zh">東城砲台</span><span class="en">East turret</span><span class="ko">동쪽 포탑</span></td><td class="n">604,594</td><td class="n">–</td><td><span class="zh">TGR 小隊 608,586 與 WIN 駐守 612,598 都離砲台約 9 格，公平</span><span class="en">TGR squad 608,586 and WIN holder 612,598 are both about 9 tiles away: fair</span><span class="ko">TGR 분대 608,586과 WIN 주둔 612,598 모두 약 9칸으로 공평</span></td></tr>
 </tbody></table></div>
+<p class="note"><span class="zh">距離是到王城中心 597,597 的直線格數。實際以遊戲出征畫面的行軍時間為準。</span><span class="en">Distance is straight-line tiles to the castle center 597,597. The march time on the dispatch screen is what counts.</span><span class="ko">거리는 성 중심 597,597까지의 직선 칸 수입니다. 실제로는 출정 화면의 행군 시간이 기준입니다.</span></p>
 <div class="roles" style="margin-top:18px">
-<div class="card"><h3><span class="zh">車頭要最靠近王城</span><span class="en">Leaders sit closest</span><span class="ko">집결장은 성에 가장 가깝게</span></h3><span class="zh">行軍越短，秒數誤差越小，被搶後也越快打回去。四位車頭都在王城外約 13 格。</span><span class="en">Shorter marches mean smaller timing errors and faster retakes. All four leaders sit about 13 tiles from the castle.</span><span class="ko">행군이 짧을수록 시간 오차가 작고 탈환이 빠릅니다. 집결장 4명 모두 성에서 약 13칸.</span></div>
-<div class="card"><h3><span class="zh">成員圍在自己車頭身後</span><span class="en">Joiners behind their leader</span><span class="ko">참여자는 집결장 뒤에</span></h3><span class="zh">加入集結時，兵要先走到車頭的主城，必須在 5 分鐘內到。成員離車頭越近越保險。</span><span class="en">Joiners' troops first walk to the leader's city and must arrive within the 5 minutes. Stay close to your leader.</span><span class="ko">참여 병력은 먼저 집결장 도시로 이동하며 5분 안에 도착해야 합니다. 집결장 가까이 있으세요.</span></div>
-<div class="card"><h3><span class="zh">增援群越近越好</span><span class="en">Reinforcers as close as possible</span><span class="ko">지원조는 최대한 가깝게</span></h3><span class="zh">增援是直接走到王城，行軍短才能卡在兩波集結之間。</span><span class="en">Reinforcements march straight to the castle; a short march is what lets them land between hits.</span><span class="ko">지원 병력은 성으로 직행하므로 행군이 짧아야 타격 사이에 도착할 수 있습니다.</span></div>
+<div class="card"><h3><span class="zh">車頭距離一樣</span><span class="en">Leaders at equal distance</span><span class="ko">집결장은 같은 거리</span></h3><span class="zh">行軍時間一樣，按集結相隔 2 秒，落地就相隔 2 秒，不用另外算。</span><span class="en">Equal march times mean a 2 s gap in pressing gives a 2 s gap in landing, with no extra math.</span><span class="ko">행군 시간이 같으면 2초 간격으로 누르면 착탄도 2초 간격이라 따로 계산할 필요가 없습니다.</span></div>
+<div class="card"><h3><span class="zh">成員圍在自己車頭身後</span><span class="en">Joiners behind their leader</span><span class="ko">참여자는 집결장 뒤에</span></h3><span class="zh">加入集結時，兵要先走到車頭的主城，必須在 5 分鐘內到。</span><span class="en">Joiners' troops first walk to the leader's city and must arrive within the 5 minutes.</span><span class="ko">참여 병력은 먼저 집결장 도시로 이동하며 5분 안에 도착해야 합니다.</span></div>
+<div class="card"><h3><span class="zh">增援群越近越好</span><span class="en">Reinforcers as close as possible</span><span class="ko">지원조는 최대한 가깝게</span></h3><span class="zh">增援直接走到王城，行軍短才能卡在兩波集結之間。</span><span class="en">Reinforcements march straight to the castle; a short march lets them land between hits.</span><span class="ko">지원 병력은 성으로 직행하므로 행군이 짧아야 타격 사이에 도착할 수 있습니다.</span></div>
 </div>
 </div></section>
 
 <section class="band" id="roles"><div class="w">
-<h2><span class="zh">分工：每個陣營 6 種角色</span><span class="en">Roles: 6 jobs per camp</span><span class="ko">역할: 진영별 6가지</span></h2>
-<p class="sub"><span class="zh">開打前每個角色都要有名字。指揮和計時員可以是同一人。</span><span class="en">Put a name on every role before the start. Caller and timekeeper can be the same person.</span><span class="ko">시작 전에 모든 역할에 담당자를 정하세요. 지휘관과 타이머 담당은 같은 사람이어도 됩니다.</span></p>
+<h2><span class="zh">分工：每個陣營 5 種角色</span><span class="en">Roles: 5 jobs per camp</span><span class="ko">역할: 진영별 5가지</span></h2>
+<p class="sub"><span class="zh">開打前每個角色都要有名字。指揮和計時員是同一人，車頭和守城隊長也是同一人。</span><span class="en">Put a name on every role before the start. Caller and timekeeper are one person; rally leader and garrison captain are one person too.</span><span class="ko">시작 전에 모든 역할에 담당자를 정하세요. 지휘관과 타이머 담당은 같은 사람, 집결장과 수성 대장도 같은 사람입니다.</span></p>
 <div class="roles">
 <div class="card"><h3><span class="zh">指揮兼計時</span><span class="en">Caller + timekeeper</span><span class="ko">지휘 겸 타이머</span></h3><span class="zh">決定目標和落地秒數，收集車頭行軍秒數，算好發車時間貼出來。聊天室只聽他一個人。</span><span class="en">Picks the target and landing second, collects leaders' march seconds, posts start times. Chat follows only this person.</span><span class="ko">목표와 착탄 초를 정하고, 집결장 행군 초를 모아 시작 시각을 올립니다. 채팅은 이 사람만 따릅니다.</span></div>
-<div class="card"><h3><span class="zh">集結隊長（車頭）</span><span class="en">Rally leaders</span><span class="ko">집결장</span></h3><span class="zh">隊長的 3 位英雄技能和自己的數值帶給整隊。每次落地後在聊天室回報戰報。</span><span class="en">The leader's 3 heroes' skills and own stats power the whole rally. Post the battle report in chat after every hit.</span><span class="ko">집결장의 영웅 3명 스킬과 본인 스탯이 집결 전체에 적용됩니다. 착탄 후마다 채팅에 전투 보고서를 공유하세요.</span></div>
+<div class="card"><h3><span class="zh">車頭兼守城隊長</span><span class="en">Rally leader + garrison captain</span><span class="ko">집결장 겸 수성 대장</span></h3><span class="zh">車頭的 3 位英雄技能和自己的數值帶給整隊；每次落地後回報戰報。打下王城後同一個人坐鎮，看到敵方集結就貼 ATK 時間。</span><span class="en">The leader's 3 heroes' skills and own stats power the whole rally; post the battle report after every hit. After a capture the same person holds the castle and posts ATK times for incoming rallies.</span><span class="ko">집결장의 영웅 3명 스킬과 본인 스탯이 집결 전체에 적용됩니다. 착탄 후마다 보고서 공유. 점령 후에는 같은 사람이 성을 지키며 상대 집결의 ATK 시각을 올립니다.</span></div>
 <div class="card"><h3><span class="zh">集結成員</span><span class="en">Joiners</span><span class="ko">집결 참여자</span></h3><span class="zh">第 1 格放 Jessie（技能 5），帶滿 T10 以上的兵加入，不要單打。</span><span class="en">Slot 1: Jessie (skill 5). Join with full T10+ troops; no solo hits.</span><span class="ko">1번 슬롯 Jessie(스킬 5), T10 이상 병력 가득 채워 합류. 단독 공격 금지.</span></div>
-<div class="card"><h3><span class="zh">守城隊長</span><span class="en">Garrison captain</span><span class="ko">수성 대장</span></h3><span class="zh">坐鎮王城。看到敵方集結預警就在聊天室報落地時間，讓大家抓秒數補兵。</span><span class="en">Holds the castle. When an enemy rally warning appears, posts its landing time so everyone can time reinforcements.</span><span class="ko">성에 주둔합니다. 상대 집결 경고가 뜨면 착탄 시각을 채팅에 올려 모두가 보충 타이밍을 맞추게 합니다.</span></div>
+
 <div class="card"><h3><span class="zh">增援與治療</span><span class="en">Reinforcers &amp; healers</span><span class="ko">지원·치료</span></h3><span class="zh">第 1 格放 Patrick（技能 5），持續補兵；小批量治療，多按聯盟幫助。</span><span class="en">Slot 1: Patrick (skill 5); keep reinforcing. Heal in small batches and press alliance help.</span><span class="ko">1번 슬롯 Patrick(스킬 5), 계속 보충. 소량 치료, 연맹 도움 누르기.</span></div>
 <div class="card"><h3><span class="zh">砲台小隊</span><span class="en">Turret squad</span><span class="ko">포탑 분대</span></h3><span class="zh">本次只有 1 座砲台：攻方在集結落地時同時打砲台，守方派穩定的人駐守。</span><span class="en">Only 1 turret this time: attackers hit it as the rallies land; defenders keep a solid player on it.</span><span class="ko">이번엔 포탑 1개: 공격 측은 집결 착탄과 동시에 포탑 공격, 수비 측은 믿을 만한 사람이 주둔.</span></div>
 </div>
@@ -332,18 +335,18 @@ svg text{font-family:"Noto Sans TC","Noto Sans KR",sans-serif}
 </div>
 <div class="two">
 <div>
-<p class="formula"><span class="zh"><b>按下集結</b> = 落地時間 − 5 分鐘集結等待 − 行軍時間</span><span class="en"><b>Start rally at</b> = landing time − 5 min rally timer − march time</span><span class="ko"><b>집결 시작</b> = 착탄 시각 − 집결 대기 5분 − 행군 시간</span></p>
+<p class="formula"><span class="zh"><b>第 1 輪直接按：</b>A 12:00:00 · B 12:00:02 · C 12:00:04<br><span style="font-size:15px;color:var(--mut)">落地時間 ＝ 按集結時間 加 5 分鐘 加 行軍時間</span></span><span class="en"><b>Round 1, press at:</b> A 12:00:00 · B 12:00:02 · C 12:00:04<br><span style="font-size:15px;color:var(--mut)">Landing time = press time plus 5 minutes plus march time</span></span><span class="ko"><b>1라운드 누르는 시각:</b> A 12:00:00 · B 12:00:02 · C 12:00:04<br><span style="font-size:15px;color:var(--mut)">착탄 시각 = 누른 시각 더하기 5분 더하기 행군 시간</span></span></p>
 <div class="card" style="margin:0 0 14px;border-left:4px solid var(--gold)"><h3><span class="zh">聊天室報時格式</span><span class="en">Chat call format</span><span class="ko">채팅 보고 형식</span></h3>
-<pre style="margin:0;font:15px/1.6 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap">GO A 12:24:12
-GO B 12:23:52
-GO C 12:24:29
-ATK 12:30:00
-ATK 12:30:02</pre>
+<pre style="margin:0;font:15px/1.6 ui-monospace,Menlo,Consolas,monospace;white-space:pre-wrap">GO A 12:00:00
+GO B 12:00:02
+GO C 12:00:04
+ATK 12:05:55
+ATK 12:05:57</pre>
 <p class="note" style="margin:8px 0 0"><span class="zh">GO = 我方幾點按集結（指揮貼）。ATK = 敵方集結幾點落地（守城隊長貼）。秒數一定要寫，差 2 秒就是不同波。</span><span class="en">GO = when we start a rally (caller posts). ATK = when an enemy rally lands (garrison captain posts). Always include seconds: 2 s is a different wave.</span><span class="ko">GO = 우리가 집결을 시작할 시각(지휘관). ATK = 상대 집결 착탄 시각(수성 대장). 초까지 꼭 쓰세요. 2초 차이면 다른 파도입니다.</span></p></div>
 <ol class="steps">
-<li><span class="zh">指揮定一個落地秒數，例如 12:30:00。</span><span class="en">The caller sets a landing second, e.g. 12:30:00 UTC.</span><span class="ko">지휘관이 착탄 초를 정합니다. 예: 12:30:00 UTC.</span></li>
-<li><span class="zh">三位車頭在出征畫面看行軍時間，回報給指揮。</span><span class="en">The three leaders read their march time on the dispatch screen and report it.</span><span class="ko">집결장 3명이 출정 화면의 행군 시간을 보고합니다.</span></li>
-<li><span class="zh">指揮貼出 A、B、C 的按集結時間，落地相隔 2 秒。</span><span class="en">The caller posts start times for A, B, C, landing 2 s apart.</span><span class="ko">지휘관이 A, B, C의 시작 시각(2초 간격 착탄)을 올립니다.</span></li>
+<li><span class="zh">第 1 輪時間已定：A 12:00:00、B 12:00:02、C 12:00:04 按集結。</span><span class="en">Round 1 is fixed: A presses at 12:00:00, B at 12:00:02, C at 12:00:04 UTC.</span><span class="ko">1라운드는 고정: A 12:00:00, B 12:00:02, C 12:00:04 UTC에 집결 시작.</span></li>
+<li><span class="zh">三位車頭開打前在出征畫面看行軍時間回報給指揮；如果差超過 1 秒，指揮調整按的秒數。</span><span class="en">Before the start, the three leaders report the march time from the dispatch screen; if they differ by more than 1 s, the caller shifts the press times.</span><span class="ko">시작 전 집결장 3명이 출정 화면의 행군 시간을 보고하고, 1초 넘게 차이 나면 지휘관이 누르는 시각을 조정합니다.</span></li>
+<li><span class="zh">之後每輪間隔 10 分鐘：12:10、12:20 一樣用 :00、:02、:04 秒。</span><span class="en">Each later round is 10 minutes apart: 12:10 and 12:20, again at :00, :02, :04 seconds.</span><span class="ko">이후 라운드는 10분 간격: 12:10, 12:20에도 :00, :02, :04초.</span></li>
 <li><span class="zh">成員第 1 格放 Jessie（技能 5），只加入不單打。砲台小隊同一時間打砲台。</span><span class="en">Joiners: Jessie (skill 5) in slot 1, join only. The turret squad hits the turret at the same time.</span><span class="ko">참여자 1번 슬롯 Jessie(스킬 5), 합류만. 포탑 분대는 같은 시각에 포탑 공격.</span></li>
 <li><span class="zh">落地後三位車頭回報戰報，指揮依戰報調整下一輪。</span><span class="en">After landing, all three leaders post battle reports; the caller adjusts the next round.</span><span class="ko">착탄 후 집결장 3명이 전투 보고서를 올리고, 지휘관이 다음 라운드를 조정합니다.</span></li>
 </ol>
@@ -364,15 +367,16 @@ ATK 12:30:02</pre>
 <p class="note"><span class="zh">駐守百分比為示意。</span><span class="en">Garrison percentages are illustrative.</span><span class="ko">주둔 비율은 예시입니다.</span></p>
 </div>
 </div>
-<h3 style="margin:26px 0 8px"><span class="zh">按集結時間範例（行軍秒數為範例）</span><span class="en">Start-time example (sample march times)</span><span class="ko">시작 시각 예시 (행군 시간은 예시)</span></h3>
+<h3 style="margin:26px 0 8px"><span class="zh">第 1 輪範例（行軍 0:55 為範例）</span><span class="en">Round 1 example (0:55 march is a sample)</span><span class="ko">1라운드 예시 (행군 0:55는 예시)</span></h3>
 <div class="scroll"><table>
-<thead><tr><th><span class="zh">車</span><span class="en">Rally</span><span class="ko">집결</span></th><th><span class="zh">行軍</span><span class="en">March</span><span class="ko">행군</span></th><th><span class="zh">落地</span><span class="en">Land</span><span class="ko">착탄</span></th><th><span class="zh">按下集結</span><span class="en">Start rally</span><span class="ko">집결 시작</span></th></tr></thead>
+<thead><tr><th><span class="zh">誰</span><span class="en">Who</span><span class="ko">누구</span></th><th><span class="zh">按集結</span><span class="en">Press</span><span class="ko">시작</span></th><th><span class="zh">集結等待</span><span class="en">Timer</span><span class="ko">대기</span></th><th><span class="zh">行軍</span><span class="en">March</span><span class="ko">행군</span></th><th><span class="zh">落地</span><span class="en">Lands</span><span class="ko">착탄</span></th></tr></thead>
 <tbody>
-<tr><td>A Balvenie</td><td class="n">0:48</td><td class="n">12:30:00</td><td class="n"><b>12:24:12</b></td></tr>
-<tr><td>B Root</td><td class="n">1:10</td><td class="n">12:30:02</td><td class="n"><b>12:23:52</b></td></tr>
-<tr><td>C myseo</td><td class="n">0:35</td><td class="n">12:30:04</td><td class="n"><b>12:24:29</b></td></tr>
+<tr><td>A Balvenie</td><td class="n"><b>12:00:00</b></td><td class="n">5:00</td><td class="n">0:55</td><td class="n">12:05:55</td></tr>
+<tr><td>B Root</td><td class="n"><b>12:00:02</b></td><td class="n">5:00</td><td class="n">0:55</td><td class="n">12:05:57</td></tr>
+<tr><td>C myseo</td><td class="n"><b>12:00:04</b></td><td class="n">5:00</td><td class="n">0:55</td><td class="n">12:05:59</td></tr>
+<tr><td style="color:var(--gold)"><span class="zh">PoHsuan 反集結</span><span class="en">PoHsuan counter</span><span class="ko">PoHsuan 역집결</span></td><td class="n"><b>12:00:06</b></td><td class="n">5:00</td><td class="n">0:55</td><td class="n">12:06:01</td></tr>
 </tbody></table></div>
-<p class="note"><span class="zh">行軍最遠的先按，按的順序跟落地順序不同是正常的。寵物加速開或關都要重新量行軍時間。</span><span class="en">The farthest marcher starts first; start order differing from landing order is normal. Re-measure march times whenever a march-speed pet buff starts or ends.</span><span class="ko">행군이 가장 긴 사람이 먼저 시작합니다. 시작 순서와 착탄 순서가 달라도 정상입니다. 행군 속도 펫 버프가 켜지거나 꺼지면 다시 측정하세요.</span></p>
+<p class="note"><span class="zh">寵物加速開或關，行軍時間會變，開打前重新量。</span><span class="en">A march-speed pet buff changes march times; re-measure before the start.</span><span class="ko">행군 속도 펫 버프가 켜지거나 꺼지면 행군 시간이 바뀌니 시작 전에 다시 측정하세요.</span></p>
 <div class="two" style="margin-top:22px">
 <div class="card">
 <h3><span class="zh">車頭戰報要回報什麼</span><span class="en">What leaders report from battle reports</span><span class="ko">집결장이 보고할 내용</span></h3>
@@ -387,7 +391,7 @@ ATK 12:30:02</pre>
 <ol class="steps">
 <li><span class="zh">秒差超過 3 秒：重新收集行軍時間再算。</span><span class="en">Gap over 3 s: re-collect march times and re-time.</span><span class="ko">간격 3초 초과: 행군 시간을 다시 모아 재계산.</span></li>
 <li><span class="zh">盾兵太早死：下一輪加盾；盾活著但打不痛：加矛弓。</span><span class="en">Infantry dying first: more infantry next round. Infantry alive but low damage: more lancers and marksmen.</span><span class="ko">방패병이 먼저 죽으면 방패 추가, 살아있는데 피해가 약하면 창·궁 추가.</span></li>
-<li><span class="zh">打不下或被搶回：直接叫下一輪三集結時間（集結最短 5 分鐘，不另設反集結）。</span><span class="en">Failed, or retaken: call the next triple-rally round right away (rallies take at least 5 minutes, so no separate counter-rally).</span><span class="ko">실패하거나 빼앗기면 바로 다음 3연속 집결 시각을 지정 (집결 최소 5분이라 별도 역집결 없음).</span></li>
+<li><span class="zh">打不下或被搶回：照 10 分鐘一輪的時間開下一輪。</span><span class="en">Failed, or retaken: start the next round on the 10-minute schedule.</span><span class="ko">실패하거나 빼앗기면 10분 간격 일정대로 다음 라운드 시작.</span></li>
 </ol>
 </div>
 </div>
@@ -399,8 +403,8 @@ ATK 12:30:02</pre>
 <div class="two">
 <div>
 <ol class="steps">
-<li><span class="zh">Hacu 坐鎮王城。攻略說駐守的防守加成取自數值最高的參與者，所以最強的人要在裡面。</span><span class="en">Hacu holds the castle. Guides say garrison defense bonuses come from the participant with the highest stats, so the strongest player must be inside.</span><span class="ko">Hacu가 성에 주둔합니다. 공략에 따르면 주둔 수비 보너스는 스탯이 가장 높은 참여자에게서 나오므로 가장 강한 사람이 안에 있어야 합니다.</span></li>
-<li><span class="zh">敵方一開集結，Hacu 會看到預警，立刻在聊天室貼「ATK 12:30:00」，有幾台貼幾行。</span><span class="en">When the enemy starts a rally, Hacu sees the warning and posts "ATK 12:30:00" at once, one line per rally.</span><span class="ko">상대가 집결을 시작하면 Hacu에게 경고가 뜨고, 즉시 채팅에 "ATK 12:30:00"을 집결마다 한 줄씩 올립니다.</span></li>
+<li><span class="zh">Hacu 坐鎮王城。駐守的防守加成取自數值最高的人，所以最強的人要在裡面。高等級兵（T10 以上）優先加入 Hacu 這一隊。</span><span class="en">Hacu holds the castle. Garrison defense bonuses come from the player with the highest stats, so the strongest player must be inside. Higher-tier troops (T10+) join Hacu's side first.</span><span class="ko">Hacu가 성에 주둔합니다. 주둔 수비 보너스는 스탯이 가장 높은 사람 기준이므로 가장 강한 사람이 안에 있어야 합니다. 고급 병력(T10 이상)은 Hacu 쪽에 우선 합류.</span></li>
+<li><span class="zh">敵方一開集結，Hacu 會看到預警，立刻在聊天室貼「ATK 12:05:55」，有幾台貼幾行。</span><span class="en">When the enemy starts a rally, Hacu sees the warning and posts "ATK 12:05:55" at once, one line per rally.</span><span class="ko">상대가 집결을 시작하면 Hacu에게 경고가 뜨고, 즉시 채팅에 "ATK 12:05:55"을 집결마다 한 줄씩 올립니다.</span></li>
 <li><span class="zh">增援組看自己的行軍時間，抓秒數讓兵在第一波落地後 1 秒內到，補上第二波之前的空隙。</span><span class="en">Reinforcers use their own march time to arrive within 1 s after the first hit, filling the gap before the second.</span><span class="ko">지원조는 자신의 행군 시간으로 계산해 첫 타격 직후 1초 안에 도착, 두 번째 타격 전 빈틈을 채웁니다.</span></li>
 <li><span class="zh">王城看起來滿的也要繼續派：被打時增援會自動補位。第 1 格放 Patrick（技能 5）。</span><span class="en">Keep sending even when it looks full: reinforcements auto-fill losses. Slot 1: Patrick (skill 5).</span><span class="ko">꽉 차 보여도 계속 보내세요. 공격받을 때 지원이 자동 보충됩니다. 1번 슬롯 Patrick(스킬 5).</span></li>
 <li><span class="zh">小批量治療、多按幫助；附近成員保護 Hacu 的主城。</span><span class="en">Heal in small batches, press help; nearby members guard Hacu's city.</span><span class="ko">소량 치료, 도움 누르기. 근처 연맹원은 Hacu 도시를 보호.</span></li>
@@ -421,8 +425,8 @@ ATK 12:30:02</pre>
 
 <h3 style="margin:30px 0 10px"><span class="zh">被打下之後：搶回來</span><span class="en">If the castle falls: take it back</span><span class="ko">성이 함락되면: 탈환</span></h3>
 <ol class="steps">
-<li><span class="zh">王城一被搶，指揮立刻叫搶回時間：Hacu 當 A 車，第二台（Peach 或 Zelda）相隔 2 秒落地。</span><span class="en">The moment it falls, the caller sets the retake time: Hacu leads rally A, a second rally (Peach or Zelda) lands 2 s later.</span><span class="ko">함락 즉시 지휘관이 탈환 시각을 지정: Hacu가 A 집결, 두 번째 집결(Peach 또는 Zelda)이 2초 뒤 착탄.</span></li>
-<li><span class="zh">集結最短 5 分鐘，對方有時間換駐守，所以重點是「一被搶就開」，逼對方在 5 分鐘內換完。</span><span class="en">Rallies take at least 5 minutes, so the enemy has time to swap. The point is to start instantly and force them to finish their swap within 5 minutes.</span><span class="ko">집결은 최소 5분이라 상대가 교체할 시간이 있습니다. 핵심은 함락 즉시 시작해 상대가 5분 안에 교체를 끝내도록 압박하는 것.</span></li>
+<li><span class="zh">PoHsuan 的反集結（見最後一段）在 TGR 打下後 2 秒落地，第一時間搶回。</span><span class="en">PoHsuan's counter-rally (last section) lands 2 s after TGR captures, for an immediate retake.</span><span class="ko">PoHsuan의 역집결(마지막 섹션)이 TGR 점령 2초 뒤 착탄해 즉시 탈환합니다.</span></li>
+<li><span class="zh">反集結沒搶回來，就由 Hacu 當 A 車、Peach 第二台，相隔 2 秒，跟著 10 分鐘一輪的時間打。高等級兵優先加入 Hacu 的集結。</span><span class="en">If the counter fails, Hacu leads rally A and Peach the second rally, 2 s apart, on the 10-minute schedule. Higher-tier troops join Hacu's rally first.</span><span class="ko">역집결로 못 찾으면 Hacu가 A, Peach가 두 번째 집결로 2초 간격, 10분 라운드 일정대로 공격. 고급 병력은 Hacu 집결에 우선 합류.</span></li>
 <li><span class="zh">守住砲台：我方佔砲台、對方佔王城時，砲台會定時打傷王城駐守，佔越久打越快。</span><span class="en">Hold the turret: while we hold the turret and they hold the castle, it periodically wounds their garrison, faster the longer we hold it.</span><span class="ko">포탑 사수: 우리가 포탑, 상대가 성을 점령하면 포탑이 주기적으로 상대 주둔에 피해를 주며, 오래 점령할수록 빨라집니다.</span></li>
 </ol>
 
@@ -467,89 +471,86 @@ ATK 12:30:02</pre>
 
 <section class="band" id="faq"><div class="w">
 <h2><span class="zh">問答</span><span class="en">Questions and answers</span><span class="ko">질문과 답변</span></h2>
-<div class="two">
-<div class="card"><h3><span class="zh">加入集結時，第 2、3 位英雄的裝備有用嗎？</span><span class="en">As a joiner, does my 2nd and 3rd heroes' gear matter?</span><span class="ko">집결 참여 시 2·3번 영웅 장비가 영향이 있나요?</span></h3>
-<span class="zh">對，只加入集結的話，英雄有沒有穿裝備都不影響集結結果。成員只提供兵力，加上第 1 格英雄的第 1 個遠征技能；有影響的是那個技能的等級（Jessie 技能 5），不是裝備。整隊的數值加成看車頭。不過裝備在你自己當車頭、單獨出征、守自己主城時仍然有用，不要因此拆掉。這是攻略的共同說法，沒找到官方明文。</span><span class="en">Right: if you only join rallies, your heroes' gear does not change the rally result. Joiners add troops plus the slot-1 hero's first expedition skill; what matters is that skill's level (Jessie skill 5), not gear. The rally's stat bonuses come from the leader. Gear still matters when you lead, march solo or defend your own city, so keep it. This is what guides agree on; no official statement found.</span><span class="ko">맞습니다. 집결에 참여만 한다면 영웅 장비는 집결 결과에 영향이 없습니다. 참여자는 병력과 1번 슬롯 영웅의 첫 원정 스킬만 제공하며, 중요한 것은 장비가 아니라 그 스킬 레벨(Jessie 스킬 5)입니다. 집결 전체 스탯 보너스는 집결장 기준입니다. 다만 본인이 집결장이거나 단독 출정, 자기 도시 수비 때는 장비가 쓰이니 해제하지 마세요. 공략들의 공통 설명이며 공식 문구는 찾지 못했습니다.</span></div>
-<div class="card"><h3><span class="zh">反集結最快也要 5 分鐘，還有意義嗎？</span><span class="en">If a counter-rally takes at least 5 minutes, is it worth it?</span><span class="ko">역집결도 최소 5분이면 의미가 있나요?</span></h3>
-<span class="zh">對，最快是 5 分鐘加行軍，對方有足夠時間換駐守，「趁空窗」效果很小。所以這次不設反集結隊長，由指揮直接重新叫下一輪集結時間，比較單純。唯一要做的是「一被搶就開」，逼對方在 5 分鐘內換完。</span><span class="en">Right: 5 minutes plus march gives the enemy time to swap, so the "weak window" barely exists. This time there is no separate counter-rally leader; the caller simply calls the next rally round. The only rule: start the moment it falls, so they must finish swapping within 5 minutes.</span><span class="ko">맞습니다. 5분 + 행군이면 상대가 교체할 시간이 충분해 "빈틈" 효과는 거의 없습니다. 이번에는 역집결장을 따로 두지 않고 지휘관이 다음 집결 시각을 바로 지정합니다. 규칙은 하나: 함락 즉시 시작해 상대가 5분 안에 교체를 끝내게 만들기.</span></div>
-<div class="card"><h3><span class="zh">Hacu、Bal、Root 有星球 buff，怎麼佔位？</span><span class="en">Hacu, Bal and Root have the planet buff. Where do they go?</span><span class="ko">Hacu, Bal, Root에게 행성 버프가 있으면 어떻게 배치하나요?</span></h3>
-<span class="zh">集結的加成看隊長，所以有 buff 的人要當車頭，不要去當成員。TGR：Bal 打 A、Root 打 B，這兩波最需要火力；myseo 打 C 佔領。打下後讓 Bal 派一支防守隊進王城，他的數值能拉高駐守。WIN：Hacu 守城隊長，被搶時當搶回的 A 車。我查不到星球 buff 的實際效果；如果它只加攻擊不加防守，Hacu 守城仍然最好，因為他本身數值最高。</span><span class="en">A rally's bonuses come from the leader, so buffed players should lead, not join. TGR: Bal leads A, Root leads B (the hits that need the most power); myseo leads C to capture. After capturing, Bal sends a defense march into the castle to raise the garrison. WIN: Hacu is garrison captain and leads rally A on a retake. I could not find what the planet buff does exactly; even if it is attack-only, Hacu should still hold since his stats are highest.</span><span class="ko">집결 보너스는 집결장 기준이므로 버프가 있는 사람은 참여자가 아니라 집결장이어야 합니다. TGR: Bal이 A, Root가 B(가장 화력이 필요한 타격), myseo가 C로 점령. 점령 후 Bal이 수비 부대를 성에 보내 주둔을 강화. WIN: Hacu가 수성 대장, 탈환 시 A 집결장. 행성 버프의 정확한 효과는 찾지 못했습니다. 공격 전용이라도 Hacu의 스탯이 가장 높으니 수성은 Hacu가 맡는 게 좋습니다.</span></div>
-<div class="card"><h3><span class="zh">駐守隊長是誰？</span><span class="en">Who is the garrison captain?</span><span class="ko">주둔 대장은 누구인가요?</span></h3>
-<span class="zh">攻略說防守加成取自數值最高的參與者，不一定是畫面上的隊長。週六實測：Bal 進駐後，戰報裡的加成是不是變成他的。</span><span class="en">Guides say defense bonuses come from the highest-stat participant, not necessarily the displayed captain. Test Saturday: after Bal joins the garrison, do the report's bonuses become his?</span><span class="ko">공략에 따르면 수비 보너스는 화면상 대장이 아니라 스탯이 가장 높은 참여자 기준입니다. 토요일 확인: Bal이 주둔에 들어간 뒤 보고서 보너스가 Bal 것으로 바뀌는지.</span></div>
-</div>
+<div class="two"><div class="card"><h3><span class="zh">加入集結時，英雄要不要穿裝備？</span><span class="en">As a joiner, does hero gear matter?</span><span class="ko">집결 참여 시 영웅 장비가 영향이 있나요?</span></h3><span class="zh">不影響集結結果。成員提供兵力，加上第 1 格英雄的第 1 個遠征技能；重要的是技能等級（Jessie 技能 5），不是裝備。整隊的數值加成看車頭。自己當車頭、單獨出征、守自己主城時裝備才有用。</span><span class="en">It does not change the rally result. Joiners add troops plus the slot-1 hero's first expedition skill; the skill level (Jessie skill 5) matters, not gear. The rally's stat bonuses come from the leader. Gear matters when you lead, march solo or defend your own city.</span><span class="ko">집결 결과에는 영향이 없습니다. 참여자는 병력과 1번 슬롯 영웅의 첫 원정 스킬을 제공하며, 중요한 것은 장비가 아니라 스킬 레벨(Jessie 스킬 5)입니다. 집결 전체 스탯 보너스는 집결장 기준. 장비는 본인이 집결장일 때, 단독 출정, 자기 도시 수비 때 쓰입니다.</span></div><div class="card"><h3><span class="zh">增援駐守的人，英雄裝備有影響嗎？</span><span class="en">Does gear matter for garrison reinforcers?</span><span class="ko">주둔 지원자의 영웅 장비는 영향이 있나요?</span></h3><span class="zh">一樣不影響。駐守的數值加成取自裡面數值最高的人（這次是 Hacu），增援者提供兵力和第 1 格 Patrick 的技能。所以增援者帶 Patrick 技能 5 加滿兵就好。</span><span class="en">Same answer: no. Garrison stat bonuses come from the highest-stat player inside (Hacu this time); reinforcers add troops and their slot-1 Patrick skill. Send Patrick skill 5 with full troops.</span><span class="ko">마찬가지로 영향이 없습니다. 주둔 스탯 보너스는 안에 있는 스탯 최고인 사람(이번엔 Hacu) 기준이고, 지원자는 병력과 1번 슬롯 Patrick 스킬을 제공합니다. Patrick 스킬 5와 병력만 채워 보내세요.</span></div><div class="card"><h3><span class="zh">Hacu、Bal、Root 有星球 buff，怎麼佔位？</span><span class="en">Hacu, Bal and Root have the planet buff. Where do they go?</span><span class="ko">Hacu, Bal, Root의 행성 버프, 어떻게 배치하나요?</span></h3><span class="zh">集結加成看車頭，有 buff 的人要當車頭。TGR：Bal 打 A、Root 打 B，這兩波最需要火力；myseo 打 C 佔領後守城。打下後 Bal 再派一支防守隊進王城拉高駐守數值。WIN：Hacu 車頭兼守城隊長。</span><span class="en">Rally bonuses come from the leader, so buffed players lead. TGR: Bal leads A, Root leads B (the hits needing most firepower); myseo leads C, captures and holds. After the capture Bal sends a defense march in to raise the garrison's stats. WIN: Hacu is leader and garrison captain.</span><span class="ko">집결 보너스는 집결장 기준이므로 버프 보유자가 집결장. TGR: Bal A, Root B(화력이 가장 필요한 타격), myseo C로 점령 후 수성. 점령 후 Bal이 수비 부대를 보내 주둔 스탯을 높임. WIN: Hacu가 집결장 겸 수성 대장.</span></div></div>
 </div></section>
 
 <section class="band" id="drills"><div class="w">
 <h2><span class="zh">週六練習時間鏈（UTC）</span><span class="en">Saturday practice timeline (UTC)</span><span class="ko">토요일 연습 타임라인 (UTC)</span></h2>
-<p class="sub"><span class="zh">「~」是預估：集結等待 5 分鐘加行軍約 1 分鐘。實際時間以指揮貼的 GO 為準。</span><span class="en">"~" is an estimate: 5-minute rally timer plus about 1 minute of marching. The caller's GO times decide.</span><span class="ko">"~"는 추정치입니다: 집결 대기 5분 + 행군 약 1분. 실제 시각은 지휘관의 GO 기준.</span></p>
-<ol class="chain"><li><b>11:30</b><div><span class="zh">傳送到位置圖上的座標</span><span class="en">Teleport to your spot on the map</span><span class="ko">배치도 좌표로 텔레포트</span></div></li><li><b>11:45</b><div><span class="zh">點名、確認分工；三位車頭回報行軍秒數</span><span class="en">Roll call and roles; three leaders report march seconds</span><span class="ko">인원·역할 확인; 집결장 3명 행군 초 보고</span></div></li><li><b>12:00</b><div><span class="zh">WIN 先佔王城，Hacu 坐鎮；兩邊派人到東城砲台</span><span class="en">WIN takes the castle, Hacu inside; both sides send to the East turret</span><span class="ko">WIN 성 점령, Hacu 주둔; 양측 동쪽 포탑 파견</span></div></li><li><b>12:05</b><div><span class="zh">第 1 輪：指揮貼 GO 時間，TGR 按集結</span><span class="en">Round 1: caller posts GO times, TGR starts rallies</span><span class="ko">1라운드: 지휘관 GO 공지, TGR 집결 시작</span></div></li><li><b>~12:11</b><div><span class="zh">三集結落地；Hacu 貼 ATK，WIN 卡秒補兵</span><span class="en">Triple rally lands; Hacu posts ATK, WIN refills between hits</span><span class="ko">3연속 착탄; Hacu ATK 공지, WIN 타격 사이 보충</span></div></li><li><b>~12:13</b><div><span class="zh">車頭回報戰報；打下的一方換駐守</span><span class="en">Leaders post reports; whoever holds does the garrison swap</span><span class="ko">집결장 보고; 점령 측 주둔 교체</span></div></li><li><b>~12:15</b><div><span class="zh">WIN 搶回（Hacu + Peach / Zelda）或 TGR 開下一輪</span><span class="en">WIN retakes (Hacu + Peach / Zelda) or TGR starts the next round</span><span class="ko">WIN 탈환(Hacu + Peach/Zelda) 또는 TGR 다음 라운드</span></div></li><li><b>12:30 – 13:30</b><div><span class="zh">每 15 分鐘一輪，重複 4 輪</span><span class="en">A round every 15 minutes, 4 more rounds</span><span class="ko">15분마다 1라운드, 4라운드 반복</span></div></li><li><b>13:30</b><div><span class="zh">平衡檢查：WIN 連兩輪搶不回就把 Root 換到 WIN</span><span class="en">Balance check: if WIN failed twice in a row, Root moves to WIN</span><span class="ko">밸런스 점검: WIN 2연속 탈환 실패 시 Root를 WIN으로</span></div></li><li><b>14:30</b><div><span class="zh">最後一次能湊滿連續 2.5 小時的起點</span><span class="en">Last moment a 2.5-hour hold can start</span><span class="ko">연속 2.5시간을 채울 수 있는 마지막 시작점</span></div></li><li><b><span class="zh">結束</span><span class="en">End</span><span class="ko">종료</span></b><div><span class="zh">各陣營回報：集結秒差、有沒有空城、被搶後幾秒開下一輪</span><span class="en">Each camp reports: rally gaps, any empty-castle moment, seconds from loss to next rally</span><span class="ko">각 진영 보고: 집결 간격, 빈 성 여부, 함락 후 다음 집결까지 초</span></div></li></ol>
+<p class="sub"><span class="zh">每 10 分鐘一輪，3 輪後休息 10 分鐘。紅點是按集結的時間，灰點是休息。「~」是預估：5 分鐘集結加約 1 分鐘行軍。</span><span class="en">One round every 10 minutes; after 3 rounds, a 10-minute break. Red dots are rally press times, grey dots are breaks. "~" is an estimate: 5-minute timer plus about 1 minute of marching.</span><span class="ko">10분마다 1라운드, 3라운드 후 10분 휴식. 빨간 점은 집결 시작 시각, 회색 점은 휴식. "~"는 추정치: 5분 대기 + 약 1분 행군.</span></p>
+<ol class="chain"><li><b>11:30</b><div><span class="zh">傳送到位置圖上的座標</span><span class="en">Teleport to your spot on the map</span><span class="ko">배치도 좌표로 텔레포트</span></div></li><li><b>11:45</b><div><span class="zh">點名、確認分工；車頭回報行軍秒數</span><span class="en">Roll call; leaders report march seconds</span><span class="ko">인원 확인; 집결장 행군 초 보고</span></div></li><li><b>12:00</b><div><span class="zh">王城開放，WIN 立刻派兵進駐，Hacu 坐鎮；兩邊派人到東城砲台</span><span class="en">Castle opens; WIN marches in at once with Hacu; both sides send to the East turret</span><span class="ko">성 개방, WIN 즉시 주둔(Hacu); 양측 동쪽 포탑 파견</span></div></li><li class="go"><b>12:00:00</b><div><span class="zh">第 1 輪：GO A 12:00:00 · B :02 · C :04；PoHsuan :06</span><span class="en">Round 1: GO A 12:00:00 · B :02 · C :04; PoHsuan :06</span><span class="ko">1라운드: GO A 12:00:00 · B :02 · C :04; PoHsuan :06</span></div></li><li><b>~12:06</b><div><span class="zh">落地；Hacu 貼 ATK，WIN 卡秒補兵；PoHsuan 反集結</span><span class="en">Landing; Hacu posts ATK, WIN refills; PoHsuan counter lands</span><span class="ko">착탄; Hacu ATK 공지, WIN 보충; PoHsuan 역집결 착탄</span></div></li><li><b>~12:07</b><div><span class="zh">車頭回報戰報；佔著的一方換駐守</span><span class="en">Leaders post reports; the holder does the garrison swap</span><span class="ko">집결장 보고; 점령 측 주둔 교체</span></div></li><li class="go"><b>12:10:00</b><div><span class="zh">第 2 輪（同樣 :00 :02 :04 :06）</span><span class="en">Round 2 (same :00 :02 :04 :06)</span><span class="ko">2라운드 (동일 :00 :02 :04 :06)</span></div></li><li class="go"><b>12:20:00</b><div><span class="zh">第 3 輪</span><span class="en">Round 3</span><span class="ko">3라운드</span></div></li><li class="rest"><b>12:30</b><div><span class="zh">休息 10 分鐘：治療、換兵、檢討秒差</span><span class="en">10-minute break: heal, refit, review gaps</span><span class="ko">10분 휴식: 치료, 병력 재편, 간격 검토</span></div></li><li class="go"><b>12:40:00</b><div><span class="zh">第 4 – 6 輪（12:40 / 12:50 / 13:00）</span><span class="en">Rounds 4–6 (12:40 / 12:50 / 13:00)</span><span class="ko">4–6라운드 (12:40 / 12:50 / 13:00)</span></div></li><li class="rest"><b>13:10</b><div><span class="zh">休息 10 分鐘；平衡檢查：WIN 一直搶不回就把 Root 換到 WIN</span><span class="en">10-minute break; balance check: if WIN keeps failing, Root moves to WIN</span><span class="ko">10분 휴식; 밸런스 점검: WIN이 계속 실패하면 Root를 WIN으로</span></div></li><li class="go"><b>13:20:00</b><div><span class="zh">第 7 – 9 輪（13:20 / 13:30 / 13:40）</span><span class="en">Rounds 7–9 (13:20 / 13:30 / 13:40)</span><span class="ko">7–9라운드 (13:20 / 13:30 / 13:40)</span></div></li><li><b>13:50</b><div><span class="zh">結束：各陣營回報集結秒差、有沒有空城、反集結有沒有搶回</span><span class="en">End: each camp reports rally gaps, any empty-castle moment, whether the counter retook</span><span class="ko">종료: 각 진영 집결 간격, 빈 성 여부, 역집결 탈환 여부 보고</span></div></li></ol>
 </div></section>
 <section class="band" id="chat"><div class="w">
 <h2><span class="zh">貼到遊戲聊天室的文字</span><span class="en">Text to paste into game chat</span><span class="ko">게임 채팅에 붙여넣을 문구</span></h2>
 <p class="sub"><span class="zh">只用一般文字，沒有表情符號，遊戲聊天室都顯示得出來。三種語言都在下面，按「複製」即可。</span><span class="en">Plain text only, no emoji, so it shows in game chat. All three languages are below; press Copy.</span><span class="ko">이모지 없이 일반 텍스트만 사용해 게임 채팅에서 깨지지 않습니다. 세 언어 모두 아래에 있으니 "복사"를 누르세요.</span></p>
 <div class="paste">
 <div><button class="copy" data-for="t-zh"><span class="zh">複製</span><span class="en">Copy</span><span class="ko">복사</span> 繁中</button>
-<pre id="t-zh">[決戰王城練習] 12/19 12:00 UTC  王城 + 東城砲台(604,594)  連續佔領2.5小時獲勝
+<pre id="t-zh">[決戰王城練習] 12/19 UTC  王城 + 東城砲台(604,594)  連續佔領2.5小時獲勝
 11:30 前傳送到指定座標. 攻擊部隊 T10 以上
-攻方 TGR (Bal / myseo / Root):
-- A Balvenie(588,588) / B Root(585,591) / C myseo(591,585), 相隔2秒落地
-- 指揮貼 GO 時間 = 落地 - 5分鐘 - 行軍. 成員圍在自己車頭旁
-- 成員第1格 Jessie 技能5, 盾50/矛20/弓30, 只加入不單打
+每10分鐘一輪, 3輪後休息10分鐘
+攻方 TGR:
+- A Balvenie(588,588) 12:00:00 / B Root(586,591) 12:00:02 / C myseo(591,586) 12:00:04
+- 之後 12:10, 12:20 同樣 :00 :02 :04 按集結
+- 成員第1格 Jessie 技能5, 盾50/矛20/弓30, 圍在自己車頭旁, 只加入不單打
 - 車頭落地後回報戰報: 秒差, 對方剩多少兵, 自己哪種兵死最多
-守方 WIN (Hacu 606,606):
-- Hacu 守城, 看到預警就貼 ATK 12:30:00 (每台一行)
+守方 WIN (Hacu 605,605):
+- Hacu 守城, 看到預警就貼 ATK 12:05:55 (每台一行)
+- 高等級兵優先加入 Hacu 那一隊
 - 增援出發 = ATK + 1秒 - 自己行軍. 第1格 Patrick 技能5, 盾60/矛20/弓20
-- 被搶立刻搶回: Hacu A車 + Peach/Zelda 相隔2秒
+- PoHsuan(608,603) 12:00:06 開反集結, 比 C 晚2秒落地
 換駐守: 防守隊先到, 攻擊隊再撤, 王城不能空</pre></div>
 <div><button class="copy" data-for="t-en"><span class="zh">複製</span><span class="en">Copy</span><span class="ko">복사</span> EN</button>
-<pre id="t-en">[Sunfire practice] 12/19 12:00 UTC  castle + East turret(604,594)  hold 2.5h in a row to win
+<pre id="t-en">[Sunfire practice] 12/19 UTC  castle + East turret(604,594)  hold 2.5h in a row to win
 Teleport to your assigned coords before 11:30 UTC. Attack troops T10+
-ATTACK - TGR (Bal / myseo / Root):
-- A Balvenie(588,588) / B Root(585,591) / C myseo(591,585), land 2 sec apart
-- Caller posts GO times = landing - 5 min - march. Joiners stay near their leader
-- Joiners: slot 1 Jessie skill 5, Inf50/Lan20/Mks30, join only, no solo hits
+One round every 10 min, 10 min break after 3 rounds
+ATTACK - TGR:
+- A Balvenie(588,588) 12:00:00 / B Root(586,591) 12:00:02 / C myseo(591,586) 12:00:04
+- Then 12:10, 12:20 at the same :00 :02 :04
+- Joiners: slot 1 Jessie skill 5, Inf50/Lan20/Mks30, stay near your leader, join only
 - Leaders post battle report after landing: gap, troops left, what died most
-DEFENSE - WIN (Hacu 606,606):
-- Hacu holds and posts ATK 12:30:00 for each incoming rally
+DEFENSE - WIN (Hacu 605,605):
+- Hacu holds and posts ATK 12:05:55 for each incoming rally
+- Higher-tier troops join Hacu's side first
 - Send help at ATK + 1 sec - own march. Slot 1 Patrick skill 5, Inf60/Lan20/Mks20
-- If it falls, retake at once: Hacu rally A + Peach/Zelda 2 sec later
+- PoHsuan(608,603) starts counter-rally at 12:00:06, lands 2 sec after C
 Garrison swap: defense march lands FIRST, then recall attack. Never empty</pre></div>
 <div><button class="copy" data-for="t-ko"><span class="zh">複製</span><span class="en">Copy</span><span class="ko">복사</span> 한국어</button>
-<pre id="t-ko">[태양성 연습] 12/19 12:00 UTC  성 + 동쪽 포탑(604,594)  연속 2.5시간 점령 시 승리
+<pre id="t-ko">[태양성 연습] 12/19 UTC  성 + 동쪽 포탑(604,594)  연속 2.5시간 점령 시 승리
 11:30 UTC 전에 지정 좌표로 텔레포트. 공격 병력 T10 이상
-공격 TGR (Bal / myseo / Root):
-- A Balvenie(588,588) / B Root(585,591) / C myseo(591,585), 2초 간격 착탄
-- 지휘관이 GO 시각 공지 = 착탄 - 5분 - 행군. 참여자는 자기 집결장 근처에
-- 참여자: 1번 슬롯 Jessie 스킬5, 방패50/창20/궁30, 합류만, 단독 공격 금지
+10분마다 1라운드, 3라운드 후 10분 휴식
+공격 TGR:
+- A Balvenie(588,588) 12:00:00 / B Root(586,591) 12:00:02 / C myseo(591,586) 12:00:04
+- 이후 12:10, 12:20에도 :00 :02 :04에 집결 시작
+- 참여자: 1번 슬롯 Jessie 스킬5, 방패50/창20/궁30, 집결장 근처, 합류만
 - 집결장은 착탄 후 보고서 공유: 간격, 상대 남은 병력, 가장 많이 죽은 병종
-수비 WIN (Hacu 606,606):
-- Hacu 수성, 경고가 뜨면 ATK 12:30:00 공지 (집결마다 한 줄)
+수비 WIN (Hacu 605,605):
+- Hacu 수성, 경고가 뜨면 ATK 12:05:55 공지 (집결마다 한 줄)
+- 고급 병력은 Hacu 쪽에 우선 합류
 - 지원 출발 = ATK + 1초 - 본인 행군. 1번 슬롯 Patrick 스킬5, 방패60/창20/궁20
-- 함락되면 즉시 탈환: Hacu A + Peach/Zelda 2초 뒤
+- PoHsuan(608,603) 12:00:06 역집결 시작, C보다 2초 뒤 착탄
 주둔 교체: 수비 부대 먼저 도착, 그다음 공격 부대 철수. 성 비우기 금지</pre></div>
 </div>
 </div></section>
 
 <section class="band" id="duo"><div class="w">
-<h2><span class="zh">進階：兩個聯盟一起反集結</span><span class="en">Advanced: two-alliance counter-rally</span><span class="ko">심화: 두 연맹 합동 역집결</span></h2>
-<p class="sub"><span class="zh">同一個聯盟要等王城被搶後才能開集結（最快 5 分鐘）。但如果同陣營有另一個聯盟，它不用等：可以提前開集結，讓兵在敵方打下王城後 1 到 2 秒落地，打在敵方最弱的時候。這適合真正的 SvS 或兩個聯盟一起進攻時用。</span><span class="en">One alliance must wait until the castle falls before it can rally (5 minutes minimum). A second allied alliance does not have to wait: it can start early so its rally lands 1 to 2 seconds after the enemy captures, when the enemy is weakest. Use this in real SvS or whenever two alliances attack together.</span><span class="ko">같은 연맹은 성이 함락된 뒤에야 집결을 열 수 있습니다(최소 5분). 하지만 같은 진영의 다른 연맹은 기다릴 필요가 없습니다. 미리 집결을 열어 상대가 성을 점령한 지 1~2초 뒤에 착탄시켜, 상대가 가장 약할 때 칠 수 있습니다. 실제 SvS나 두 연맹이 함께 공격할 때 사용하세요.</span></p>
+<h2><span class="zh">反集結：Hacu 報時，PoHsuan 開車</span><span class="en">Counter-rally: Hacu calls, PoHsuan rallies</span><span class="ko">역집결: Hacu 보고, PoHsuan 집결</span></h2>
+<p class="sub"><span class="zh">王城被搶之後才開集結，最快也要 5 分鐘。反集結是提前開：PoHsuan 在 TGR 按集結的同時就開，讓兵在 TGR 打下王城後 2 秒落地，打在 TGR 剛佔領、還沒換駐守的時候。</span><span class="en">Starting after the castle falls takes at least 5 minutes. A counter-rally starts early instead: PoHsuan starts as TGR does, landing 2 s after TGR captures, before TGR can swap in defenders.</span><span class="ko">성이 함락된 뒤 집결을 열면 최소 5분이 걸립니다. 역집결은 미리 엽니다: PoHsuan이 TGR과 동시에 집결을 열어 TGR 점령 2초 뒤, 주둔 교체 전에 착탄합니다.</span></p>
 <div class="two">
 <div>
 <ol class="steps">
-<li><span class="zh">聯盟 A 守王城。敵方集結一出現，A 的守城隊長貼：ATK 12:30:00、ATK 12:30:02、ATK 12:30:04。</span><span class="en">Alliance A holds the castle. When enemy rallies appear, A's garrison captain posts: ATK 12:30:00, ATK 12:30:02, ATK 12:30:04.</span><span class="ko">연맹 A가 성을 지킵니다. 상대 집결이 뜨면 A의 수성 대장이 ATK 12:30:00, ATK 12:30:02, ATK 12:30:04를 올립니다.</span></li>
-<li><span class="zh">計時員取最後一波 ATK，加 2 秒，就是聯盟 B 的落地時間。</span><span class="en">The timekeeper takes the last ATK and adds 2 s: that is alliance B's landing time.</span><span class="ko">타이머 담당이 마지막 ATK에 2초를 더하면 연맹 B의 착탄 시각입니다.</span></li>
-<li><span class="zh">聯盟 B 的 GO = B 落地時間 − 5 分鐘 − B 車頭行軍。計時員貼給 B。</span><span class="en">Alliance B's GO = B landing − 5 min − B leader's march. The timekeeper posts it to B.</span><span class="ko">연맹 B의 GO = B 착탄 − 5분 − B 집결장 행군. 타이머 담당이 B에 공지.</span></li>
-<li><span class="zh">敵方剛打下王城，B 的集結 2 秒後落地，直接搶回給己方陣營。</span><span class="en">The enemy has just captured; B's rally lands 2 s later and takes it back for our side.</span><span class="ko">상대가 막 점령한 직후 B의 집결이 2초 뒤 착탄해 우리 진영으로 되찾습니다.</span></li>
+<li><span class="zh">TGR 一開集結，Hacu 立刻貼：ATK 12:05:55、ATK 12:05:57、ATK 12:05:59。</span><span class="en">As soon as TGR starts, Hacu posts: ATK 12:05:55, ATK 12:05:57, ATK 12:05:59.</span><span class="ko">TGR이 집결을 시작하면 Hacu가 즉시 ATK 12:05:55, ATK 12:05:57, ATK 12:05:59를 올립니다.</span></li>
+<li><span class="zh">計時員取最後一個 ATK 加 2 秒（12:06:01），就是 PoHsuan 的落地時間。</span><span class="en">The timekeeper takes the last ATK plus 2 s (12:06:01): PoHsuan's landing time.</span><span class="ko">타이머 담당이 마지막 ATK에 2초를 더한 12:06:01이 PoHsuan의 착탄 시각.</span></li>
+<li><span class="zh">PoHsuan 按集結時間 ＝ 落地時間 減 5 分鐘 減 行軍時間。PoHsuan 和 myseo 離王城一樣遠，所以直接在 12:00:06 按（比 C 晚 2 秒）。</span><span class="en">PoHsuan's press time = landing time minus 5 minutes minus march time. PoHsuan sits as far from the castle as myseo, so simply press at 12:00:06 (2 s after C).</span><span class="ko">PoHsuan 시작 시각 = 착탄 시각 빼기 5분 빼기 행군 시간. PoHsuan은 myseo와 성까지 거리가 같으므로 12:00:06(C보다 2초 뒤)에 누르면 됩니다.</span></li>
+<li><span class="zh">高等級兵優先加入 Hacu 那一隊；PoHsuan 的集結由他自己聯盟的人加入。</span><span class="en">Higher-tier troops go to Hacu's side first; PoHsuan's rally is filled by members of his own alliance.</span><span class="ko">고급 병력은 Hacu 쪽에 우선 합류하고, PoHsuan의 집결은 그의 연맹원이 채웁니다.</span></li>
 </ol>
-<p class="warn"><span class="zh">兩個條件：一、B 車頭的行軍要比敵方車頭短，因為兩邊都是 5 分鐘集結，B 必須在 A 貼出 ATK 後幾秒內就按 GO。二、A 和 B 是不同聯盟，如果 A 其實守住了，B 的集結會打到 A 自己人，所以只在 A 明顯守不住時用，並先實測集結出發後能不能撤回。</span><span class="en">Two conditions. First, B's leader must have a shorter march than the enemy leader: both sides use 5-minute rallies, so B has to press GO within seconds of A posting ATK. Second, A and B are different alliances, so if A actually holds, B's rally hits A. Use it only when A clearly cannot hold, and test first whether a departed rally can be recalled.</span><span class="ko">조건 두 가지. 첫째, B 집결장의 행군이 상대 집결장보다 짧아야 합니다. 양쪽 모두 5분 집결이므로 B는 A가 ATK를 올린 뒤 몇 초 안에 GO를 눌러야 합니다. 둘째, A와 B는 다른 연맹이라 A가 실제로 버티면 B의 집결이 A를 공격합니다. A가 확실히 못 버틸 때만 쓰고, 출발한 집결을 철수할 수 있는지 먼저 실측하세요.</span></p>
+<p class="warn"><span class="zh">必要條件：PoHsuan 必須和 Hacu 在不同聯盟（例如留在 HuS）。同一個聯盟不能對自己佔著的王城開集結，PoHsuan 如果加入 WIN，就只能等王城被搶之後才開，又回到 5 分鐘。另外，如果 Hacu 其實守住了，PoHsuan 的集結會打到 Hacu，練習時要接受這個損失。</span><span class="en">Requirement: PoHsuan must be in a different alliance from Hacu (e.g. stay in HuS). An alliance cannot rally a castle it holds, so if PoHsuan joins WIN he can only start after the castle falls, back to 5 minutes. Also, if Hacu actually holds, PoHsuan's rally hits Hacu; accept that loss in practice.</span><span class="ko">필수 조건: PoHsuan은 Hacu와 다른 연맹이어야 합니다(예: HuS에 남기). 자기 연맹이 점령한 성에는 집결할 수 없으므로 PoHsuan이 WIN에 들어가면 함락 후에야 시작할 수 있어 다시 5분이 됩니다. 또한 Hacu가 실제로 버티면 PoHsuan의 집결이 Hacu를 공격하니, 연습에서는 그 손실을 감수하세요.</span></p>
 </div>
 <div class="card">
 <h3><span class="zh">時間鏈</span><span class="en">Timeline</span><span class="ko">타임라인</span></h3>
 <div class="tl">
-<div class="row"><span><span class="zh">敵方集結</span><span class="en">Enemy</span><span class="ko">상대 집결</span></span><div class="trk"><div class="bar dim" style="left:0;width:62%"><span class="zh">5 分鐘</span><span class="en">5 min</span><span class="ko">5분</span></div><div class="bar red" style="left:62%;width:20%">ATK</div></div></div>
-<div class="row"><span><span class="zh">聯盟 A</span><span class="en">Alliance A</span><span class="ko">연맹 A</span></span><div class="trk"><div class="bar blu" style="left:0;width:82%"><span class="zh">守城，貼 ATK</span><span class="en">holds, posts ATK</span><span class="ko">수성, ATK 공지</span></div></div></div>
-<div class="row"><span><span class="zh">聯盟 B</span><span class="en">Alliance B</span><span class="ko">연맹 B</span></span><div class="trk"><div class="bar dim" style="left:5%;width:62%">GO</div><div class="bar blu" style="left:67%;width:17%"><span class="zh">行軍</span><span class="en">march</span><span class="ko">행군</span></div><div class="mk gld" style="left:84%"></div></div></div>
-<div class="axis"><span></span><span></span><span></span><span><span class="zh">敵方佔領</span><span class="en">enemy captures</span><span class="ko">상대 점령</span></span><span>+2s</span></div>
+<div class="row"><span>TGR A B C</span><div class="trk"><div class="bar dim" style="left:0;width:68%">12:00:00 – :04</div><div class="bar red" style="left:68%;width:14%">ATK</div></div></div>
+<div class="row"><span>Hacu</span><div class="trk"><div class="bar blu" style="left:0;width:82%"><span class="zh">守城，貼 ATK</span><span class="en">holds, posts ATK</span><span class="ko">수성, ATK 공지</span></div></div></div>
+<div class="row"><span>PoHsuan</span><div class="trk"><div class="bar dim" style="left:1%;width:68%">GO 12:00:06</div><div class="bar gld" style="left:69%;width:15%">12:06:01</div></div></div>
+<div class="axis"><span>12:00</span><span></span><span></span><span>12:05:59</span><span>+2s</span></div>
 </div>
 </div>
 </div>
@@ -557,7 +558,7 @@ Garrison swap: defense march lands FIRST, then recall attack. Never empty</pre><
 
 <footer><div class="w">
 <p><span class="zh">資料來源：</span><span class="en">Sources: </span><span class="ko">출처: </span><a href="https://centurygames.helpshift.com/hc/en/64-whiteout-survival/faq/8015-castle-battle">Official FAQ: Castle Battle</a> · <a href="https://www.mone.shop/blog/whiteout-survival/sunfire-castle-battle.html">mone: Sunfire Castle battle</a> · <a href="https://altema.jp/whiteoutsurvival/oujyousenryaku">altema: 王城決戦の戦略</a> · <a href="https://heaven-guardian.com/whiteout-survival-rally-garrison-guide/">Rally &amp; garrison guide</a> · <a href="https://buffget.com/news/whiteout-survival-sunfire-castle-complete-svs-formation-guide">buffget: formation guide</a></p>
-<p><span class="zh">攻略之間有出入，以遊戲內說明和週六實測為準。戰力取自 wostime 12/15。英雄名使用英文，韓文遊戲用語未逐一核對。2026-12-15 製作，同日依聯盟回饋修訂。</span><span class="en">Guides disagree on some points; in-game rules and Saturday's tests decide. Power from wostime 12/15. Hero names in English; Korean in-game terms not individually verified. Made 2026-12-15, revised the same day from alliance feedback.</span><span class="ko">공략마다 일부 차이가 있으니 게임 내 설명과 토요일 실측을 기준으로 하세요. 전투력은 wostime 12/15 기준. 영웅 이름은 영어 표기, 한국어 게임 용어는 개별 확인하지 않았습니다. 2026-12-15 작성, 같은 날 연맹 의견 반영 수정.</span></p>
+<p><span class="zh">以遊戲內說明和週六實測為準。戰力取自 wostime 12/15。英雄名使用英文，韓文遊戲用語未逐一核對。2026-12-15 製作，同日依聯盟回饋修訂。</span><span class="en">In-game rules and Saturday's tests decide. Power from wostime 12/15. Hero names in English; Korean in-game terms not individually verified. Made 2026-12-15, revised the same day from alliance feedback.</span><span class="ko">게임 내 설명과 토요일 실측을 기준으로 하세요. 전투력은 wostime 12/15 기준. 영웅 이름은 영어 표기, 한국어 게임 용어는 개별 확인하지 않았습니다. 2026-12-15 작성, 같은 날 연맹 의견 반영 수정.</span></p>
 </div></footer>
 
 <script>
