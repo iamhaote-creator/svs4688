@@ -111,7 +111,7 @@ svg text{font-family:"Noto Sans TC","Noto Sans KR",sans-serif}
 <a href="#faq"><span class="zh">問答</span><span class="en">Q&amp;A</span><span class="ko">Q&amp;A</span></a>
 <a href="#drills"><span class="zh">週六練習</span><span class="en">Saturday drills</span><span class="ko">토요일 훈련</span></a>
 <a href="#chat"><span class="zh">聊天室文字</span><span class="en">Chat text</span><span class="ko">채팅용 문구</span></a>
-<a href="#duo"><span class="zh">反集結</span><span class="en">Counter-rally</span><span class="ko">역집결</span></a>
+<a href="#duo"><span class="zh">WIN 雙集結</span><span class="en">WIN double rally</span><span class="ko">WIN 2연속 집결</span></a>
 </nav>
 </header>
 
@@ -123,7 +123,7 @@ svg text{font-family:"Noto Sans TC","Noto Sans KR",sans-serif}
 <ul class="rules">
 <li><span class="zh"><b>勝利條件</b>：連續佔領王城 2.5 小時直接獲勝，被搶回就從 0 重算；最長 5 小時，沒人達成就比累計佔領時間。</span><span class="en"><b>Win</b>: hold the castle 2.5 hours in a row and win at once; a recapture resets the clock to 0. Max 5 hours; if nobody makes it, longest total hold wins.</span><span class="ko"><b>승리 조건</b>: 성을 연속 2.5시간 점령하면 즉시 승리, 빼앗기면 0부터 다시 계산. 최대 5시간, 아무도 못 하면 누적 점령 시간이 긴 쪽이 승리.</span></li>
 <li><span class="zh"><b>關鍵時間</b>：12:00 開打，14:30 是最後一次能湊滿連續 2.5 小時的起點，之後改拼累計佔領，17:00 結束。</span><span class="en"><b>Key times</b>: start 12:00 UTC. 14:30 UTC is the last moment a 2.5-hour hold can still start; after that, play for total time. Ends 17:00 UTC.</span><span class="ko"><b>주요 시각</b>: 12:00 UTC 시작. 14:30 UTC가 연속 2.5시간을 채울 수 있는 마지막 시작점이고, 이후에는 누적 점령 싸움. 17:00 UTC 종료.</span></li>
-<li><span class="zh"><b>本次練習範圍</b>：王城 1 座 + 東城砲台 (604,594)。攻擊部隊一律 T10 以上。</span><span class="en"><b>Practice scope</b>: the castle + East turret (604,594). Attack troops T10 or higher only.</span><span class="ko"><b>연습 범위</b>: 성 1개 + 동쪽 포탑 (604,594). 공격 병력은 T10 이상만.</span></li>
+<li><span class="zh"><b>本次練習範圍</b>：王城 1 座 + 西境砲台 (594,604)。攻擊部隊一律 T10 以上。</span><span class="en"><b>Practice scope</b>: the castle + West turret (594,604). Attack troops T10 or higher only.</span><span class="ko"><b>연습 범위</b>: 성 1개 + 서쪽 포탑 (594,604). 공격 병력은 T10 이상만.</span></li>
 <li><span class="zh"><b>一人一隊</b>：每個人同一時間只能有 1 支部隊在王城裡或正在攻王城。</span><span class="en"><b>One march each</b>: each player can have only one march inside or attacking the castle at a time.</span><span class="ko"><b>1인 1부대</b>: 한 사람당 동시에 1개 부대만 태양성에 주둔하거나 공격할 수 있습니다.</span></li>
 <li><span class="zh"><b>廢墟區很慢</b>：王城周圍的廢墟會大幅降低行軍速度，開打前先傳送到王城旁邊。</span><span class="en"><b>Ruins are slow</b>: the ruins around the castle cut march speed hard. Teleport close before the start.</span><span class="ko"><b>폐허 구역은 느림</b>: 성 주변 폐허는 행군 속도를 크게 낮춥니다. 시작 전에 성 근처로 텔레포트하세요.</span></li>
 </ul>
@@ -141,7 +141,7 @@ svg text{font-family:"Noto Sans TC","Noto Sans KR",sans-serif}
 <ellipse cx="300" cy="225" rx="165" ry="112" fill="#d9a066" fill-opacity=".07" stroke="#d9a066" stroke-opacity=".55" stroke-dasharray="6 6"/>
 <text x="440" y="335" text-anchor="middle" fill="#d9a066" font-size="13"><tspan class="zh">廢墟區：行軍變慢</tspan><tspan class="en">Ruins: slow marching</tspan><tspan class="ko">폐허: 행군 느려짐</tspan></text>
 <g id="shots" stroke="#ffd25e" stroke-width="2" stroke-dasharray="4 7" opacity=".8">
-<line x1="460" y1="225" x2="350" y2="225"><animate attributeName="stroke-dashoffset" values="22;0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="140" y1="225" x2="250" y2="225"><animate attributeName="stroke-dashoffset" values="22;0" dur="1.2s" repeatCount="indefinite"/></line>
 </g>
 <g transform="translate(300,225)">
 <polygon points="-62,0 0,-38 62,0 0,38" fill="#3d7f8f" stroke="#a8e3ef"/>
@@ -154,14 +154,14 @@ svg text{font-family:"Noto Sans TC","Noto Sans KR",sans-serif}
 <g id="turrets" fill="#3d7f8f" stroke="#c9f0f7">
 <g transform="translate(300,92)"><polygon points="-16,0 0,-10 16,0 0,10"/><rect x="-5" y="-26" width="10" height="20" stroke="none" fill="#5fa9ba"/></g>
 <g transform="translate(300,368)"><polygon points="-16,0 0,-10 16,0 0,10"/><rect x="-5" y="-26" width="10" height="20" stroke="none" fill="#5fa9ba"/></g>
-<g transform="translate(472,225)"><polygon points="-16,0 0,-10 16,0 0,10"/><rect x="-5" y="-26" width="10" height="20" fill="#ffd25e" stroke="none"/></g>
-<g transform="translate(128,225)"><polygon points="-16,0 0,-10 16,0 0,10"/><rect x="-5" y="-26" width="10" height="20" stroke="none" fill="#5fa9ba"/></g>
+<g transform="translate(472,225)"><polygon points="-16,0 0,-10 16,0 0,10"/><rect x="-5" y="-26" width="10" height="20" stroke="none" fill="#5fa9ba"/></g>
+<g transform="translate(128,225)"><polygon points="-16,0 0,-10 16,0 0,10"/><rect x="-5" y="-26" width="10" height="20" fill="#ffd25e" stroke="none"/></g>
 </g>
 <g font-size="13" fill="#e8f4f6" text-anchor="middle">
 <text x="300" y="58"><tspan class="zh">北地砲台 (604,604)</tspan><tspan class="en">North turret (604,604)</tspan><tspan class="ko">북쪽 포탑 (604,604)</tspan></text>
 <text x="300" y="398"><tspan class="zh">南翼砲台 (594,594)</tspan><tspan class="en">South turret (594,594)</tspan><tspan class="ko">남쪽 포탑 (594,594)</tspan></text>
-<text x="500" y="256"><tspan class="zh">東城砲台 (604,594)</tspan><tspan class="en">East turret (604,594)</tspan><tspan class="ko">동쪽 포탑 (604,594)</tspan></text>
-<text x="100" y="256"><tspan class="zh">西境砲台</tspan><tspan class="en">West turret</tspan><tspan class="ko">서쪽 포탑</tspan></text>
+<text x="500" y="256"><tspan class="zh">東城砲台</tspan><tspan class="en">East turret</tspan><tspan class="ko">동쪽 포탑</tspan></text>
+<text x="110" y="256"><tspan class="zh">西境砲台 (594,604)</tspan><tspan class="en">West turret (594,604)</tspan><tspan class="ko">서쪽 포탑 (594,604)</tspan></text>
 </g>
 <g stroke="#ff5b3a" stroke-width="2.5" stroke-dasharray="2 6" fill="none" opacity=".7">
 <path id="pA" d="M40,330 L262,238"/><path id="pB" d="M70,410 L270,250"/><path id="pC" d="M150,440 L285,262"/>
@@ -171,7 +171,7 @@ svg text{font-family:"Noto Sans TC","Noto Sans KR",sans-serif}
 <text x="26" y="320" fill="#ff8a70">A</text><text x="56" y="405" fill="#ff8a70">B</text><text x="140" y="436" fill="#ff8a70">C</text>
 <text x="10" y="180" font-weight="400" font-size="13" fill="#ff8a70"><tspan class="zh">三支集結，相隔 2 秒落地</tspan><tspan class="en">3 rallies, landing 2 s apart</tspan><tspan class="ko">집결 3개, 2초 간격 착탄</tspan></text>
 <text x="590" y="62" text-anchor="end" font-weight="400" font-size="13" fill="#7fc8ff"><tspan class="zh">增援補位</tspan><tspan class="en">Reinforcement</tspan><tspan class="ko">지원 병력</tspan></text>
-<text x="300" y="30" text-anchor="middle" font-weight="400" font-size="13" fill="#ffd25e"><tspan class="zh">本次練習：王城 + 東城砲台（黃色）</tspan><tspan class="en">This practice: castle + East turret (yellow)</tspan><tspan class="ko">이번 연습: 성 + 동쪽 포탑 (노란색)</tspan></text>
+<text x="300" y="30" text-anchor="middle" font-weight="400" font-size="13" fill="#ffd25e"><tspan class="zh">本次練習：王城 + 西境砲台（黃色）</tspan><tspan class="en">This practice: castle + West turret (yellow)</tspan><tspan class="ko">이번 연습: 성 + 서쪽 포탑 (노란색)</tspan></text>
 </g>
 <g id="marches">
 <circle r="8" fill="#ff5b3a" stroke="#fff"><animateMotion dur="4s" begin="0s" repeatCount="indefinite"><mpath href="#pA"/></animateMotion></circle>
@@ -187,128 +187,121 @@ svg text{font-family:"Noto Sans TC","Noto Sans KR",sans-serif}
 </div>
 </div></section>
 <section class="band" id="teams"><div class="w">
-<h2><span class="zh">兩個陣營與四位車頭</span><span class="en">The two camps and four rally leaders</span><span class="ko">두 진영과 집결장 4명</span></h2>
-<p class="sub"><span class="zh">戰力取自 wostime 12/15 資料，只是參考：集結強弱看的是戰鬥數值，不是戰力。</span><span class="en">Power from wostime data on 12/15, for reference only: rally strength depends on combat stats, not Power.</span><span class="ko">전투력은 wostime 12/15 데이터 기준이며 참고용입니다. 집결 강도는 전투력이 아니라 전투 스탯에 달려 있습니다.</span></p>
+<h2><span class="zh">兩個陣營與車頭</span><span class="en">The two camps and their rally leaders</span><span class="ko">두 진영과 집결장</span></h2>
 <div class="two">
 <div class="card">
 <div class="scroll"><table>
 <thead><tr><th><span class="zh">陣營</span><span class="en">Camp</span><span class="ko">진영</span></th><th><span class="zh">車頭</span><span class="en">Rally leader</span><span class="ko">집결장</span></th><th><span class="zh">戰力</span><span class="en">Power</span><span class="ko">전투력</span></th></tr></thead>
 <tbody>
-<tr><td style="color:var(--red)"><span class="zh">TGR 陣營（攻）</span><span class="en">TGR camp (attack)</span><span class="ko">TGR 진영 (공격)</span></td><td>Balvenie</td><td class="n">302.0M</td></tr>
+<tr><td style="color:var(--red)"><span class="zh">TGR 陣營（攻）</span><span class="en">TGR camp (attack)</span><span class="ko">TGR 진영 (공격)</span></td><td>Balvenie</td><td class="n">301.7M</td></tr>
 <tr><td></td><td>myseo</td><td class="n">278.5M</td></tr>
 <tr><td></td><td>Root</td><td class="n">235.4M</td></tr>
 <tr><td style="color:var(--blu)"><span class="zh">WIN 陣營（守）</span><span class="en">WIN camp (defense)</span><span class="ko">WIN 진영 (수비)</span></td><td>HACUNAMATATA</td><td class="n">418.5M</td></tr>
+<tr><td></td><td>PoHsuan</td><td class="n">153.7M</td></tr>
 </tbody></table></div>
 </div>
 <div class="card">
 <h3><span class="zh">對比</span><span class="en">Side by side</span><span class="ko">비교</span></h3>
 <div class="tl">
-<div class="row"><span><span class="zh">車頭合計</span><span class="en">Leaders</span><span class="ko">집결장 합계</span></span><div class="trk"><div class="bar red" style="left:0;width:100%">TGR 816M · 3</div></div></div>
-<div class="row"><span></span><div class="trk"><div class="bar blu" style="left:0;width:51%">WIN 419M · 1</div></div></div>
+<div class="row"><span><span class="zh">車頭合計</span><span class="en">Leaders</span><span class="ko">집결장 합계</span></span><div class="trk"><div class="bar red" style="left:0;width:100%">TGR 815.6M · 3</div></div></div>
+<div class="row"><span></span><div class="trk"><div class="bar blu" style="left:0;width:70%">WIN 572.2M · 2</div></div></div>
 <div class="row"><span><span class="zh">聯盟總戰力</span><span class="en">Alliance</span><span class="ko">연맹 전체</span></span><div class="trk"><div class="bar red" style="left:0;width:100%">TGR 5.73B</div></div></div>
-<div class="row"><span></span><div class="trk"><div class="bar blu" style="left:0;width:93%">WIN 5.34B</div></div></div>
+<div class="row"><span></span><div class="trk"><div class="bar blu" style="left:0;width:96%">WIN 5.49B</div></div></div>
 </div>
-<p class="note"><span class="zh">TGR 總戰力 6.15B 扣掉 Hacu；WIN 4.92B 加上 Hacu。</span><span class="en">TGR's 6.15B minus Hacu; WIN's 4.92B plus Hacu.</span><span class="ko">TGR 6.15B에서 Hacu 제외, WIN 4.92B에 Hacu 추가.</span></p>
+<p class="note"><span class="zh">TGR 6.15B 扣掉 Hacu；WIN 4.92B 加上 Hacu 和 PoHsuan。</span><span class="en">TGR's 6.15B minus Hacu; WIN's 4.92B plus Hacu and PoHsuan.</span><span class="ko">TGR 6.15B에서 Hacu 제외, WIN 4.92B에 Hacu와 PoHsuan 추가.</span></p>
 </div>
 </div>
-<p class="warn"><span class="zh"><b>平衡判斷</b>：總戰力差不多（5.73B 對 5.34B），差在車頭數量：TGR 有 3 台強車可以三集結，WIN 只有 Hacu 一台，要搶回王城時第二台車只能找 Peach（97.6M）或 Zelda（95.3M）這種不到 100M 的。拿來練「三集結打穿最強駐守」剛好合適。建議第一輪照原設定；如果 TGR 一下就打穿、WIN 連續兩輪都搶不回，就把 Root 轉到 WIN，變成 Hacu + Root（654M）對 Bal + myseo（580M），TGR 第三台車由 Marko89（107.8M）或 heh（105.1M）補上。</span><span class="en"><b>Balance</b>: total power is close (5.73B vs 5.34B). The gap is the number of rally leaders: TGR has 3 strong leaders for a triple rally, WIN has only Hacu, so WIN's second rally to retake would come from someone under 100M such as Peach (97.6M) or Zelda (95.3M). For practicing "triple rally through the strongest garrison" this setup works. Keep it for round 1. If TGR breaks through easily and WIN fails to retake twice in a row, move Root to WIN: Hacu + Root (654M) vs Bal + myseo (580M), with Marko89 (107.8M) or heh (105.1M) as TGR's third leader.</span><span class="ko"><b>밸런스</b>: 전체 전투력은 비슷합니다(5.73B 대 5.34B). 차이는 집결장 수입니다. TGR은 강한 집결장 3명으로 3연속 집결이 가능하지만 WIN은 Hacu 1명뿐이라, 탈환할 때 두 번째 집결은 Peach(97.6M)나 Zelda(95.3M)처럼 100M 미만 계정이 맡아야 합니다. "최강 주둔을 3연속 집결로 뚫기" 연습에는 적합합니다. 1라운드는 그대로 진행하고, TGR이 쉽게 뚫고 WIN이 2번 연속 탈환에 실패하면 Root를 WIN으로 옮기세요: Hacu + Root(654M) 대 Bal + myseo(580M), TGR 세 번째 집결장은 Marko89(107.8M) 또는 heh(105.1M).</span></p>
+<p class="warn"><span class="zh"><b>平衡判斷</b>：總戰力接近（5.73B 對 5.49B），車頭 3 台對 2 台。拿來練「三集結打穿最強駐守」合適。如果 TGR 一直輕鬆打穿、WIN 連續兩輪搶不回，就把 Root 轉到 WIN。</span><span class="en"><b>Balance</b>: total power is close (5.73B vs 5.49B), 3 rally leaders vs 2. Good for practicing a triple rally against the strongest garrison. If TGR keeps breaking through and WIN fails to retake twice in a row, move Root to WIN.</span><span class="ko"><b>밸런스</b>: 전체 전투력은 비슷하고(5.73B 대 5.49B) 집결장은 3명 대 2명. 최강 주둔을 3연속 집결로 뚫는 연습에 적합합니다. TGR이 계속 쉽게 뚫고 WIN이 2번 연속 탈환에 실패하면 Root를 WIN으로 옮기세요.</span></p>
+<p class="note"><span class="zh">戰力資料：wostime 聯盟頁（最後刷新約 2026-12-15 00:30 UTC），PoHsuan 取自 12-15 01:05 UTC 遊戲排行；2026-12-15 10:20 UTC 查詢。</span><span class="en">Power data: wostime alliance pages (last refreshed about 2026-12-15 00:30 UTC); PoHsuan from the in-game ranking at 12-15 01:05 UTC. Checked 2026-12-15 10:20 UTC.</span><span class="ko">전투력 데이터: wostime 연맹 페이지(마지막 갱신 약 2026-12-15 00:30 UTC), PoHsuan은 12-15 01:05 UTC 게임 내 랭킹 기준. 2026-12-15 10:20 UTC 확인.</span></p>
 </div></section>
 
 <section class="band" id="pos"><div class="w">
 <h2><span class="zh">位置圖：誰坐在哪裡</span><span class="en">Position map: who sits where</span><span class="ko">배치도: 누가 어디에</span></h2>
-<p class="sub"><span class="zh">三位 TGR 車頭離王城一樣遠（約 12.5 格），所以 12:00:00、:02、:04 依序按集結，落地也會相隔 2 秒。Hacu 離王城最近（約 11.3 格），補兵和搶回都最快。那一格如果不能放主城，就沿同一方向往外找最近的空格，並告訴指揮新的行軍時間。</span><span class="en">The three TGR leaders sit the same distance from the castle (about 12.5 tiles), so pressing at 12:00:00, :02, :04 makes them land 2 s apart. Hacu sits closest (about 11.3 tiles) for the fastest refill and retake. If a tile is not available, move outward along the same line to the nearest free tile and tell the caller your new march time.</span><span class="ko">TGR 집결장 3명은 성에서 같은 거리(약 12.5칸)라 12:00:00, :02, :04에 차례로 누르면 착탄도 2초 간격이 됩니다. Hacu는 성에서 가장 가까워(약 11.3칸) 보충과 탈환이 가장 빠릅니다. 해당 칸에 도시를 둘 수 없으면 같은 방향 바깥쪽 가장 가까운 빈칸으로 옮기고 지휘관에게 새 행군 시간을 알려 주세요.</span></p>
+<p class="sub"><span class="zh">車頭都坐在兩座砲台中間、正對王城的那一面，越貼近越好。TGR 在南翼和西境之間，WIN 在西境和北地之間，西境砲台剛好夾在兩邊中間，雙方去搶都一樣遠。</span><span class="en">Leaders sit on the castle face between two turrets, as close as possible. TGR sits between the South and West turrets, WIN between the West and North turrets, so the West turret sits between the camps and is equally far for both.</span><span class="ko">집결장은 두 포탑 사이, 성을 정면으로 보는 면에 최대한 가깝게 앉습니다. TGR은 남쪽·서쪽 포탑 사이, WIN은 서쪽·북쪽 포탑 사이에 있어 서쪽 포탑이 두 진영 사이에 위치해 양쪽 거리가 같습니다.</span></p>
 <div class="card map" style="padding:10px">
-<svg viewBox="0 0 1000 660" role="img" aria-label="Position map with coordinates">
-<polygon points="500,682 1204,330 500,-22 -204,330" fill="#0f2a32" stroke="#2f6774"/>
-<line x1="500" y1="682" x2="-204" y2="330" stroke="#fff" stroke-opacity=".06"/>
-<line x1="500" y1="682" x2="1204" y2="330" stroke="#fff" stroke-opacity=".06"/>
-<line x1="580" y1="642" x2="-124" y2="290" stroke="#fff" stroke-opacity=".06"/>
-<line x1="420" y1="642" x2="1124" y2="290" stroke="#fff" stroke-opacity=".06"/>
-<line x1="660" y1="602" x2="-44" y2="250" stroke="#fff" stroke-opacity=".06"/>
-<line x1="340" y1="602" x2="1044" y2="250" stroke="#fff" stroke-opacity=".06"/>
-<line x1="740" y1="562" x2="36" y2="210" stroke="#fff" stroke-opacity=".06"/>
-<line x1="260" y1="562" x2="964" y2="210" stroke="#fff" stroke-opacity=".06"/>
-<line x1="820" y1="522" x2="116" y2="170" stroke="#fff" stroke-opacity=".06"/>
-<line x1="180" y1="522" x2="884" y2="170" stroke="#fff" stroke-opacity=".06"/>
-<line x1="900" y1="482" x2="196" y2="130" stroke="#fff" stroke-opacity=".06"/>
-<line x1="100" y1="482" x2="804" y2="130" stroke="#fff" stroke-opacity=".06"/>
-<line x1="980" y1="442" x2="276" y2="90" stroke="#fff" stroke-opacity=".06"/>
-<line x1="20" y1="442" x2="724" y2="90" stroke="#fff" stroke-opacity=".06"/>
-<line x1="1060" y1="402" x2="356" y2="50" stroke="#fff" stroke-opacity=".06"/>
-<line x1="-60" y1="402" x2="644" y2="50" stroke="#fff" stroke-opacity=".06"/>
-<line x1="1140" y1="362" x2="436" y2="10" stroke="#fff" stroke-opacity=".06"/>
-<line x1="-140" y1="362" x2="564" y2="10" stroke="#fff" stroke-opacity=".06"/>
-<text x="586" y="658" fill="#6f939c" font-size="12">X 580</text>
-<text x="414" y="658" fill="#6f939c" font-size="12" text-anchor="end">Y 580</text>
-<text x="746" y="578" fill="#6f939c" font-size="12">X 590</text>
-<text x="254" y="578" fill="#6f939c" font-size="12" text-anchor="end">Y 590</text>
-<text x="906" y="498" fill="#6f939c" font-size="12">X 600</text>
-<text x="94" y="498" fill="#6f939c" font-size="12" text-anchor="end">Y 600</text>
-<text x="1066" y="418" fill="#6f939c" font-size="12">X 610</text>
-<text x="-66" y="418" fill="#6f939c" font-size="12" text-anchor="end">Y 610</text>
-<ellipse cx="500" cy="330.0" rx="158" ry="79" fill="#d9a066" fill-opacity=".06" stroke="#d9a066" stroke-opacity=".6" stroke-dasharray="6 6"/>
-<text x="500" y="425" text-anchor="middle" fill="#d9a066" font-size="13"><tspan class="zh">廢墟區（範圍為示意）</tspan><tspan class="en">Ruins (extent approximate)</tspan><tspan class="ko">폐허 (범위는 예시)</tspan></text>
-<ellipse cx="500" cy="554" rx="90" ry="45" fill="#ff5b3a" fill-opacity=".14" stroke="#ff5b3a" stroke-opacity=".6" stroke-dasharray="3 4"/>
-<text x="500" y="598" text-anchor="middle" fill="#ff8a70" font-size="13"><tspan class="zh">TGR 成員圍在車頭身後</tspan><tspan class="en">TGR joiners behind their leaders</tspan><tspan class="ko">TGR 참여자는 집결장 뒤에</tspan></text>
-<ellipse cx="500" cy="106" rx="90" ry="45" fill="#3fb3ff" fill-opacity=".14" stroke="#3fb3ff" stroke-opacity=".6" stroke-dasharray="3 4"/>
-<text x="500" y="70" text-anchor="middle" fill="#7fc8ff" font-size="13"><tspan class="zh">WIN 增援群</tspan><tspan class="en">WIN reinforcers</tspan><tspan class="ko">WIN 지원조</tspan></text>
-<polygon points="500,378 596,330 500,282 404,330" fill="#3d7f8f" stroke="#c9f0f7"/>
-<text x="500" y="335.0" text-anchor="middle" fill="#fff" font-size="15" font-weight="700"><tspan class="zh">太陽城</tspan><tspan class="en">Castle</tspan><tspan class="ko">태양성</tspan> 597,597</text>
-<polygon points="486,218 500,210 514,218 500,226" fill="#3d6470" stroke="#c9f0f7"/>
-<polygon points="486,378 500,370 514,378 500,386" fill="#3d6470" stroke="#c9f0f7"/>
-<polygon points="646,298 660,290 674,298 660,306" fill="#ffd25e" stroke="#c9f0f7"/>
-<text x="660" y="284" text-anchor="middle" fill="#ffd25e" font-size="14" font-weight="700"><tspan class="zh">東城砲台 604,594</tspan><tspan class="en">East turret 604,594</tspan><tspan class="ko">동쪽 포탑 604,594</tspan></text>
-<polygon points="326,298 340,290 354,298 340,306" fill="#3d6470" stroke="#c9f0f7"/>
-<text x="340" y="284" text-anchor="middle" fill="#7c9ca4" font-size="12" font-weight="400"><tspan class="zh">西境</tspan><tspan class="en">W</tspan><tspan class="ko">서</tspan></text>
-<line x1="500" y1="474" x2="500" y2="330.0" stroke="#ff5b3a" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
-<line x1="420" y1="466" x2="500" y2="330.0" stroke="#ff5b3a" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
-<line x1="580" y1="466" x2="500" y2="330.0" stroke="#ff5b3a" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
-<line x1="500" y1="202" x2="500" y2="330.0" stroke="#3fb3ff" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
-<line x1="420" y1="194" x2="500" y2="330.0" stroke="#3fb3ff" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
-<line x1="580" y1="194" x2="500" y2="330.0" stroke="#ffd25e" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
-<circle cx="500" cy="474" r="9" fill="#ff5b3a" stroke="#fff" stroke-width="2"/>
-<text x="500" y="500" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">A Balvenie</text>
-<text x="500" y="515" text-anchor="middle" fill="#9fbcc4" font-size="12">588,588</text>
-<circle cx="420" cy="466" r="9" fill="#ff5b3a" stroke="#fff" stroke-width="2"/>
-<text x="406" y="467" text-anchor="end" fill="#fff" font-size="14" font-weight="700">B Root</text>
-<text x="406" y="483" text-anchor="end" fill="#9fbcc4" font-size="12">586,591</text>
-<circle cx="580" cy="466" r="9" fill="#ff5b3a" stroke="#fff" stroke-width="2"/>
-<text x="594" y="467" text-anchor="start" fill="#fff" font-size="14" font-weight="700">C myseo</text>
-<text x="594" y="483" text-anchor="start" fill="#9fbcc4" font-size="12">591,586</text>
-<circle cx="500" cy="202" r="9" fill="#3fb3ff" stroke="#fff" stroke-width="2"/>
-<text x="500" y="172" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">HACUNAMATATA</text>
-<text x="500" y="187" text-anchor="middle" fill="#9fbcc4" font-size="12">605,605</text>
-<circle cx="420" cy="194" r="9" fill="#3fb3ff" stroke="#fff" stroke-width="2"/>
-<text x="406" y="195" text-anchor="end" fill="#fff" font-size="14" font-weight="700">Peach</text>
-<text x="406" y="211" text-anchor="end" fill="#9fbcc4" font-size="12">603,608</text>
-<circle cx="580" cy="194" r="9" fill="#ffd25e" stroke="#fff" stroke-width="2"/>
-<text x="594" y="195" text-anchor="start" fill="#fff" font-size="14" font-weight="700">PoHsuan</text>
-<text x="594" y="211" text-anchor="start" fill="#9fbcc4" font-size="12">608,603</text>
-<line x1="852" y1="330" x2="660" y2="298" stroke="#ff5b3a" stroke-width="2" stroke-dasharray="3 4"/>
-<rect x="845" y="323" width="14" height="14" fill="#ff5b3a" stroke="#fff" stroke-width="2" transform="rotate(45 852 330)"/>
-<text x="866" y="335" fill="#fff" font-size="13"><tspan class="zh">TGR 砲台小隊</tspan><tspan class="en">TGR turret squad</tspan><tspan class="ko">TGR 포탑 분대</tspan> 608,586</text>
-<line x1="724" y1="202" x2="660" y2="298" stroke="#3fb3ff" stroke-width="2" stroke-dasharray="3 4"/>
-<rect x="717" y="195" width="14" height="14" fill="#3fb3ff" stroke="#fff" stroke-width="2" transform="rotate(45 724 202)"/>
-<text x="738" y="207" fill="#fff" font-size="13"><tspan class="zh">WIN 砲台駐守</tspan><tspan class="en">WIN turret holder</tspan><tspan class="ko">WIN 포탑 주둔</tspan> 612,598</text>
-<text x="500" y="-32" text-anchor="middle" fill="#7c9ca4" font-size="12"><tspan class="zh">北 ↑</tspan><tspan class="en">North ↑</tspan><tspan class="ko">북 ↑</tspan></text>
+<svg viewBox="0 0 1000 700" role="img" aria-label="Position map with coordinates">
+<polygon points="668,770 1466,371 668,-28 -130,371" fill="#0f2a32" stroke="#2f6774"/>
+<line x1="794" y1="707" x2="-4" y2="308" stroke="#fff" stroke-opacity=".06"/>
+<line x1="542" y1="707" x2="1340" y2="308" stroke="#fff" stroke-opacity=".06"/>
+<line x1="899" y1="654" x2="101" y2="256" stroke="#fff" stroke-opacity=".06"/>
+<line x1="437" y1="654" x2="1235" y2="256" stroke="#fff" stroke-opacity=".06"/>
+<line x1="1004" y1="602" x2="206" y2="203" stroke="#fff" stroke-opacity=".06"/>
+<line x1="332" y1="602" x2="1130" y2="203" stroke="#fff" stroke-opacity=".06"/>
+<line x1="1109" y1="550" x2="311" y2="150" stroke="#fff" stroke-opacity=".06"/>
+<line x1="227" y1="550" x2="1025" y2="150" stroke="#fff" stroke-opacity=".06"/>
+<line x1="1214" y1="497" x2="416" y2="98" stroke="#fff" stroke-opacity=".06"/>
+<line x1="122" y1="497" x2="920" y2="98" stroke="#fff" stroke-opacity=".06"/>
+<line x1="1319" y1="444" x2="521" y2="46" stroke="#fff" stroke-opacity=".06"/>
+<line x1="17" y1="444" x2="815" y2="46" stroke="#fff" stroke-opacity=".06"/>
+<line x1="1424" y1="392" x2="626" y2="-7" stroke="#fff" stroke-opacity=".06"/>
+<line x1="-88" y1="392" x2="710" y2="-7" stroke="#fff" stroke-opacity=".06"/>
+<text x="905" y="670" fill="#6f939c" font-size="12">X 590</text>
+<text x="431" y="670" fill="#6f939c" font-size="12" text-anchor="end">Y 590</text>
+<text x="1115" y="566" fill="#6f939c" font-size="12">X 600</text>
+<text x="221" y="566" fill="#6f939c" font-size="12" text-anchor="end">Y 600</text>
+<text x="1325" y="460" fill="#6f939c" font-size="12">X 610</text>
+<text x="11" y="460" fill="#6f939c" font-size="12" text-anchor="end">Y 610</text>
+<ellipse cx="668" cy="329.0" rx="193" ry="97" fill="#d9a066" fill-opacity=".06" stroke="#d9a066" stroke-opacity=".55" stroke-dasharray="6 6"/>
+<ellipse cx="353" cy="486" rx="77" ry="39" fill="#ff5b3a" fill-opacity=".14" stroke="#ff5b3a" stroke-opacity=".6" stroke-dasharray="3 4"/>
+<text x="353" y="530" text-anchor="middle" fill="#ff8a70" font-size="13"><tspan class="zh">TGR 成員圍在車頭身後</tspan><tspan class="en">TGR joiners behind leaders</tspan><tspan class="ko">TGR 참여자는 집결장 뒤</tspan></text>
+<ellipse cx="374" cy="182" rx="77" ry="39" fill="#3fb3ff" fill-opacity=".14" stroke="#3fb3ff" stroke-opacity=".6" stroke-dasharray="3 4"/>
+<text x="374" y="150" text-anchor="middle" fill="#7fc8ff" font-size="13"><tspan class="zh">WIN 成員與增援</tspan><tspan class="en">WIN joiners & reinforcers</tspan><tspan class="ko">WIN 참여자·지원조</tspan></text>
+<polygon points="668,392 794,329 668,266 542,329" fill="#3d7f8f" stroke="#c9f0f7"/>
+<text x="668" y="334.0" text-anchor="middle" fill="#fff" font-size="15" font-weight="700"><tspan class="zh">太陽城</tspan><tspan class="en">Castle</tspan><tspan class="ko">태양성</tspan> 597,597</text>
+<polygon points="668,245 710,224 668,203 626,224" fill="#3d6470" stroke="#c9f0f7"/>
+<text x="668" y="208" text-anchor="middle" fill="#7c9ca4" font-size="12" font-weight="400"><tspan class="zh">北地</tspan><tspan class="en">N</tspan><tspan class="ko">북</tspan></text>
+<polygon points="668,455 710,434 668,413 626,434" fill="#3d6470" stroke="#c9f0f7"/>
+<text x="668" y="418" text-anchor="middle" fill="#7c9ca4" font-size="12" font-weight="400"><tspan class="zh">南翼</tspan><tspan class="en">S</tspan><tspan class="ko">남</tspan></text>
+<polygon points="878,350 920,329 878,308 836,329" fill="#3d6470" stroke="#c9f0f7"/>
+<text x="878" y="313" text-anchor="middle" fill="#7c9ca4" font-size="12" font-weight="400"><tspan class="zh">東城</tspan><tspan class="en">E</tspan><tspan class="ko">동</tspan></text>
+<polygon points="458,350 500,329 458,308 416,329" fill="#ffd25e" stroke="#c9f0f7"/>
+<text x="458" y="363" text-anchor="middle" fill="#ffd25e" font-size="14" font-weight="700"><tspan class="zh">西境砲台 594,604</tspan><tspan class="en">West turret 594,604</tspan><tspan class="ko">서쪽 포탑 594,604</tspan></text>
+<line x1="458" y1="434" x2="668" y2="329.0" stroke="#ff5b3a" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
+<line x1="563" y1="466" x2="668" y2="329.0" stroke="#ff5b3a" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
+<line x1="395" y1="382" x2="668" y2="329.0" stroke="#ff5b3a" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
+<line x1="500" y1="245" x2="668" y2="329.0" stroke="#3fb3ff" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
+<line x1="563" y1="192" x2="668" y2="329.0" stroke="#ffd25e" stroke-width="2" stroke-dasharray="5 5" opacity=".75"/>
+<line x1="395" y1="234" x2="500" y2="245" stroke="#3fb3ff" stroke-width="2" stroke-dasharray="2 4"/>
+<line x1="479" y1="192" x2="500" y2="245" stroke="#3fb3ff" stroke-width="2" stroke-dasharray="2 4"/>
+<circle cx="458" cy="434" r="9" fill="#ff5b3a" stroke="#fff" stroke-width="2"/>
+<text x="458" y="460" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">A Balvenie</text><text x="458" y="475" text-anchor="middle" fill="#9fbcc4" font-size="12">590,600</text>
+<circle cx="563" cy="466" r="9" fill="#ff5b3a" stroke="#fff" stroke-width="2"/>
+<text x="563" y="492" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">B Root</text><text x="563" y="506" text-anchor="middle" fill="#9fbcc4" font-size="12">591,596</text>
+<circle cx="395" cy="382" r="9" fill="#ff5b3a" stroke="#fff" stroke-width="2"/>
+<text x="395" y="408" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">C myseo</text><text x="395" y="422" text-anchor="middle" fill="#9fbcc4" font-size="12">591,604</text>
+<circle cx="500" cy="245" r="9" fill="#3fb3ff" stroke="#fff" stroke-width="2"/>
+<text x="514" y="246" text-anchor="start" fill="#fff" font-size="14" font-weight="700">HACUNAMATATA</text><text x="514" y="262" text-anchor="start" fill="#9fbcc4" font-size="12">600,608</text>
+<circle cx="563" cy="192" r="9" fill="#ffd25e" stroke="#fff" stroke-width="2"/>
+<text x="563" y="162" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">PoHsuan</text><text x="563" y="178" text-anchor="middle" fill="#9fbcc4" font-size="12">604,609</text>
+<circle cx="395" cy="234" r="9" fill="#3fb3ff" stroke="#fff" stroke-width="2"/>
+<text x="381" y="236" text-anchor="end" fill="#fff" font-size="14" font-weight="700">Peach</text><text x="381" y="252" text-anchor="end" fill="#9fbcc4" font-size="12">598,611</text>
+<circle cx="479" cy="192" r="9" fill="#3fb3ff" stroke="#fff" stroke-width="2"/>
+<text x="493" y="194" text-anchor="start" fill="#fff" font-size="14" font-weight="700">Zelda</text><text x="493" y="210" text-anchor="start" fill="#9fbcc4" font-size="12">602,611</text>
+<line x1="332" y1="371" x2="458" y2="329" stroke="#ff5b3a" stroke-width="2" stroke-dasharray="3 4"/>
+<rect x="325" y="364" width="14" height="14" fill="#ff5b3a" stroke="#fff" stroke-width="2" transform="rotate(45 332 371)"/>
+<text x="318" y="376" text-anchor="end" fill="#fff" font-size="13"><tspan class="zh">TGR 砲台小隊</tspan><tspan class="en">TGR turret squad</tspan><tspan class="ko">TGR 포탑 분대</tspan> 590,606</text>
+<line x1="332" y1="287" x2="458" y2="329" stroke="#3fb3ff" stroke-width="2" stroke-dasharray="3 4"/>
+<rect x="325" y="280" width="14" height="14" fill="#3fb3ff" stroke="#fff" stroke-width="2" transform="rotate(45 332 287)"/>
+<text x="318" y="292" text-anchor="end" fill="#fff" font-size="13"><tspan class="zh">WIN 砲台駐守</tspan><tspan class="en">WIN turret holder</tspan><tspan class="ko">WIN 포탑 주둔</tspan> 594,610</text>
+<text x="668" y="-38" text-anchor="middle" fill="#7c9ca4" font-size="12"><tspan class="zh">北 ↑</tspan><tspan class="en">North ↑</tspan><tspan class="ko">북 ↑</tspan></text>
 </svg>
 </div>
 <div class="scroll" style="margin-top:18px"><table>
-<thead><tr><th><span class="zh">誰</span><span class="en">Who</span><span class="ko">누구</span></th><th><span class="zh">座標</span><span class="en">Coords</span><span class="ko">좌표</span></th><th><span class="zh">距離</span><span class="en">Distance</span><span class="ko">거리</span></th><th><span class="zh">任務</span><span class="en">Job</span><span class="ko">임무</span></th></tr></thead>
+<thead><tr><th><span class="zh">誰</span><span class="en">Who</span><span class="ko">누구</span></th><th><span class="zh">座標</span><span class="en">Coords</span><span class="ko">좌표</span></th><th><span class="zh">到王城中心</span><span class="en">To castle center</span><span class="ko">성 중심까지</span></th><th><span class="zh">任務</span><span class="en">Job</span><span class="ko">임무</span></th></tr></thead>
 <tbody>
-<tr><td>Balvenie</td><td class="n">588,588</td><td class="n">12.7</td><td><span class="zh">TGR A 車</span><span class="en">TGR rally A</span><span class="ko">TGR 집결 A</span></td></tr>
-<tr><td>Root</td><td class="n">586,591</td><td class="n">12.5</td><td><span class="zh">TGR B 車</span><span class="en">TGR rally B</span><span class="ko">TGR 집결 B</span></td></tr>
-<tr><td>myseo</td><td class="n">591,586</td><td class="n">12.5</td><td><span class="zh">TGR C 車，佔領後守城</span><span class="en">TGR rally C, holds after capture</span><span class="ko">TGR 집결 C, 점령 후 수성</span></td></tr>
-<tr><td>HACUNAMATATA</td><td class="n">605,605</td><td class="n">11.3</td><td><span class="zh">WIN 車頭兼守城隊長</span><span class="en">WIN leader and garrison captain</span><span class="ko">WIN 집결장 겸 수성 대장</span></td></tr>
-<tr><td>PoHsuan</td><td class="n">608,603</td><td class="n">12.5</td><td><span class="zh">反集結</span><span class="en">Counter-rally</span><span class="ko">역집결</span></td></tr>
-<tr><td>Peach</td><td class="n">603,608</td><td class="n">12.5</td><td><span class="zh">WIN 搶回第二台車</span><span class="en">WIN 2nd retake rally</span><span class="ko">WIN 탈환 두 번째 집결</span></td></tr>
-<tr><td><span class="zh">東城砲台</span><span class="en">East turret</span><span class="ko">동쪽 포탑</span></td><td class="n">604,594</td><td class="n">–</td><td><span class="zh">TGR 小隊 608,586 與 WIN 駐守 612,598 都離砲台約 9 格，公平</span><span class="en">TGR squad 608,586 and WIN holder 612,598 are both about 9 tiles away: fair</span><span class="ko">TGR 분대 608,586과 WIN 주둔 612,598 모두 약 9칸으로 공평</span></td></tr>
+<tr><td>Balvenie</td><td class="n">590,600</td><td class="n">10.0</td><td><span class="zh">TGR A 車</span><span class="en">TGR rally A</span><span class="ko">TGR 집결 A</span></td></tr>
+<tr><td>Root</td><td class="n">591,596</td><td class="n">9.8</td><td><span class="zh">TGR B 車</span><span class="en">TGR rally B</span><span class="ko">TGR 집결 B</span></td></tr>
+<tr><td>myseo</td><td class="n">591,604</td><td class="n">9.8</td><td><span class="zh">TGR C 車，佔領後守城</span><span class="en">TGR rally C, holds after capture</span><span class="ko">TGR 집결 C, 점령 후 수성</span></td></tr>
+<tr><td>HACUNAMATATA</td><td class="n">600,608</td><td class="n">8.0</td><td><span class="zh">WIN 車頭兼守城隊長（最近）</span><span class="en">WIN leader and garrison captain (closest)</span><span class="ko">WIN 집결장 겸 수성 대장 (최근접)</span></td></tr>
+<tr><td>PoHsuan</td><td class="n">604,609</td><td class="n">9.8</td><td><span class="zh">WIN 第二台車，12:00:06 開場集結</span><span class="en">WIN 2nd rally, opening rally at 12:00:06</span><span class="ko">WIN 두 번째 집결, 12:00:06 개전 집결</span></td></tr>
+<tr><td>Peach / Zelda</td><td class="n">598,611 / 602,611</td><td class="n">11.2</td><td><span class="zh">坐在 Hacu 旁邊，加入 Hacu 的集結</span><span class="en">Sit beside Hacu and join Hacu's rally</span><span class="ko">Hacu 옆에 앉아 Hacu 집결에 합류</span></td></tr>
+<tr><td><span class="zh">西境砲台</span><span class="en">West turret</span><span class="ko">서쪽 포탑</span></td><td class="n">594,604</td><td class="n">–</td><td><span class="zh">TGR 小隊 590,606 和 WIN 駐守 594,610 到砲台都是約 5 格</span><span class="en">TGR squad 590,606 and WIN holder 594,610 are both about 5 tiles away</span><span class="ko">TGR 분대 590,606과 WIN 주둔 594,610 모두 약 5칸</span></td></tr>
 </tbody></table></div>
-<p class="note"><span class="zh">距離是到王城中心 597,597 的直線格數。實際以遊戲出征畫面的行軍時間為準。</span><span class="en">Distance is straight-line tiles to the castle center 597,597. The march time on the dispatch screen is what counts.</span><span class="ko">거리는 성 중심 597,597까지의 직선 칸 수입니다. 실제로는 출정 화면의 행군 시간이 기준입니다.</span></p>
+<p class="note"><span class="zh">王城的座標 597,597 是建築的角，6×6 的王城中心約在 600,600，距離以中心計算。那一格如果不能放主城，就往外找最近的空格，並告訴指揮新的行軍時間。實際以出征畫面的行軍時間為準。</span><span class="en">The castle's 597,597 is the building's corner; the 6×6 castle's center is about 600,600, used for distances. If a tile is unavailable, take the nearest free tile outward and tell the caller your new march time. The dispatch screen's march time is what counts.</span><span class="ko">성 좌표 597,597은 건물의 모서리이며, 6×6 성의 중심은 약 600,600으로 거리 계산에 사용했습니다. 해당 칸이 안 되면 바깥쪽 가장 가까운 빈칸으로 옮기고 지휘관에게 새 행군 시간을 알려 주세요. 실제로는 출정 화면의 행군 시간이 기준입니다.</span></p>
 <div class="roles" style="margin-top:18px">
-<div class="card"><h3><span class="zh">車頭距離一樣</span><span class="en">Leaders at equal distance</span><span class="ko">집결장은 같은 거리</span></h3><span class="zh">行軍時間一樣，按集結相隔 2 秒，落地就相隔 2 秒，不用另外算。</span><span class="en">Equal march times mean a 2 s gap in pressing gives a 2 s gap in landing, with no extra math.</span><span class="ko">행군 시간이 같으면 2초 간격으로 누르면 착탄도 2초 간격이라 따로 계산할 필요가 없습니다.</span></div>
-<div class="card"><h3><span class="zh">成員圍在自己車頭身後</span><span class="en">Joiners behind their leader</span><span class="ko">참여자는 집결장 뒤에</span></h3><span class="zh">加入集結時，兵要先走到車頭的主城，必須在 5 分鐘內到。</span><span class="en">Joiners' troops first walk to the leader's city and must arrive within the 5 minutes.</span><span class="ko">참여 병력은 먼저 집결장 도시로 이동하며 5분 안에 도착해야 합니다.</span></div>
-<div class="card"><h3><span class="zh">增援群越近越好</span><span class="en">Reinforcers as close as possible</span><span class="ko">지원조는 최대한 가깝게</span></h3><span class="zh">增援直接走到王城，行軍短才能卡在兩波集結之間。</span><span class="en">Reinforcements march straight to the castle; a short march lets them land between hits.</span><span class="ko">지원 병력은 성으로 직행하므로 행군이 짧아야 타격 사이에 도착할 수 있습니다.</span></div>
+<div class="card"><h3><span class="zh">為什麼不坐在砲台後面</span><span class="en">Why not behind a turret</span><span class="ko">왜 포탑 뒤가 아닌가</span></h3><span class="zh">砲台正對王城的角，坐在它後面會多繞一段路。兩座砲台之間正對王城的那一面，才是離王城最近的地方。</span><span class="en">Turrets sit at the castle's corners, so sitting behind one adds distance. The face between two turrets is the closest ground to the castle.</span><span class="ko">포탑은 성의 모서리 쪽에 있어 그 뒤에 앉으면 거리가 늘어납니다. 두 포탑 사이 성 정면이 가장 가까운 자리입니다.</span></div>
+<div class="card"><h3><span class="zh">三位 TGR 車頭距離一樣</span><span class="en">TGR leaders at equal distance</span><span class="ko">TGR 집결장 거리 동일</span></h3><span class="zh">行軍時間一樣，按集結相隔 2 秒，落地就相隔 2 秒。</span><span class="en">Equal march times: a 2 s gap in pressing gives a 2 s gap in landing.</span><span class="ko">행군 시간이 같으면 2초 간격으로 누르면 착탄도 2초 간격.</span></div>
+<div class="card"><h3><span class="zh">成員坐在自己車頭旁</span><span class="en">Joiners next to their leader</span><span class="ko">참여자는 집결장 옆에</span></h3><span class="zh">加入集結時兵要先走到車頭的主城，必須在 5 分鐘內到。Peach、Zelda 就坐在 Hacu 旁邊。</span><span class="en">Joiners' troops first walk to the leader's city within the 5 minutes. Peach and Zelda sit right beside Hacu.</span><span class="ko">참여 병력은 5분 안에 집결장 도시로 먼저 이동해야 합니다. Peach와 Zelda는 Hacu 바로 옆.</span></div>
 </div>
 </div></section>
 
@@ -374,7 +367,7 @@ ATK 12:05:57</pre>
 <tr><td>A Balvenie</td><td class="n"><b>12:00:00</b></td><td class="n">5:00</td><td class="n">0:55</td><td class="n">12:05:55</td></tr>
 <tr><td>B Root</td><td class="n"><b>12:00:02</b></td><td class="n">5:00</td><td class="n">0:55</td><td class="n">12:05:57</td></tr>
 <tr><td>C myseo</td><td class="n"><b>12:00:04</b></td><td class="n">5:00</td><td class="n">0:55</td><td class="n">12:05:59</td></tr>
-<tr><td style="color:var(--gold)"><span class="zh">PoHsuan 反集結</span><span class="en">PoHsuan counter</span><span class="ko">PoHsuan 역집결</span></td><td class="n"><b>12:00:06</b></td><td class="n">5:00</td><td class="n">0:55</td><td class="n">12:06:01</td></tr>
+<tr><td style="color:var(--gold)"><span class="zh">PoHsuan 開場集結</span><span class="en">PoHsuan opening rally</span><span class="ko">PoHsuan 개전 집결</span></td><td class="n"><b>12:00:06</b></td><td class="n">5:00</td><td class="n">0:55</td><td class="n">12:06:01</td></tr>
 </tbody></table></div>
 <p class="note"><span class="zh">寵物加速開或關，行軍時間會變，開打前重新量。</span><span class="en">A march-speed pet buff changes march times; re-measure before the start.</span><span class="ko">행군 속도 펫 버프가 켜지거나 꺼지면 행군 시간이 바뀌니 시작 전에 다시 측정하세요.</span></p>
 <div class="two" style="margin-top:22px">
@@ -403,7 +396,7 @@ ATK 12:05:57</pre>
 <div class="two">
 <div>
 <ol class="steps">
-<li><span class="zh">Hacu 坐鎮王城。駐守的防守加成取自數值最高的人，所以最強的人要在裡面。高等級兵（T10 以上）優先加入 Hacu 這一隊。</span><span class="en">Hacu holds the castle. Garrison defense bonuses come from the player with the highest stats, so the strongest player must be inside. Higher-tier troops (T10+) join Hacu's side first.</span><span class="ko">Hacu가 성에 주둔합니다. 주둔 수비 보너스는 스탯이 가장 높은 사람 기준이므로 가장 강한 사람이 안에 있어야 합니다. 고급 병력(T10 이상)은 Hacu 쪽에 우선 합류.</span></li>
+<li><span class="zh">Hacu 坐鎮王城。駐守的防守加成取自數值最高的人，所以最強的人要在裡面。FC1 到 FC3 的兵優先進 Hacu 這一隊。</span><span class="en">Hacu holds the castle. Garrison defense bonuses come from the player with the highest stats, so the strongest player must be inside. FC1 to FC3 troops go to Hacu's side first.</span><span class="ko">Hacu가 성에 주둔합니다. 주둔 수비 보너스는 스탯이 가장 높은 사람 기준이므로 가장 강한 사람이 안에 있어야 합니다. FC1~FC3 병력은 Hacu 쪽에 우선 합류.</span></li>
 <li><span class="zh">敵方一開集結，Hacu 會看到預警，立刻在聊天室貼「ATK 12:05:55」，有幾台貼幾行。</span><span class="en">When the enemy starts a rally, Hacu sees the warning and posts "ATK 12:05:55" at once, one line per rally.</span><span class="ko">상대가 집결을 시작하면 Hacu에게 경고가 뜨고, 즉시 채팅에 "ATK 12:05:55"을 집결마다 한 줄씩 올립니다.</span></li>
 <li><span class="zh">增援組看自己的行軍時間，抓秒數讓兵在第一波落地後 1 秒內到，補上第二波之前的空隙。</span><span class="en">Reinforcers use their own march time to arrive within 1 s after the first hit, filling the gap before the second.</span><span class="ko">지원조는 자신의 행군 시간으로 계산해 첫 타격 직후 1초 안에 도착, 두 번째 타격 전 빈틈을 채웁니다.</span></li>
 <li><span class="zh">王城看起來滿的也要繼續派：被打時增援會自動補位。第 1 格放 Patrick（技能 5）。</span><span class="en">Keep sending even when it looks full: reinforcements auto-fill losses. Slot 1: Patrick (skill 5).</span><span class="ko">꽉 차 보여도 계속 보내세요. 공격받을 때 지원이 자동 보충됩니다. 1번 슬롯 Patrick(스킬 5).</span></li>
@@ -425,9 +418,9 @@ ATK 12:05:57</pre>
 
 <h3 style="margin:30px 0 10px"><span class="zh">被打下之後：搶回來</span><span class="en">If the castle falls: take it back</span><span class="ko">성이 함락되면: 탈환</span></h3>
 <ol class="steps">
-<li><span class="zh">PoHsuan 的反集結（見最後一段）在 TGR 打下後 2 秒落地，第一時間搶回。</span><span class="en">PoHsuan's counter-rally (last section) lands 2 s after TGR captures, for an immediate retake.</span><span class="ko">PoHsuan의 역집결(마지막 섹션)이 TGR 점령 2초 뒤 착탄해 즉시 탈환합니다.</span></li>
-<li><span class="zh">反集結沒搶回來，就由 Hacu 當 A 車、Peach 第二台，相隔 2 秒，跟著 10 分鐘一輪的時間打。高等級兵優先加入 Hacu 的集結。</span><span class="en">If the counter fails, Hacu leads rally A and Peach the second rally, 2 s apart, on the 10-minute schedule. Higher-tier troops join Hacu's rally first.</span><span class="ko">역집결로 못 찾으면 Hacu가 A, Peach가 두 번째 집결로 2초 간격, 10분 라운드 일정대로 공격. 고급 병력은 Hacu 집결에 우선 합류.</span></li>
-<li><span class="zh">守住砲台：我方佔砲台、對方佔王城時，砲台會定時打傷王城駐守，佔越久打越快。</span><span class="en">Hold the turret: while we hold the turret and they hold the castle, it periodically wounds their garrison, faster the longer we hold it.</span><span class="ko">포탑 사수: 우리가 포탑, 상대가 성을 점령하면 포탑이 주기적으로 상대 주둔에 피해를 주며, 오래 점령할수록 빨라집니다.</span></li>
+<li><span class="zh">立刻開雙集結：Hacu 當 A 車、PoHsuan 當 B 車，相隔 2 秒落地（詳見最後一段）。</span><span class="en">Start a double rally at once: Hacu leads A, PoHsuan leads B, landing 2 s apart (see the last section).</span><span class="ko">즉시 2연속 집결: Hacu가 A, PoHsuan이 B, 2초 간격 착탄 (마지막 섹션 참고).</span></li>
+<li><span class="zh">FC1 到 FC3 的兵和其他高等級兵優先加入 Hacu 的集結，滿了再加入 PoHsuan。Peach、Zelda 加入 Hacu。</span><span class="en">FC1 to FC3 and other high-tier troops join Hacu's rally first, then PoHsuan's once Hacu's is full. Peach and Zelda join Hacu.</span><span class="ko">FC1~FC3 병력과 고급 병력은 Hacu 집결에 우선 합류하고, 가득 차면 PoHsuan에 합류. Peach와 Zelda는 Hacu에 합류.</span></li>
+<li><span class="zh">守住西境砲台：我方佔砲台、對方佔王城時，砲台會定時打傷王城駐守，佔越久打越快。</span><span class="en">Hold the West turret: while we hold it and they hold the castle, it periodically wounds their garrison, faster the longer we hold it.</span><span class="ko">서쪽 포탑 사수: 우리가 포탑, 상대가 성을 점령하면 포탑이 주기적으로 상대 주둔에 피해를 주며, 오래 점령할수록 빨라집니다.</span></li>
 </ol>
 
 <h3 id="swap" style="margin:30px 0 10px"><span class="zh">換駐守（任何一方打下王城後都要做）</span><span class="en">Garrison swap (whoever captures does this)</span><span class="ko">주둔 교체 (점령한 쪽이 반드시 할 것)</span></h3>
@@ -477,80 +470,87 @@ ATK 12:05:57</pre>
 <section class="band" id="drills"><div class="w">
 <h2><span class="zh">週六練習時間鏈（UTC）</span><span class="en">Saturday practice timeline (UTC)</span><span class="ko">토요일 연습 타임라인 (UTC)</span></h2>
 <p class="sub"><span class="zh">每 10 分鐘一輪，3 輪後休息 10 分鐘。紅點是按集結的時間，灰點是休息。「~」是預估：5 分鐘集結加約 1 分鐘行軍。</span><span class="en">One round every 10 minutes; after 3 rounds, a 10-minute break. Red dots are rally press times, grey dots are breaks. "~" is an estimate: 5-minute timer plus about 1 minute of marching.</span><span class="ko">10분마다 1라운드, 3라운드 후 10분 휴식. 빨간 점은 집결 시작 시각, 회색 점은 휴식. "~"는 추정치: 5분 대기 + 약 1분 행군.</span></p>
-<ol class="chain"><li><b>11:30</b><div><span class="zh">傳送到位置圖上的座標</span><span class="en">Teleport to your spot on the map</span><span class="ko">배치도 좌표로 텔레포트</span></div></li><li><b>11:45</b><div><span class="zh">點名、確認分工；車頭回報行軍秒數</span><span class="en">Roll call; leaders report march seconds</span><span class="ko">인원 확인; 집결장 행군 초 보고</span></div></li><li><b>12:00</b><div><span class="zh">王城開放，WIN 立刻派兵進駐，Hacu 坐鎮；兩邊派人到東城砲台</span><span class="en">Castle opens; WIN marches in at once with Hacu; both sides send to the East turret</span><span class="ko">성 개방, WIN 즉시 주둔(Hacu); 양측 동쪽 포탑 파견</span></div></li><li class="go"><b>12:00:00</b><div><span class="zh">第 1 輪：GO A 12:00:00 · B :02 · C :04；PoHsuan :06</span><span class="en">Round 1: GO A 12:00:00 · B :02 · C :04; PoHsuan :06</span><span class="ko">1라운드: GO A 12:00:00 · B :02 · C :04; PoHsuan :06</span></div></li><li><b>~12:06</b><div><span class="zh">落地；Hacu 貼 ATK，WIN 卡秒補兵；PoHsuan 反集結</span><span class="en">Landing; Hacu posts ATK, WIN refills; PoHsuan counter lands</span><span class="ko">착탄; Hacu ATK 공지, WIN 보충; PoHsuan 역집결 착탄</span></div></li><li><b>~12:07</b><div><span class="zh">車頭回報戰報；佔著的一方換駐守</span><span class="en">Leaders post reports; the holder does the garrison swap</span><span class="ko">집결장 보고; 점령 측 주둔 교체</span></div></li><li class="go"><b>12:10:00</b><div><span class="zh">第 2 輪（同樣 :00 :02 :04 :06）</span><span class="en">Round 2 (same :00 :02 :04 :06)</span><span class="ko">2라운드 (동일 :00 :02 :04 :06)</span></div></li><li class="go"><b>12:20:00</b><div><span class="zh">第 3 輪</span><span class="en">Round 3</span><span class="ko">3라운드</span></div></li><li class="rest"><b>12:30</b><div><span class="zh">休息 10 分鐘：治療、換兵、檢討秒差</span><span class="en">10-minute break: heal, refit, review gaps</span><span class="ko">10분 휴식: 치료, 병력 재편, 간격 검토</span></div></li><li class="go"><b>12:40:00</b><div><span class="zh">第 4 – 6 輪（12:40 / 12:50 / 13:00）</span><span class="en">Rounds 4–6 (12:40 / 12:50 / 13:00)</span><span class="ko">4–6라운드 (12:40 / 12:50 / 13:00)</span></div></li><li class="rest"><b>13:10</b><div><span class="zh">休息 10 分鐘；平衡檢查：WIN 一直搶不回就把 Root 換到 WIN</span><span class="en">10-minute break; balance check: if WIN keeps failing, Root moves to WIN</span><span class="ko">10분 휴식; 밸런스 점검: WIN이 계속 실패하면 Root를 WIN으로</span></div></li><li class="go"><b>13:20:00</b><div><span class="zh">第 7 – 9 輪（13:20 / 13:30 / 13:40）</span><span class="en">Rounds 7–9 (13:20 / 13:30 / 13:40)</span><span class="ko">7–9라운드 (13:20 / 13:30 / 13:40)</span></div></li><li><b>13:50</b><div><span class="zh">結束：各陣營回報集結秒差、有沒有空城、反集結有沒有搶回</span><span class="en">End: each camp reports rally gaps, any empty-castle moment, whether the counter retook</span><span class="ko">종료: 각 진영 집결 간격, 빈 성 여부, 역집결 탈환 여부 보고</span></div></li></ol>
+<ol class="chain"><li><b>11:30</b><div><span class="zh">傳送到位置圖上的座標</span><span class="en">Teleport to your spot on the map</span><span class="ko">배치도 좌표로 텔레포트</span></div></li><li><b>11:45</b><div><span class="zh">點名、確認分工；車頭回報行軍秒數</span><span class="en">Roll call; leaders report march seconds</span><span class="ko">인원 확인; 집결장 행군 초 보고</span></div></li><li><b>12:00</b><div><span class="zh">王城開放；PoHsuan 12:00:06 按集結後，Hacu 12:00:10 出發進駐；兩邊派人到西境砲台</span><span class="en">Castle opens; after PoHsuan presses at 12:00:06, Hacu marches in at 12:00:10; both sides send to the West turret</span><span class="ko">성 개방; PoHsuan 12:00:06 집결 후 Hacu 12:00:10 출발해 주둔; 양측 서쪽 포탑 파견</span></div></li><li class="go"><b>12:00:00</b><div><span class="zh">第 1 輪：GO A 12:00:00 · B :02 · C :04；PoHsuan :06</span><span class="en">Round 1: GO A 12:00:00 · B :02 · C :04; PoHsuan :06</span><span class="ko">1라운드: GO A 12:00:00 · B :02 · C :04; PoHsuan :06</span></div></li><li><b>~12:06</b><div><span class="zh">落地；Hacu 貼 ATK，WIN 卡秒補兵；PoHsuan 比 C 晚 2 秒落地</span><span class="en">Landing; Hacu posts ATK, WIN refills; PoHsuan lands 2 s after C</span><span class="ko">착탄; Hacu ATK 공지, WIN 보충; PoHsuan C 2초 뒤 착탄</span></div></li><li><b>~12:07</b><div><span class="zh">車頭回報戰報；佔著的一方換駐守</span><span class="en">Leaders post reports; the holder does the garrison swap</span><span class="ko">집결장 보고; 점령 측 주둔 교체</span></div></li><li class="go"><b>12:10:00</b><div><span class="zh">第 2 輪（同樣 :00 :02 :04 :06）</span><span class="en">Round 2 (same :00 :02 :04 :06)</span><span class="ko">2라운드 (동일 :00 :02 :04 :06)</span></div></li><li class="go"><b>12:20:00</b><div><span class="zh">第 3 輪</span><span class="en">Round 3</span><span class="ko">3라운드</span></div></li><li class="rest"><b>12:30</b><div><span class="zh">休息 10 分鐘：治療、換兵、檢討秒差</span><span class="en">10-minute break: heal, refit, review gaps</span><span class="ko">10분 휴식: 치료, 병력 재편, 간격 검토</span></div></li><li class="go"><b>12:40:00</b><div><span class="zh">第 4 – 6 輪（12:40 / 12:50 / 13:00）</span><span class="en">Rounds 4–6 (12:40 / 12:50 / 13:00)</span><span class="ko">4–6라운드 (12:40 / 12:50 / 13:00)</span></div></li><li class="rest"><b>13:10</b><div><span class="zh">休息 10 分鐘；平衡檢查：WIN 一直搶不回就把 Root 換到 WIN</span><span class="en">10-minute break; balance check: if WIN keeps failing, Root moves to WIN</span><span class="ko">10분 휴식; 밸런스 점검: WIN이 계속 실패하면 Root를 WIN으로</span></div></li><li class="go"><b>13:20:00</b><div><span class="zh">第 7 – 9 輪（13:20 / 13:30 / 13:40）</span><span class="en">Rounds 7–9 (13:20 / 13:30 / 13:40)</span><span class="ko">7–9라운드 (13:20 / 13:30 / 13:40)</span></div></li><li><b>13:50</b><div><span class="zh">結束：各陣營回報集結秒差、有沒有空城、雙集結有沒有搶回</span><span class="en">End: each camp reports rally gaps, any empty-castle moment, whether the double rally retook</span><span class="ko">종료: 각 진영 집결 간격, 빈 성 여부, 2연속 집결 탈환 여부 보고</span></div></li></ol>
 </div></section>
 <section class="band" id="chat"><div class="w">
 <h2><span class="zh">貼到遊戲聊天室的文字</span><span class="en">Text to paste into game chat</span><span class="ko">게임 채팅에 붙여넣을 문구</span></h2>
 <p class="sub"><span class="zh">只用一般文字，沒有表情符號，遊戲聊天室都顯示得出來。三種語言都在下面，按「複製」即可。</span><span class="en">Plain text only, no emoji, so it shows in game chat. All three languages are below; press Copy.</span><span class="ko">이모지 없이 일반 텍스트만 사용해 게임 채팅에서 깨지지 않습니다. 세 언어 모두 아래에 있으니 "복사"를 누르세요.</span></p>
 <div class="paste">
 <div><button class="copy" data-for="t-zh"><span class="zh">複製</span><span class="en">Copy</span><span class="ko">복사</span> 繁中</button>
-<pre id="t-zh">[決戰王城練習] 12/19 UTC  王城 + 東城砲台(604,594)  連續佔領2.5小時獲勝
+<pre id="t-zh">[決戰王城練習] 12/19 UTC  王城 + 西境砲台(594,604)  連續佔領2.5小時獲勝
 11:30 前傳送到指定座標. 攻擊部隊 T10 以上
 每10分鐘一輪, 3輪後休息10分鐘
 攻方 TGR:
-- A Balvenie(588,588) 12:00:00 / B Root(586,591) 12:00:02 / C myseo(591,586) 12:00:04
+- A Balvenie(590,600) 12:00:00 / B Root(591,596) 12:00:02 / C myseo(591,604) 12:00:04
 - 之後 12:10, 12:20 同樣 :00 :02 :04 按集結
-- 成員第1格 Jessie 技能5, 盾50/矛20/弓30, 圍在自己車頭旁, 只加入不單打
+- 成員第1格 Jessie 技能5, 盾50/矛20/弓30, 坐在自己車頭旁, 只加入不單打
 - 車頭落地後回報戰報: 秒差, 對方剩多少兵, 自己哪種兵死最多
-守方 WIN (Hacu 605,605):
+守方 WIN (Hacu 600,608):
+- PoHsuan(604,609) 12:00:06 按集結, Hacu 12:00:10 才出發進駐
 - Hacu 守城, 看到預警就貼 ATK 12:05:55 (每台一行)
-- 高等級兵優先加入 Hacu 那一隊
+- FC1-FC3 兵優先進 Hacu 那一隊. Peach Zelda 坐 Hacu 旁並加入 Hacu
 - 增援出發 = ATK + 1秒 - 自己行軍. 第1格 Patrick 技能5, 盾60/矛20/弓20
-- PoHsuan(608,603) 12:00:06 開反集結, 比 C 晚2秒落地
+- 被打下: Hacu + PoHsuan 立刻雙集結, 優先加入 Hacu
 換駐守: 防守隊先到, 攻擊隊再撤, 王城不能空</pre></div>
 <div><button class="copy" data-for="t-en"><span class="zh">複製</span><span class="en">Copy</span><span class="ko">복사</span> EN</button>
-<pre id="t-en">[Sunfire practice] 12/19 UTC  castle + East turret(604,594)  hold 2.5h in a row to win
+<pre id="t-en">[Sunfire practice] 12/19 UTC  castle + West turret(594,604)  hold 2.5h in a row to win
 Teleport to your assigned coords before 11:30 UTC. Attack troops T10+
 One round every 10 min, 10 min break after 3 rounds
 ATTACK - TGR:
-- A Balvenie(588,588) 12:00:00 / B Root(586,591) 12:00:02 / C myseo(591,586) 12:00:04
+- A Balvenie(590,600) 12:00:00 / B Root(591,596) 12:00:02 / C myseo(591,604) 12:00:04
 - Then 12:10, 12:20 at the same :00 :02 :04
-- Joiners: slot 1 Jessie skill 5, Inf50/Lan20/Mks30, stay near your leader, join only
+- Joiners: slot 1 Jessie skill 5, Inf50/Lan20/Mks30, sit near your leader, join only
 - Leaders post battle report after landing: gap, troops left, what died most
-DEFENSE - WIN (Hacu 605,605):
+DEFENSE - WIN (Hacu 600,608):
+- PoHsuan(604,609) presses rally at 12:00:06; Hacu marches in only at 12:00:10
 - Hacu holds and posts ATK 12:05:55 for each incoming rally
-- Higher-tier troops join Hacu's side first
+- FC1-FC3 troops go to Hacu first. Peach and Zelda sit by Hacu and join Hacu
 - Send help at ATK + 1 sec - own march. Slot 1 Patrick skill 5, Inf60/Lan20/Mks20
-- PoHsuan(608,603) starts counter-rally at 12:00:06, lands 2 sec after C
+- If it falls: Hacu + PoHsuan double rally at once, join Hacu first
 Garrison swap: defense march lands FIRST, then recall attack. Never empty</pre></div>
 <div><button class="copy" data-for="t-ko"><span class="zh">複製</span><span class="en">Copy</span><span class="ko">복사</span> 한국어</button>
-<pre id="t-ko">[태양성 연습] 12/19 UTC  성 + 동쪽 포탑(604,594)  연속 2.5시간 점령 시 승리
+<pre id="t-ko">[태양성 연습] 12/19 UTC  성 + 서쪽 포탑(594,604)  연속 2.5시간 점령 시 승리
 11:30 UTC 전에 지정 좌표로 텔레포트. 공격 병력 T10 이상
 10분마다 1라운드, 3라운드 후 10분 휴식
 공격 TGR:
-- A Balvenie(588,588) 12:00:00 / B Root(586,591) 12:00:02 / C myseo(591,586) 12:00:04
+- A Balvenie(590,600) 12:00:00 / B Root(591,596) 12:00:02 / C myseo(591,604) 12:00:04
 - 이후 12:10, 12:20에도 :00 :02 :04에 집결 시작
 - 참여자: 1번 슬롯 Jessie 스킬5, 방패50/창20/궁30, 집결장 근처, 합류만
 - 집결장은 착탄 후 보고서 공유: 간격, 상대 남은 병력, 가장 많이 죽은 병종
-수비 WIN (Hacu 605,605):
+수비 WIN (Hacu 600,608):
+- PoHsuan(604,609) 12:00:06 집결 시작, Hacu는 12:00:10에 주둔 출발
 - Hacu 수성, 경고가 뜨면 ATK 12:05:55 공지 (집결마다 한 줄)
-- 고급 병력은 Hacu 쪽에 우선 합류
+- FC1-FC3 병력은 Hacu 우선. Peach, Zelda는 Hacu 옆에서 Hacu 집결 합류
 - 지원 출발 = ATK + 1초 - 본인 행군. 1번 슬롯 Patrick 스킬5, 방패60/창20/궁20
-- PoHsuan(608,603) 12:00:06 역집결 시작, C보다 2초 뒤 착탄
+- 함락 시: Hacu + PoHsuan 즉시 2연속 집결, Hacu 우선 합류
 주둔 교체: 수비 부대 먼저 도착, 그다음 공격 부대 철수. 성 비우기 금지</pre></div>
 </div>
 </div></section>
 
 <section class="band" id="duo"><div class="w">
-<h2><span class="zh">反集結：Hacu 報時，PoHsuan 開車</span><span class="en">Counter-rally: Hacu calls, PoHsuan rallies</span><span class="ko">역집결: Hacu 보고, PoHsuan 집결</span></h2>
-<p class="sub"><span class="zh">王城被搶之後才開集結，最快也要 5 分鐘。反集結是提前開：PoHsuan 在 TGR 按集結的同時就開，讓兵在 TGR 打下王城後 2 秒落地，打在 TGR 剛佔領、還沒換駐守的時候。</span><span class="en">Starting after the castle falls takes at least 5 minutes. A counter-rally starts early instead: PoHsuan starts as TGR does, landing 2 s after TGR captures, before TGR can swap in defenders.</span><span class="ko">성이 함락된 뒤 집결을 열면 최소 5분이 걸립니다. 역집결은 미리 엽니다: PoHsuan이 TGR과 동시에 집결을 열어 TGR 점령 2초 뒤, 주둔 교체 전에 착탄합니다.</span></p>
+<h2><span class="zh">WIN 的兩個集結：開場和被打下之後</span><span class="en">WIN's two rallies: at the opening and after a loss</span><span class="ko">WIN의 두 집결: 개전과 함락 후</span></h2>
 <div class="two">
-<div>
+<div class="card">
+<h3><span class="zh">版本 1：開場，PoHsuan 12:00:06 按集結</span><span class="en">Version 1: opening, PoHsuan presses at 12:00:06</span><span class="ko">버전 1: 개전, PoHsuan 12:00:06 집결</span></h3>
 <ol class="steps">
-<li><span class="zh">TGR 一開集結，Hacu 立刻貼：ATK 12:05:55、ATK 12:05:57、ATK 12:05:59。</span><span class="en">As soon as TGR starts, Hacu posts: ATK 12:05:55, ATK 12:05:57, ATK 12:05:59.</span><span class="ko">TGR이 집결을 시작하면 Hacu가 즉시 ATK 12:05:55, ATK 12:05:57, ATK 12:05:59를 올립니다.</span></li>
-<li><span class="zh">計時員取最後一個 ATK 加 2 秒（12:06:01），就是 PoHsuan 的落地時間。</span><span class="en">The timekeeper takes the last ATK plus 2 s (12:06:01): PoHsuan's landing time.</span><span class="ko">타이머 담당이 마지막 ATK에 2초를 더한 12:06:01이 PoHsuan의 착탄 시각.</span></li>
-<li><span class="zh">PoHsuan 按集結時間 ＝ 落地時間 減 5 分鐘 減 行軍時間。PoHsuan 和 myseo 離王城一樣遠，所以直接在 12:00:06 按（比 C 晚 2 秒）。</span><span class="en">PoHsuan's press time = landing time minus 5 minutes minus march time. PoHsuan sits as far from the castle as myseo, so simply press at 12:00:06 (2 s after C).</span><span class="ko">PoHsuan 시작 시각 = 착탄 시각 빼기 5분 빼기 행군 시간. PoHsuan은 myseo와 성까지 거리가 같으므로 12:00:06(C보다 2초 뒤)에 누르면 됩니다.</span></li>
-<li><span class="zh">高等級兵優先加入 Hacu 那一隊；PoHsuan 的集結由他自己聯盟的人加入。</span><span class="en">Higher-tier troops go to Hacu's side first; PoHsuan's rally is filled by members of his own alliance.</span><span class="ko">고급 병력은 Hacu 쪽에 우선 합류하고, PoHsuan의 집결은 그의 연맹원이 채웁니다.</span></li>
+<li><span class="zh">PoHsuan 和 Hacu 同一個聯盟。Hacu 的兵一進王城，王城就是自己聯盟的，PoHsuan 只能增援、不能再開集結。所以順序是：PoHsuan 先按，Hacu 後出發。</span><span class="en">PoHsuan and Hacu are in the same alliance. Once Hacu's troops are inside, the castle is our own and PoHsuan can only reinforce, not rally. So PoHsuan presses first and Hacu marches after.</span><span class="ko">PoHsuan과 Hacu는 같은 연맹입니다. Hacu 병력이 성에 들어가면 우리 연맹 성이 되어 PoHsuan은 지원만 가능하고 집결은 불가. 그래서 PoHsuan이 먼저 누르고 Hacu가 나중에 출발합니다.</span></li>
+<li><span class="zh">Hacu 離王城中心約 8 格。以每格約 1.2 秒估算，空地上約 10 秒；廢墟區會再變慢，估計 10 到 30 秒。就算 Hacu 12:00:00 出發，也大約 12:00:10 以後才進得去。</span><span class="en">Hacu is about 8 tiles from the castle center. At an estimated 1.2 s per tile that is about 10 s on open ground; the ruins slow it further, so roughly 10 to 30 s. Even leaving at 12:00:00, Hacu would get in no earlier than about 12:00:10.</span><span class="ko">Hacu는 성 중심에서 약 8칸. 칸당 약 1.2초로 추정하면 평지에서 약 10초, 폐허에서 더 느려져 약 10~30초. 12:00:00에 출발해도 약 12:00:10 이후에 들어갑니다.</span></li>
+<li><span class="zh">保險做法：PoHsuan 12:00:06 按集結，Hacu 等到 12:00:10 才出發進駐。TGR 的集結 12:05:55 才落地，Hacu 有充足時間進去。</span><span class="en">Safe plan: PoHsuan presses at 12:00:06, Hacu leaves at 12:00:10. TGR's first rally lands at 12:05:55, so Hacu has plenty of time.</span><span class="ko">안전한 방법: PoHsuan 12:00:06 집결, Hacu는 12:00:10에 출발. TGR 첫 집결이 12:05:55 착탄이라 시간이 충분합니다.</span></li>
+<li><span class="zh">PoHsuan 和 myseo 離王城一樣遠（約 9.8 格），所以會比 C 車晚 2 秒、12:06:01 落地，正好打在 TGR 剛佔領的時候。</span><span class="en">PoHsuan is as far from the castle as myseo (about 9.8 tiles), so he lands 2 s after rally C, at 12:06:01, right as TGR captures.</span><span class="ko">PoHsuan은 myseo와 성까지 거리가 같아(약 9.8칸) C보다 2초 늦은 12:06:01에 착탄, TGR이 막 점령한 순간을 칩니다.</span></li>
 </ol>
-<p class="warn"><span class="zh">必要條件：PoHsuan 必須和 Hacu 在不同聯盟（例如留在 HuS）。同一個聯盟不能對自己佔著的王城開集結，PoHsuan 如果加入 WIN，就只能等王城被搶之後才開，又回到 5 分鐘。另外，如果 Hacu 其實守住了，PoHsuan 的集結會打到 Hacu，練習時要接受這個損失。</span><span class="en">Requirement: PoHsuan must be in a different alliance from Hacu (e.g. stay in HuS). An alliance cannot rally a castle it holds, so if PoHsuan joins WIN he can only start after the castle falls, back to 5 minutes. Also, if Hacu actually holds, PoHsuan's rally hits Hacu; accept that loss in practice.</span><span class="ko">필수 조건: PoHsuan은 Hacu와 다른 연맹이어야 합니다(예: HuS에 남기). 자기 연맹이 점령한 성에는 집결할 수 없으므로 PoHsuan이 WIN에 들어가면 함락 후에야 시작할 수 있어 다시 5분이 됩니다. 또한 Hacu가 실제로 버티면 PoHsuan의 집결이 Hacu를 공격하니, 연습에서는 그 손실을 감수하세요.</span></p>
+<p class="note"><span class="zh">週六實測：如果 TGR 沒打下、王城還是 WIN 的，PoHsuan 的集結落地時會變成什麼（取消或變增援）。行軍秒數以出征畫面為準。</span><span class="en">Test on Saturday: if TGR fails and WIN still holds, what happens to PoHsuan's rally on landing (cancelled or turned into reinforcement). Use the dispatch screen's march time.</span><span class="ko">토요일 확인: TGR이 실패해 성이 여전히 WIN 것이면 PoHsuan 집결이 착탄 시 어떻게 되는지(취소 또는 지원 전환). 행군 시간은 출정 화면 기준.</span></p>
 </div>
 <div class="card">
-<h3><span class="zh">時間鏈</span><span class="en">Timeline</span><span class="ko">타임라인</span></h3>
-<div class="tl">
-<div class="row"><span>TGR A B C</span><div class="trk"><div class="bar dim" style="left:0;width:68%">12:00:00 – :04</div><div class="bar red" style="left:68%;width:14%">ATK</div></div></div>
-<div class="row"><span>Hacu</span><div class="trk"><div class="bar blu" style="left:0;width:82%"><span class="zh">守城，貼 ATK</span><span class="en">holds, posts ATK</span><span class="ko">수성, ATK 공지</span></div></div></div>
-<div class="row"><span>PoHsuan</span><div class="trk"><div class="bar dim" style="left:1%;width:68%">GO 12:00:06</div><div class="bar gld" style="left:69%;width:15%">12:06:01</div></div></div>
-<div class="axis"><span>12:00</span><span></span><span></span><span>12:05:59</span><span>+2s</span></div>
+<h3><span class="zh">版本 2：WIN 被打下，Hacu + PoHsuan 雙集結</span><span class="en">Version 2: WIN loses the castle, Hacu + PoHsuan double rally</span><span class="ko">버전 2: WIN 함락, Hacu + PoHsuan 2연속 집결</span></h3>
+<ol class="steps">
+<li><span class="zh">王城一被搶，Hacu 和 PoHsuan 立刻在同一秒按集結（例如 GO 12:07:00）。</span><span class="en">As soon as the castle falls, Hacu and PoHsuan press in the same second (e.g. GO 12:07:00).</span><span class="ko">성이 함락되면 Hacu와 PoHsuan이 같은 초에 집결 시작 (예: GO 12:07:00).</span></li>
+<li><span class="zh">Hacu 比 PoHsuan 近約 2 格，行軍大約快 2 秒，所以同時按就會 Hacu 先落地、PoHsuan 約 2 秒後到。開打前兩人各報行軍時間，差太多就由指揮調整。</span><span class="en">Hacu is about 2 tiles closer, roughly 2 s faster, so pressing together makes Hacu land first and PoHsuan about 2 s later. Both report march times before the start; the caller adjusts if the gap is off.</span><span class="ko">Hacu가 약 2칸 가까워 행군이 약 2초 빠르므로, 같이 누르면 Hacu가 먼저, PoHsuan이 약 2초 뒤 착탄. 시작 전 두 사람이 행군 시간을 보고하고 차이가 크면 지휘관이 조정.</span></li>
+<li><span class="zh">FC1 到 FC3 的兵和高等級兵優先加入 Hacu，Peach、Zelda 也加入 Hacu；Hacu 滿了再加入 PoHsuan。</span><span class="en">FC1 to FC3 and high-tier troops join Hacu first, Peach and Zelda too; once Hacu is full, join PoHsuan.</span><span class="ko">FC1~FC3와 고급 병력은 Hacu에 우선 합류, Peach와 Zelda도 Hacu; Hacu가 차면 PoHsuan에 합류.</span></li>
+<li><span class="zh">搶回後照「換駐守」：防守隊先到，攻擊隊再撤。</span><span class="en">After retaking, do the garrison swap: defense lands first, then recall attack.</span><span class="ko">탈환 후 주둔 교체: 수비 부대 먼저 도착, 그다음 공격 부대 철수.</span></li>
+</ol>
+<div class="tl" style="margin-top:14px">
+<div class="row"><span>Hacu</span><div class="trk"><div class="bar dim" style="left:0;width:62%">GO 12:07:00</div><div class="bar blu" style="left:62%;width:18%">A</div></div></div>
+<div class="row"><span>PoHsuan</span><div class="trk"><div class="bar dim" style="left:0;width:62%">GO 12:07:00</div><div class="bar gld" style="left:62%;width:23%">B +2s</div></div></div>
 </div>
 </div>
 </div>
